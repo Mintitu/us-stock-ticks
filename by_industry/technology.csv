@@ -334,7 +334,6 @@ LAW,CS Disco Inc. Common Stock,6.22,408580162.0,347831,Technology
 CRNC,Cerence Inc. Common Stock,8.06,374794328.0,716584,Technology
 INDI,indie Semiconductor Inc. Class A Common Stock,1.55,373236089.0,4652983,Technology
 NVEC,NVE Corporation Common Stock,74.75,362094905.0,56274,Technology
-VWAV,VisionWave Holdings Inc. Common Stock,1.62,358668000.0,868585,Technology
 ERII,Energy Recovery Inc. Common Stock,7.06,358388143.0,481816,Technology
 ASUR,Asure Software Inc Common Stock,11.86,357813211.0,265661,Technology
 IA,Innovative Solutions and Support Inc. Common Stock,19.87,355656568.0,146159,Technology
@@ -479,7 +478,6 @@ CYCU,Cycurion Inc. Common Stock,1.485,5636499.0,121410,Technology
 DTST,Data Storage Corporation Common Stock,2.29,5559520.0,13824,Technology
 AIMD,Ainos Inc. Common Stock,0.7061,5342063.0,101199,Technology
 MSAI,MultiSensor AI Holdings Inc. Common Stock,2.29,5079857.0,27005,Technology
-VWAVW,VisionWave Holdings Inc. Warrant,0.0224,4959360.0,39822,Technology
 PRSO,Peraso Inc. Common Stock,0.2374,4952774.0,431936,Technology
 GXAI,Gaxos.ai Inc. Common Stock,0.3347,4602891.0,105970,Technology
 BKYI,BIO-key International Inc. Common Stock,2.16,4395922.0,30549,Technology
@@ -501,6 +499,7 @@ IVDA,Iveda Solutions Inc. Common Stock,0.1851,2471962.0,125762,Technology
 SEGG,Sports Entertainment Gaming Global Corporation Common Stock,0.5258,2211372.0,122282,Technology
 CHGA,Change Agents Corporation Common Stock,1.1512,1988566.0,72663103,Technology
 PARA,Parabolic Technologies Inc. Class A Common Stock,2.76,1877319.0,133432,Technology
+VWAV,VisionWave Holdings Inc. Common Stock,1.62,1793340.0,868585,Technology
 RIME,Algorhythm Holdings Inc. Common Stock,0.408,1666638.0,113836,Technology
 KUST,Kustom Entertainment Inc. Common Stock,2.45,1594869.0,13600,Technology
 CETX,Cemtrex Inc. Common Stock,0.3738,1460586.0,213193,Technology
@@ -525,6 +524,7 @@ MOBXW,Mobix Labs Inc Warrants,0.0319,107761.0,5450,Technology
 CYCUW,Cycurion Inc. Warrant,0.0192,72876.0,20893,Technology
 CXAIW,CXApp Inc. Warrant,0.0272,69843.0,4797,Technology
 IVDAW,Iveda Solutions Inc. Warrant,0.005,66774.0,2620,Technology
+VWAVW,VisionWave Holdings Inc. Warrant,0.0224,24797.0,39822,Technology
 DAICW,CID HoldCo Inc. Warrants,0.0035,18854.0,13779,Technology
 ONFOW,Onfolio Holdings Inc. Warrant,0.0063,15745.0,15474,Technology
 MSAIW,MultiSensor AI Holdings Inc. Warrant,0.0067,14862.0,54498,Technology

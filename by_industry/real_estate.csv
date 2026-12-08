@@ -199,7 +199,6 @@ EARN,Ellington Credit Company Common Shares of Beneficial Interest,2.4,90142068.
 RPT,Rithm Property Trust Inc. Common stock,10.645,84201386.0,22542,Real Estate
 MAYS,J. W. Mays Inc. Common Stock,38.51,77627688.0,1088,Real Estate
 IOR,Income Opportunity Realty Investors Inc. Common Stock,18.98,77176058.0,940,Real Estate
-RC,Ready Capital Corporation Common Stock,0.442,70821115.0,5798431,Real Estate
 INTG,Intergroup Corporation (The) Common Stock,30.915,66430523.0,2822,Real Estate
 WHLRD,Wheeler Real Estate Investment Trust Inc. Series D Cumulative Preferred Stock,35.449,66038155.0,1017,Real Estate
 CHGG,Chegg Inc. Common Stock,0.5001,55595895.0,1019499,Real Estate
@@ -217,6 +216,7 @@ MDRR,Medalist Diversified Inc. Common Stock,9.786,15936501.0,1677,Real Estate
 IHT,InnSuites Hospitality Trust Shares of Beneficial Interest,0.9348,10492727.0,11316,Real Estate
 GYRO,Gyrodyne LLC Common Stock,4.53,9962865.0,6681,Real Estate
 SQFTP,Presidio Property Trust Inc. 9.375% Series D Cumulative Redeemable Perpetual Preferred Stock $0.01 par value per share,3.7,8348610.0,1385,Real Estate
+RC,Ready Capital Corporation Common Stock,0.442,7032443.0,5798431,Real Estate
 EEIQ,EpicQuest Education Group International Limited Common Stock,2.9,4775207.0,1225,Real Estate
 MKZR,MacKenzie Realty Capital Inc. Common Stock,0.8431,2339339.0,29553,Real Estate
 ZNB,Zeta Network Group Class A Ordinary Shares,0.224,1477937.0,1909025,Real Estate
@@ -228,16 +228,16 @@ KIDZ,KIDZ AI Inc. Class B Common Stock,0.5301,543491.0,119524,Real Estate
 BOXL,Boxlight Corporation Class A Common Stock,0.221,186647.0,1824861,Real Estate
 SQFTW,Presidio Property Trust Inc. Series A Common Stock Purchase Warrants,0.007,15795.0,1136,Real Estate
 KIDZW,KIDZ AI Inc. Warrants,0.008,8202.0,2148,Real Estate
-ADAMK,Adamas Trust Inc. 9.600% Senior Notes Due 2031 ,23.2,0.0,42169,Real Estate
-PMTV,PennyMac Mortgage Investment Trust 9.00% Senior Notes due 2030,24.228,0.0,47411,Real Estate
-PMTW,PennyMac Mortgage Investment Trust 9.00% Senior Notes due 2030,23.85,0.0,4912,Real Estate
-ELLA,Ellington Credit Company 8.50% Notes due 2031,25.03,0.0,2022,Real Estate
-ADAMO,Adamas Trust Inc. 9.250% Senior Notes Due 2031,23.1413,0.0,9116,Real Estate
-ADAMG,Adamas Trust Inc. 9.125% Senior Notes Due 2030,23.715,0.0,13860,Real Estate
-ADAMH,Adamas Trust Inc. 9.875% Senior Notes Due 2030,23.91,0.0,15093,Real Estate
-CIMO,Chimera Investment Corporation 9.250% Senior Notes due 2029,23.98,0.0,14564,Real Estate
-CIMP,Chimera Investment Corporation 8.875% Senior Notes due 2030,23.104,0.0,14588,Real Estate
-RWTP,Redwood Trust Inc. 9.125% Senior Notes Due 2030,21.74,0.0,6253,Real Estate
 RWTQ,Redwood Trust Inc. 9.500% Senior Notes Due 2030,20.49,0.0,12702,Real Estate
 RWTS,Redwood Trust Inc. 9.75% Senior Notes Due 2031,20.05,0.0,36781,Real Estate
+RWTP,Redwood Trust Inc. 9.125% Senior Notes Due 2030,21.74,0.0,6253,Real Estate
+ADAMK,Adamas Trust Inc. 9.600% Senior Notes Due 2031 ,23.2,0.0,42169,Real Estate
+ADAMG,Adamas Trust Inc. 9.125% Senior Notes Due 2030,23.715,0.0,13860,Real Estate
+ADAMO,Adamas Trust Inc. 9.250% Senior Notes Due 2031,23.1413,0.0,9116,Real Estate
 RCD,Ready Capital Corporation 9.00% Senior Notes due 2029,16.83,0.0,37472,Real Estate
+ELLA,Ellington Credit Company 8.50% Notes due 2031,25.03,0.0,2022,Real Estate
+ADAMH,Adamas Trust Inc. 9.875% Senior Notes Due 2030,23.91,0.0,15093,Real Estate
+CIMP,Chimera Investment Corporation 8.875% Senior Notes due 2030,23.104,0.0,14588,Real Estate
+PMTV,PennyMac Mortgage Investment Trust 9.00% Senior Notes due 2030,24.228,0.0,47411,Real Estate
+PMTW,PennyMac Mortgage Investment Trust 9.00% Senior Notes due 2030,23.85,0.0,4912,Real Estate
+CIMO,Chimera Investment Corporation 9.250% Senior Notes due 2029,23.98,0.0,14564,Real Estate

@@ -276,7 +276,6 @@ MRTN,Marten Transport Ltd. Common Stock,12.05,984023111.0,605084,Industrials
 LCID,Lucid Group Inc. Common Stock,2.355,933175415.0,19762040,Industrials
 FTK,Flotek Industries Inc. Common Stock,25.6,928808218.0,139832,Industrials
 GHM,Graham Corporation Common Stock,77.83,913566127.0,94711,Industrials
-ASA,ASA  Gold and Precious Metals Limited,47.19,910290570.0,28396,Industrials
 CMP,Compass Minerals Intl Inc Common Stock,21.51,906827743.0,443763,Industrials
 NMAX,Newsmax Inc. Class B Common Stock,6.96,899235612.0,602387,Industrials
 SXC,SunCoke Energy Inc. Common Stock,10.445,886517808.0,1237961,Industrials
@@ -290,6 +289,7 @@ CVLG,Covenant Logistics Group Inc. Class A Common Stock,33.69,855718521.0,322114
 SWBI,Smith & Wesson Brands Inc. Common Stock,15.84,855183067.0,1340250,Industrials
 WGO,Winnebago Industries Inc. Common Stock,29.97,853433572.0,641126,Industrials
 EVC,Entravision Communications Corporation Common Stock,9.23,851821055.0,753027,Industrials
+ASA,ASA  Gold and Precious Metals Limited,47.19,843193846.0,28396,Industrials
 ASTE,Astec Industries Inc. Common Stock,36.54,842002913.0,231532,Industrials
 NWPX,NWPX Infrastructure Inc. Common Stock,86.52,833187773.0,54661,Industrials
 RGR,Sturm Ruger & Company Inc. Common Stock,51.895,829191595.0,393480,Industrials
@@ -465,5 +465,5 @@ BAERW,Bridger Aerospace Group Holdings Inc. Warrant,0.0083,490116.0,39637,Indust
 LNZAW,LanzaTech Global Inc. Warrant,0.0098,128274.0,2652,Industrials
 KITTW,Nauticus Robotics Inc. Warrant,0.0079,20881.0,27336,Industrials
 FGIWW,FGI Industries Ltd. Warrant,0.009,17381.0,56962,Industrials
-CUBWW,Lionheart Holdings Warrant,0.085,0.0,2448,Industrials
 GPACW,General Purpose Acquisition Corp. Warrant,0.2,0.0,100,Industrials
+CUBWW,Lionheart Holdings Warrant,0.085,0.0,2448,Industrials
