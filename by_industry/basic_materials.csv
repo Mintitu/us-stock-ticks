@@ -1,52 +1,52 @@
 symbol,name,price,marketCap,volume,industry
-LIN,Linde plc Ordinary Shares,517.34,237502402228.0,1495613,Basic Materials
-SCCO,Southern Copper Corporation Common Stock,148.425,125321649256.0,1547476,Basic Materials
-NEM,Newmont Corporation,111.35,115714161150.0,4329172,Basic Materials
-FCX,Freeport-McMoRan Inc. Common Stock,52.81,75778971956.0,9242051,Basic Materials
-APD,Air Products and Chemicals Inc. Common Stock,310.54,69155211231.0,687913,Basic Materials
-IP,International Paper Company Common Stock,30.749,16284748502.0,12341486,Basic Materials
-CDE,Coeur Mining Inc. Common Stock,13.26,13550440079.0,54161350,Basic Materials
-MP,MP Materials Corp. Common Stock,36.45,6497867725.0,4836566,Basic Materials
-CLF,Cleveland-Cliffs Inc. Common Stock,11.155,6364875296.0,15299519,Basic Materials
-AUGO,Aura Minerals Inc. Common Shares,70.17,5884094333.0,540273,Basic Materials
-FBIN,Fortune Brands Innovations Inc. Common Stock,47.52,5629963173.0,1707048,Basic Materials
-LPX,Louisiana-Pacific Corporation Common Stock,76.66,5360617695.0,774948,Basic Materials
-TREX,Trex Company Inc. Common Stock,53.5,5346623776.0,1807200,Basic Materials
-UFPI,UFP Industries Inc. Common Stock,79.575,4344424260.0,331803,Basic Materials
-NG,NovaGold Corp Voting Common Stock,5.1809,2665097003.0,8608024,Basic Materials
-USAR,USA Rare Earth Inc. Class A Common Stock,6.375,2392664554.0,12711289,Basic Materials
-SSMR,Sunshine Silver Mining & Refining Company Common Stock,12.98,1868350195.0,692237,Basic Materials
-MTX,Minerals Technologies Inc. Common Stock,57.22,1777725208.0,279531,Basic Materials
-HYMC,Hycroft Mining Holding Corporation Class A Common Stock,17.86,1664258274.0,1428399,Basic Materials
-SIND,Sinda Ltd. Common Stock,10.12,1606963756.0,183906,Basic Materials
-SLVM,Sylvamo Corporation Common Stock,36.36,1446028328.0,267743,Basic Materials
-STDN,Standard Nuclear Inc. Class A Common Stock,7.225,1140323231.0,642928,Basic Materials
-KRO,Kronos Worldwide Inc Common Stock,7.2,828702115.0,205632,Basic Materials
-LXU,LSB Industries Inc. Common Stock,9.71,699145926.0,631752,Basic Materials
-KOP,Koppers Holdings Inc. Common Stock,31.485,591805063.0,351426,Basic Materials
-MATV,Mativ Holdings Inc. Common Stock,10.48,578412129.0,357670,Basic Materials
-DC,Dakota Gold Corp. Common Stock,4.215,565643647.0,1094796,Basic Materials
-MAGN,Magnera Corporation Common Stock,12.98,465982000.0,279173,Basic Materials
-VHI,Valhi Inc. Common Stock,15.55,440394551.0,5782,Basic Materials
-IPX,IperionX Limited American Depositary Share,11.67,396061210.0,170625,Basic Materials
-VGZ,Vista Gold Corp Common Stock,2.42,353250657.0,3094910,Basic Materials
-CTGO,Contango Silver & Gold Inc. Common Stock,10.43,352430941.0,549363,Basic Materials
-NL,NLI Holdings Inc. Common Stock,7.09,346692024.0,9930,Basic Materials
-RYAM,Rayonier Advanced Materials Inc. Common Stock,5.06,342279692.0,588490,Basic Materials
-NB,NioCorp Developments Ltd. Common Stock,2.205,322972500.0,2335072,Basic Materials
-TROX,Tronox Holdings plc Ordinary Shares (UK),1.97,314618184.0,1879412,Basic Materials
-CLW,Clearwater Paper Corporation Common Stock,16.975,274005646.0,351593,Basic Materials
-ALOY,REalloys Inc. Common Stock,3.77,262643350.0,1418366,Basic Materials
-IDR,Idaho Strategic Resources Inc. Common Stock,15.16,239990441.0,191379,Basic Materials
-USAU,U.S. Gold Corp. Common Stock,9.01,148923254.0,237242,Basic Materials
-LTBR,Lightbridge Corporation Common Stock,3.09,119781835.0,1234396,Basic Materials
-LCU,Lion Copper Corp. Common Shares,5.955,95224184.0,37401,Basic Materials
-EU,enCore Energy Corp. Common Shares,0.4366,85428693.0,3537065,Basic Materials
-PZG,Paramount Gold Nevada Corp. Common Stock,0.8661,74958093.0,522040,Basic Materials
-NUCL,Eagle Nuclear Energy Corp. Common stock,2.46,73022556.0,347648,Basic Materials
-JELD,JELD-WEN Holding Inc. Common Stock,0.8132,70565382.0,511819,Basic Materials
-NIOBW,NioCorp Developments Ltd. Warrant,0.445,65180391.0,117,Basic Materials
-USGO,U.S. GoldMining Inc. Common stock,4.45,64626509.0,129324,Basic Materials
-WWR,Westwater Resources Inc. Common Stock,0.3189,41895386.0,675636,Basic Materials
-XPL,Solitario Resources Corp. Common Stock,0.4011,38032387.0,205925,Basic Materials
-NUCLW,Eagle Nuclear Energy Corp. Warrants,0.19,5639954.0,60392,Basic Materials
+LIN,Linde plc Ordinary Shares,508.01,233219150570.0,1986706,Basic Materials
+SCCO,Southern Copper Corporation Common Stock,144.21,121762742390.0,1008569,Basic Materials
+NEM,Newmont Corporation,107.52,111734051251.0,7876794,Basic Materials
+FCX,Freeport-McMoRan Inc. Common Stock,51.37,73712664067.0,14087503,Basic Materials
+APD,Air Products and Chemicals Inc. Common Stock,297.835,66325891470.0,1170920,Basic Materials
+IP,International Paper Company Common Stock,29.53,15639163006.0,6402530,Basic Materials
+CDE,Coeur Mining Inc. Common Stock,12.605,12881093302.0,24655659,Basic Materials
+MP,MP Materials Corp. Common Stock,36.285,6468453509.0,6857765,Basic Materials
+CLF,Cleveland-Cliffs Inc. Common Stock,10.835,6182288107.0,25252831,Basic Materials
+AUGO,Aura Minerals Inc. Common Shares,67.81,5686196904.0,488394,Basic Materials
+FBIN,Fortune Brands Innovations Inc. Common Stock,46.59,5519780813.0,1896739,Basic Materials
+LPX,Louisiana-Pacific Corporation Common Stock,74.56,5213770615.0,1333882,Basic Materials
+TREX,Trex Company Inc. Common Stock,51.47,5143751883.0,2245126,Basic Materials
+UFPI,UFP Industries Inc. Common Stock,76.43,4172721913.0,328882,Basic Materials
+NG,NovaGold Corp Voting Common Stock,4.805,2471730993.0,4841949,Basic Materials
+USAR,USA Rare Earth Inc. Class A Common Stock,6.5,2439579545.0,11909685,Basic Materials
+SSMR,Sunshine Silver Mining & Refining Company Common Stock,12.04,1733045944.0,737034,Basic Materials
+MTX,Minerals Technologies Inc. Common Stock,54.415,1690578769.0,202243,Basic Materials
+HYMC,Hycroft Mining Holding Corporation Class A Common Stock,16.885,1573404309.0,2109190,Basic Materials
+SIND,Sinda Ltd. Common Stock,8.93,1418002603.0,339432,Basic Materials
+SLVM,Sylvamo Corporation Common Stock,35.42,1408644758.0,241158,Basic Materials
+STDN,Standard Nuclear Inc. Class A Common Stock,6.57,1036944447.0,842003,Basic Materials
+KRO,Kronos Worldwide Inc Common Stock,6.89,793021885.0,292140,Basic Materials
+LXU,LSB Industries Inc. Common Stock,9.825,707426233.0,647095,Basic Materials
+KOP,Koppers Holdings Inc. Common Stock,29.95,562952569.0,307313,Basic Materials
+DC,Dakota Gold Corp. Common Stock,3.985,534778157.0,1094512,Basic Materials
+MATV,Mativ Holdings Inc. Common Stock,9.46,522116292.0,366590,Basic Materials
+VHI,Valhi Inc. Common Stock,16.985,481035463.0,15221,Basic Materials
+MAGN,Magnera Corporation Common Stock,12.165,436723500.0,251717,Basic Materials
+IPX,IperionX Limited American Depositary Share,11.54,391649217.0,175998,Basic Materials
+NL,NLI Holdings Inc. Common Stock,7.25,354515822.0,16727,Basic Materials
+CTGO,Contango Silver & Gold Inc. Common Stock,10.04,339252795.0,367472,Basic Materials
+NB,NioCorp Developments Ltd. Common Stock,2.31,338352143.0,2003215,Basic Materials
+VGZ,Vista Gold Corp Common Stock,2.295,335004239.0,3031760,Basic Materials
+RYAM,Rayonier Advanced Materials Inc. Common Stock,4.93,333485945.0,1118143,Basic Materials
+TROX,Tronox Holdings plc Ordinary Shares (UK),1.91,305035904.0,1786203,Basic Materials
+CLW,Clearwater Paper Corporation Common Stock,16.42,265046993.0,189371,Basic Materials
+ALOY,REalloys Inc. Common Stock,3.79,264036683.0,1483318,Basic Materials
+IDR,Idaho Strategic Resources Inc. Common Stock,14.7,232708409.0,228125,Basic Materials
+USAU,U.S. Gold Corp. Common Stock,8.095,133799527.0,184649,Basic Materials
+LTBR,Lightbridge Corporation Common Stock,3.28,127147061.0,494145,Basic Materials
+LCU,Lion Copper Corp. Common Shares,5.81,92905543.0,34008,Basic Materials
+EU,enCore Energy Corp. Common Shares,0.3999,78247674.0,4986839,Basic Materials
+PZG,Paramount Gold Nevada Corp. Common Stock,0.8146,70500939.0,331146,Basic Materials
+NIOBW,NioCorp Developments Ltd. Warrant,0.4795,70233702.0,5822,Basic Materials
+JELD,JELD-WEN Holding Inc. Common Stock,0.7674,66591090.0,612494,Basic Materials
+NUCL,Eagle Nuclear Energy Corp. Common stock,2.155,63968947.0,137856,Basic Materials
+USGO,U.S. GoldMining Inc. Common stock,3.88,56348507.0,101172,Basic Materials
+WWR,Westwater Resources Inc. Common Stock,0.3032,39832804.0,1299909,Basic Materials
+XPL,Solitario Resources Corp. Common Stock,0.36,34135277.0,94891,Basic Materials
+NUCLW,Eagle Nuclear Energy Corp. Warrants,0.1904,5651827.0,32536,Basic Materials
