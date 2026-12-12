@@ -3,7 +3,7 @@ AMZN,Amazon.com Inc. Common Stock,249.9,2702203262669.0,35441883,Consumer Discre
 WMT,Walmart Inc. Common Stock,124.63,986878903388.0,19197936,Consumer Discretionary
 V,Visa Inc.,430.24,775736970840.0,4684621,Consumer Discretionary
 MA,Mastercard Incorporated Common Stock,663.45,577981792833.0,1934208,Consumer Discretionary
-COST,Costco Wholesale Corporation Common Stock,1067.2,472907641253.0,2682968,Consumer Discretionary
+COST,Costco Wholesale Corporation Common Stock,1067.2,473636171736.0,2682968,Consumer Discretionary
 PG,Procter & Gamble Company (The) Common Stock,173.72,402645287602.0,8470289,Consumer Discretionary
 HD,Home Depot Inc. (The) Common Stock,345.2,344458595664.0,3776400,Consumer Discretionary
 NFLX,Netflix Inc. Common Stock,60.0,246379554180.0,35622623,Consumer Discretionary
@@ -51,10 +51,10 @@ SN,SharkNinja Inc. Ordinary Shares,246.765,34772026544.0,1655083,Consumer Discre
 UAL,United Airlines Holdings Inc. Common Stock,102.16,33191209350.0,2916955,Consumer Discretionary
 SUNB,Sunbelt Rentals Holdings Inc. Common Stock,78.335,32079157614.0,3360242,Consumer Discretionary
 CPNG,Coupang Inc. Class A Common Stock,17.155,30746865980.0,10758962,Consumer Discretionary
-CPRT,Copart Inc. (DE) Common Stock,31.93,29579250051.0,17872325,Consumer Discretionary
 DG,Dollar General Corporation Common Stock,134.81,29440993993.0,2567323,Consumer Discretionary
 EXPE,Expedia Group Inc. Common Stock,248.27,29438442454.0,1450877,Consumer Discretionary
 CPAY,Corpay Inc. Common Stock,447.5,28627392583.0,324314,Consumer Discretionary
+CPRT,Copart Inc. (DE) Common Stock,31.93,27851339709.0,17872325,Consumer Discretionary
 ECHO,EchoStar  Corporation Common Stock,94.14,27392683512.0,2810593,Consumer Discretionary
 CASY,Casey's General Stores Inc. Common Stock,741.31,27346221656.0,538935,Consumer Discretionary
 DLTR,Dollar Tree Inc. Common Stock,144.6,26883962014.0,2074579,Consumer Discretionary
@@ -126,13 +126,13 @@ SIRI,SiriusXM Holdings Inc. Common Stock,32.26,10855061426.0,3187561,Consumer Di
 DKS,Dick's Sporting Goods Inc Common Stock,130.105,10834191381.0,3138192,Consumer Discretionary
 R,Ryder System Inc. Common Stock,275.82,10541485971.0,481759,Consumer Discretionary
 ACM,AECOM Common Stock,81.83,10540526964.0,1208691,Consumer Discretionary
+LTH,Life Time Group Holdings Inc. Common Stock,45.1,10512967895.0,4122884,Consumer Discretionary
 UHAL,U-Haul Holding Company Common Stock,54.03,10481810761.0,171533,Consumer Discretionary
 LLYVK,Liberty Live Holdings Inc. Series C Liberty Live Group Common Stock,113.41,10434342621.0,418167,Consumer Discretionary
-CHWY,Chewy Inc. Class A Common Stock,25.785,10363694115.0,18027720,Consumer Discretionary
 AIT,Applied Industrial Technologies Inc. Common Stock,282.19,10304162771.0,184605,Consumer Discretionary
 FIVE,Five Below Inc. Common Stock,192.17,10254323029.0,1028915,Consumer Discretionary
 LLYVA,Liberty Live Holdings Inc. Series A Liberty Live Group Common Stock,111.37,10246651421.0,97544,Consumer Discretionary
-LTH,Life Time Group Holdings Inc. Common Stock,45.1,10129617895.0,4122884,Consumer Discretionary
+CHWY,Chewy Inc. Class A Common Stock,25.785,10129092439.0,18027720,Consumer Discretionary
 ALSN,Allison Transmission Holdings Inc. Common Stock,122.91,10095082565.0,593051,Consumer Discretionary
 SCI,Service Corporation International Common Stock,73.865,10038795891.0,1214657,Consumer Discretionary
 DECK,Deckers Outdoor Corporation Common Stock,74.64,9962946230.0,4185224,Consumer Discretionary
@@ -223,7 +223,7 @@ FND,Floor & Decor Holdings Inc. Common Stock,46.21,4816662890.0,2285482,Consumer
 GOLF,Acushnet Holdings Corp. Common Stock,84.05,4808060750.0,180602,Consumer Discretionary
 RXO,RXO Inc. Common Stock,29.005,4784405379.0,4412125,Consumer Discretionary
 LEA,Lear Corporation Common Stock,99.16,4778722587.0,688810,Consumer Discretionary
-MTN,Vail Resorts Inc. Common Stock,132.45,4730789630.0,1875281,Consumer Discretionary
+MTN,Vail Resorts Inc. Common Stock,132.45,4731011351.0,1875281,Consumer Discretionary
 NSIT,Insight Enterprises Inc. Common Stock,163.58,4712815210.0,425983,Consumer Discretionary
 VSEC,VSE Corporation Common Stock,167.42,4699706756.0,660517,Consumer Discretionary
 LKQ,LKQ Corporation Common Stock,18.575,4688294280.0,3660087,Consumer Discretionary
@@ -254,7 +254,7 @@ TDW,Tidewater Inc. Common Stock,77.34,3841050574.0,444245,Consumer Discretionary
 PTRN,Pattern Group Inc. Series A Common Stock,21.215,3748705499.0,1034406,Consumer Discretionary
 ABG,Asbury Automotive Group Inc Common Stock,207.14,3719110458.0,238963,Consumer Discretionary
 BATRK,Atlanta Braves Holdings Inc. Series C Common Stock,57.1,3682893814.0,675224,Consumer Discretionary
-KFY,Korn Ferry Common Stock,67.09,3660353314.0,796075,Consumer Discretionary
+KFY,Korn Ferry Common Stock,67.09,3662786735.0,796075,Consumer Discretionary
 ASO,Academy Sports and Outdoors Inc. Common Stock,59.42,3606684548.0,1937263,Consumer Discretionary
 BRC,Brady Corporation Common Stock,76.87,3594921330.0,805483,Consumer Discretionary
 HNI,HNI Corporation Common Stock,49.68,3590538637.0,417779,Consumer Discretionary
@@ -304,8 +304,8 @@ PAYO,Payoneer Global Inc. Common Stock,7.195,2452912040.0,3358380,Consumer Discr
 GCT,GigaCloud Technology Inc Class A Ordinary Shares,68.76,2449507890.0,330720,Consumer Discretionary
 PHIN,PHINIA Inc. Common Stock,68.055,2447236159.0,297688,Consumer Discretionary
 PTON,Peloton Interactive Inc. Class A Common Stock,5.47,2438801836.0,9636615,Consumer Discretionary
-WLYB,John Wiley & Sons Inc. Common Stock,47.96,2434621776.0,1486,Consumer Discretionary
-WLY,John Wiley & Sons Inc. Common Stock,47.79,2425991966.0,659555,Consumer Discretionary
+WLYB,John Wiley & Sons Inc. Common Stock,47.96,2415417441.0,1486,Consumer Discretionary
+WLY,John Wiley & Sons Inc. Common Stock,47.79,2406855703.0,659555,Consumer Discretionary
 DNOW,DNOW Inc. Common Stock,13.23,2385016209.0,1486492,Consumer Discretionary
 ALGT,Allegiant Travel Company Common Stock,86.21,2354175696.0,394889,Consumer Discretionary
 SHO,Sunstone Hotel Investors Inc. Sunstone Hotel Investors Inc. Common Shares,13.23,2336088004.0,1128805,Consumer Discretionary
@@ -394,7 +394,7 @@ YELP,Yelp Inc. Common Stock,18.615,1014385278.0,1132035,Consumer Discretionary
 TPB,Turning Point Brands Inc. Common Stock,50.965,1013273949.0,418068,Consumer Discretionary
 LZB,La-Z-Boy Incorporated Common Stock,26.015,1013225742.0,728771,Consumer Discretionary
 CODI,D/B/A Compass Diversified Holdings Shares of Beneficial Interest,13.33,1002895427.0,347098,Consumer Discretionary
-ODC,Oil-Dri Corporation Of America Common Stock,69.29,999170046.0,148147,Consumer Discretionary
+ODC,Oil-Dri Corporation Of America Common Stock,69.29,1002794883.0,148147,Consumer Discretionary
 GT,The Goodyear Tire & Rubber Company Common Stock,3.37,970399817.0,8899541,Consumer Discretionary
 SMP,Standard Motor Products Inc. Common Stock,43.235,965948199.0,179338,Consumer Discretionary
 DLX,Deluxe Corporation Common Stock,21.025,965108746.0,563201,Consumer Discretionary
@@ -419,7 +419,7 @@ DFH,Dream Finders Homes Inc. Class A Common Stock,8.825,798972416.0,1116072,Cons
 KODK,Eastman Kodak Company Common New,8.1,794610000.0,873384,Consumer Discretionary
 KPLT,Katapult Holdings Inc. Common Stock,8.75,742429231.0,159686,Consumer Discretionary
 BBSI,Barrett Business Services Inc. Common Stock,29.46,705988484.0,132897,Consumer Discretionary
-DAKT,Daktronics Inc. Common Stock,14.6,702152690.0,3827403,Consumer Discretionary
+DAKT,Daktronics Inc. Common Stock,14.6,699206191.0,3827403,Consumer Discretionary
 RSVR,Reservoir Media Inc. Common Stock,10.52,694439160.0,72432,Consumer Discretionary
 PHR,Phreesia Inc. Common Stock,11.11,694062276.0,611898,Consumer Discretionary
 DJCO,Daily Journal Corp. (S.C.) Common Stock,494.52,681424823.0,24506,Consumer Discretionary
@@ -437,12 +437,12 @@ CASS,Cass Information Systems Inc Common Stock,48.49,620455735.0,74196,Consumer 
 MOV,Movado Group Inc. Common Stock,27.46,612757104.0,94630,Consumer Discretionary
 PANL,Pangaea Logistics Solutions Ltd. Common Shares,9.15,599085014.0,253549,Consumer Discretionary
 OI,O-I Glass Inc. Common Stock,3.835,590370788.0,3642925,Consumer Discretionary
+WOOF,Petco Health and Wellness Company Inc. Class A Common Stock,1.745,568677546.0,14927132,Consumer Discretionary
 FOSL,Fossil Group Inc. Common Stock,9.44,564577806.0,712939,Consumer Discretionary
-WOOF,Petco Health and Wellness Company Inc. Class A Common Stock,1.745,557178500.0,14927132,Consumer Discretionary
 PZZA,Papa John's International Inc. Common Stock,16.885,556248330.0,1608933,Consumer Discretionary
 HMH,HMH Holding Inc. Class A Common Stock,12.5,551164413.0,113370,Consumer Discretionary
+BNED,Barnes & Noble Education Inc Common Stock,15.565,541061549.0,684651,Consumer Discretionary
 FUBO,FuboTV Inc. Class A Common Stock,4.9499,540761943.0,2229424,Consumer Discretionary
-BNED,Barnes & Noble Education Inc Common Stock,15.565,539560414.0,684651,Consumer Discretionary
 BRCB,Black Rock Coffee Bar Inc. Class A Common Stock,10.56,529575985.0,283612,Consumer Discretionary
 LYTS,LSI Industries Inc. Common Stock,13.86,517280744.0,276302,Consumer Discretionary
 RMR,The RMR Group Inc. Class A Common Stock,16.03,516244948.0,132010,Consumer Discretionary
@@ -468,6 +468,7 @@ BXC,Bluelinx Holdings Inc. Common Stock,54.37,427595529.0,71250,Consumer Discret
 EVGO,EVgo Inc. Class A Common Stock,1.355,426731939.0,5312773,Consumer Discretionary
 STRZ,Starz Entertainment Corp. Common Shares,24.7,426286605.0,109439,Consumer Discretionary
 KELYA,Kelly Services Inc. Class A Common Stock,12.22,425759293.0,268130,Consumer Discretionary
+ASPN,Aspen Aerogels Inc. Common Stock,4.505,424048613.0,2048137,Consumer Discretionary
 GRPN,Groupon Inc. Common Stock,10.55,422065494.0,1413008,Consumer Discretionary
 SGU,Star Group L.P. Common Stock,12.84,421154748.0,15424,Consumer Discretionary
 HCMA,HCM III Acquisition Corp. Class A Ordinary Share,10.4,403650000.0,3609,Consumer Discretionary
@@ -480,7 +481,6 @@ HBB,Hamilton Beach Brands Holding Company Class A Common Stock ,28.82,387315727.
 SDHC,Smith Douglas Homes Corp. Class A Common Stock,7.61,386650082.0,52878,Consumer Discretionary
 QVCG,QVC Group Inc. Common Stock,7.62,380999215.0,386121,Consumer Discretionary
 JAKK,JAKKS Pacific Inc. Common Stock,32.7,376677578.0,80183,Consumer Discretionary
-ASPN,Aspen Aerogels Inc. Common Stock,4.505,374493613.0,2048137,Consumer Discretionary
 HYLN,Hyliion Holdings Corp. Class A Common Stock,2.045,365899214.0,1041820,Consumer Discretionary
 HOV,Hovnanian Enterprises Inc. Class A Common Stock,60.9175,363061599.0,119312,Consumer Discretionary
 RCKY,Rocky Brands Inc. Common Stock,47.83,360196586.0,21315,Consumer Discretionary
@@ -497,7 +497,7 @@ RPAY,Repay Holdings Corporation Class A Common Stock,3.6,323038940.0,559894,Cons
 PUSA,Powerus Corporation Common Stock,1.87,319468333.0,1095339,Consumer Discretionary
 III,Information Services Group Inc. Common Stock,6.39,304229632.0,252309,Consumer Discretionary
 PMTS,CPI Card Group Inc. Common Stock,26.09,303486498.0,62679,Consumer Discretionary
-CTRN,Citi Trends Inc. Common Stock,35.47,295800185.0,177012,Consumer Discretionary
+CTRN,Citi Trends Inc. Common Stock,35.47,295743007.0,177012,Consumer Discretionary
 CPS,Cooper-Standard Holdings Inc. Common Stock,16.57,294473142.0,238387,Consumer Discretionary
 CAL,Caleres Inc. Common Stock,8.47,292324754.0,972316,Consumer Discretionary
 ESCA,Escalade Incorporated Common Stock,20.8,286148387.0,32576,Consumer Discretionary
@@ -507,9 +507,9 @@ SFIX,Stitch Fix Inc. Class A Common Stock,2.23,281997591.0,4420460,Consumer Disc
 SPIR,Spire Global Inc. Class A Common Stock,6.91,279377996.0,344241,Consumer Discretionary
 ELA,Envela Corporation Common Stock,10.78,279159322.0,64005,Consumer Discretionary
 LVWR,LiveWire Group Inc. Common Stock,1.33,273200153.0,463683,Consumer Discretionary
+JACK,Jack In The Box Inc. Common Stock,13.555,261547236.0,1178253,Consumer Discretionary
 FLXS,Flexsteel Industries Inc. Common Stock,62.75,261163806.0,30082,Consumer Discretionary
 ACU,Acme United Corporation. Common Stock,65.59,260244395.0,29125,Consumer Discretionary
-JACK,Jack In The Box Inc. Common Stock,13.555,259975818.0,1178253,Consumer Discretionary
 EVI,EVI Industries Inc.  Common Stock,17.7,259843965.0,56338,Consumer Discretionary
 SHOE,Shoe Station Group Inc. Common Stock,9.57,253060189.0,1073307,Consumer Discretionary
 BBW,Build-A-Bear Workshop Inc. Common Stock,20.54,253039141.0,751850,Consumer Discretionary
@@ -519,7 +519,7 @@ PACK,Ranpak Holdings Corp Class A Common Stock,2.785,238915252.0,630449,Consumer
 STRT,STRATTEC SECURITY CORPORATION Common Stock,58.87,237220550.0,32736,Consumer Discretionary
 AENT,Alliance Entertainment Holding Corporation Class A Common Stock,4.645,236800381.0,29942,Consumer Discretionary
 XPOF,Xponential Fitness Inc. Class A Common Stock,4.79,236587680.0,651066,Consumer Discretionary
-KRUS,Kura Sushi USA Inc. Class A Common Stock,19.41,235903608.0,304520,Consumer Discretionary
+KRUS,Kura Sushi USA Inc. Class A Common Stock,19.41,235904190.0,304520,Consumer Discretionary
 SMHI,SEACOR Marine Holdings Inc. Common Stock ,8.59,233228138.0,116183,Consumer Discretionary
 RDIB,Reading International Inc Class B Common Stock,10.11,231419184.0,6498,Consumer Discretionary
 RCMT,RCM Technologies Inc. Common Stock,31.57,225132394.0,24303,Consumer Discretionary
@@ -540,7 +540,7 @@ DBI,Designer Brands Inc. Class A Common Stock,3.74,191471368.0,1092855,Consumer 
 EML,Eastern Company (The) Common Stock,31.15,187620686.0,50459,Consumer Discretionary
 DIBS,1stdibs.com Inc. Common Stock,5.38,183194315.0,91018,Consumer Discretionary
 SPCE,Virgin Galactic Holdings Inc. Common Stock,1.195,181259979.0,4153696,Consumer Discretionary
-JILL,J. Jill Inc. Common Stock,11.95,177612575.0,644808,Consumer Discretionary
+JILL,J. Jill Inc. Common Stock,11.95,175923168.0,644808,Consumer Discretionary
 VRA,Vera Bradley Inc. Common Stock,6.12,175574624.0,2107150,Consumer Discretionary
 ZUMZ,Zumiez Inc. Common Stock,11.48,175258341.0,420265,Consumer Discretionary
 AMWL,American Well Corporation Class A Common Stock,10.1,173925495.0,187598,Consumer Discretionary
@@ -606,7 +606,7 @@ TZOO,Travelzoo Common Stock,5.99,59702270.0,65958,Consumer Discretionary
 GRWG,GrowGeneration Corp. Common Stock,1.01,59205185.0,253968,Consumer Discretionary
 DTI,Drilling Tools International Corporation Common Stock,1.67,58921314.0,31759,Consumer Discretionary
 DIT,AMCON Distributing Company Common Stock,58.75,58672333.0,739,Consumer Discretionary
-SPWH,Sportsman's Warehouse Holdings Inc. Common Stock,1.37,53623807.0,1041858,Consumer Discretionary
+SPWH,Sportsman's Warehouse Holdings Inc. Common Stock,1.37,53740820.0,1041858,Consumer Discretionary
 MDIA,Mediaco Holding Inc. Class A Common Stock ,0.6271,52688853.0,22156,Consumer Discretionary
 BZFD,BuzzFeed Inc. Class A Common Stock,0.5861,52649154.0,520820,Consumer Discretionary
 PRTS,CarParts.com Inc. Common Stock,6.385,51642404.0,9687,Consumer Discretionary
@@ -643,6 +643,7 @@ STRR,Star Equity Holdings Inc. Common Stock,8.73,32319630.0,12554,Consumer Discr
 GAIA,Gaia Inc. Class A Common Stock,1.25,31782241.0,79270,Consumer Discretionary
 RAVE,Rave Restaurant Group Inc. Common Stock,2.118,30187663.0,77835,Consumer Discretionary
 STKS,The ONE Group Hospitality Inc. Common Stock,0.94,30027759.0,36097,Consumer Discretionary
+AOMC,American Ocean Minerals Corporation Common Stock,12.4001,29110078.0,34988,Consumer Discretionary
 TOON,Kartoon Studios Inc. Common Stock,0.465,29038267.0,362988,Consumer Discretionary
 SCWO,374Water Inc. Common Stock,1.61,28885194.0,49072,Consumer Discretionary
 GAME,GameSquare Holdings Inc. Common Stock,1.58,28525704.0,44457,Consumer Discretionary
@@ -650,7 +651,7 @@ SWAG,Stran & Company Inc. Common Stock,1.455,26997199.0,83153,Consumer Discretio
 GENK,GEN Restaurant Group Inc. Class A Common Stock,0.7668,26887594.0,15582200,Consumer Discretionary
 AMCI,AMC Robotics Corporation Common Stock,1.1,26278627.0,140156,Consumer Discretionary
 THRY,Thryv Holdings Inc. Common Stock,0.5902,26236734.0,946751,Consumer Discretionary
-DLHC,DLH Holdings Corp.,1.77,25652672.0,59503,Consumer Discretionary
+DLHC,DLH Holdings Corp.,1.77,26033312.0,59503,Consumer Discretionary
 CRWS,Crown Crafts Inc Common Stock,2.25,24461541.0,39654,Consumer Discretionary
 LVO,LiveOne Inc. Common Stock,1.74,24105407.0,130194,Consumer Discretionary
 VRM,Vroom Inc. Common Stock,4.43,23367825.0,2029,Consumer Discretionary
@@ -717,6 +718,7 @@ CTNT,Cheetah Net Supply Chain Service Inc Class A Common Stock,1.39,1992489.0,13
 WORX,SCWorx Corp. Common Stock,1.19,1650648.0,107355,Consumer Discretionary
 DBGI,Digital Brands Group Inc. Common Stock,0.1376,1630837.0,1881587,Consumer Discretionary
 JTAI,Jet.AI Inc. Common Stock,0.4135,1481038.0,3989681,Consumer Discretionary
+CAPS,Capstone Holding Corp. Common Stock,0.9787,915461.0,20180,Consumer Discretionary
 IPW,iPower Inc. Common Stock,1.1,882558.0,46288,Consumer Discretionary
 EVRLW,Everli Global Holdings Inc.  Warrant,0.022,532189.0,13581,Consumer Discretionary
 GNLN,Greenlane Holdings Inc. Class A Common Stock,0.4884,524280.0,11860,Consumer Discretionary
@@ -724,5 +726,5 @@ TRUG,TruGolf Holdings Inc. Class A Common Stock,0.6951,389538.0,179848,Consumer 
 DFNSW,T3 Defense Inc. Warrants,0.0591,334230.0,100556,Consumer Discretionary
 UK,Ucommune International Ltd Class A Ordinary Shares,0.3215,217961.0,229867,Consumer Discretionary
 AERTW,Aeries Technology Inc. Warrant,0.01,55290.0,6440,Consumer Discretionary
-EURKR,Eureka Acquisition Corp Right,0.2747,0.0,913,Consumer Discretionary
 EURKU,Eureka Acquisition Corp Unit,11.81,0.0,50,Consumer Discretionary
+EURKR,Eureka Acquisition Corp Right,0.2747,0.0,913,Consumer Discretionary

@@ -3,7 +3,7 @@ AAPL,Apple Inc. Common Stock,341.39,4961141612980.0,40289251,Technology
 GOOGL,Alphabet Inc. Class A Common Stock,271.9,3342738600000.0,35049938,Technology
 GOOG,Alphabet Inc. Class C Capital Stock,268.34,3298971960000.0,24636899,Technology
 MSFT,Microsoft Corporation Common Stock,441.28,3277031131907.0,25869301,Technology
-NVDA,NVIDIA Corporation Common Stock,125.51,3024791000000.0,269217180,Technology
+NVDA,NVIDIA Corporation Common Stock,125.51,3012240000000.0,269217180,Technology
 AMZN,Amazon.com Inc. Common Stock,249.9,2702203262669.0,35441883,Consumer Discretionary
 META,Meta Platforms Inc. Class A Common Stock,649.37,1659946382461.0,14897144,Technology
 AVGO,Broadcom Inc. Common Stock,322.24,1538254487698.0,57158658,Technology
@@ -19,7 +19,7 @@ XOM,ExxonMobil Holdings Corporation Common Stock,161.01,656795605708.0,11117501,
 JNJ,Johnson & Johnson Common Stock,257.145,619027798351.0,8030740,Health Care
 MA,Mastercard Incorporated Common Stock,663.45,577981792833.0,1934208,Consumer Discretionary
 ABBV,AbbVie Inc. Common Stock,292.94,517805520680.0,6571747,Health Care
-COST,Costco Wholesale Corporation Common Stock,1067.2,472907641253.0,2682968,Consumer Discretionary
+COST,Costco Wholesale Corporation Common Stock,1067.2,473636171736.0,2682968,Consumer Discretionary
 CSCO,Cisco Systems Inc. Common Stock (DE),116.09,457678809681.0,27845057,Telecommunications
 PLTR,Palantir Technologies Inc. Class A Common Stock,180.72,435444383501.0,17905873,Technology
 CVX,Chevron Corporation Common Stock,210.05,412836825144.0,7909744,Energy
@@ -283,7 +283,7 @@ PCG,Pacific Gas & Electric Co. Common Stock,14.0,37522426102.0,20295882,Utilitie
 PRU,Prudential Financial Inc. Common Stock,109.09,37417870000.0,2625849,Finance
 PEG,Public Service Enterprise Group Incorporated Common Stock,73.7,36740586233.0,2785121,Utilities
 CCI,Crown Castle Inc. Common Stock,86.18,36667968868.0,2413634,Real Estate
-P,Everpure Inc. Class A common stock,109.12,36361757629.0,2538323,Technology
+P,Everpure Inc. Class A common stock,109.12,36513207787.0,2538323,Technology
 VMC,Vulcan Materials Company (Holding Company) Common Stock,281.095,36076975302.0,1193376,Industrials
 FOX,Fox Corporation Class B Common Stock,63.48,35948813761.0,851598,Industrials
 HSY,The Hershey Company Common Stock,178.645,35904141593.0,2011906,Consumer Staples
@@ -318,7 +318,6 @@ AEE,Ameren Corporation Common Stock,109.15,30227727143.0,2221733,Utilities
 ADM,Archer-Daniels-Midland Company Common Stock,63.08,30020982631.0,3657238,Consumer Staples
 TDY,Teledyne Technologies Incorporated Common Stock,645.42,29712824260.0,272403,Industrials
 KHC,The Kraft Heinz Company Common Stock,25.005,29601642795.0,24297672,Consumer Staples
-CPRT,Copart Inc. (DE) Common Stock,31.93,29579250051.0,17872325,Consumer Discretionary
 DG,Dollar General Corporation Common Stock,134.81,29440993993.0,2567323,Consumer Discretionary
 EXPE,Expedia Group Inc. Common Stock,248.27,29438442454.0,1450877,Consumer Discretionary
 RJF,Raymond James Financial Inc. Common Stock,153.98,29429917464.0,1085999,Finance
@@ -333,6 +332,7 @@ VLTO,Veralto Corp Common Stock ,115.565,28098684891.0,2010662,Industrials
 WRB,W.R. Berkley Corporation Common Stock,75.63,28097738139.0,1797936,Finance
 CTSH,Cognizant Technology Solutions Corporation Class A Common Stock,62.66,28010926431.0,3725283,Technology
 MTB,M&T Bank Corporation Common Stock,195.04,27975451812.0,1167908,Finance
+CPRT,Copart Inc. (DE) Common Stock,31.93,27851339709.0,17872325,Consumer Discretionary
 CINF,Cincinnati Financial Corporation Common Stock,180.69,27737780444.0,496769,Finance
 EME,EMCOR Group Inc. Common Stock,631.19,27634763105.0,301578,Industrials
 ECHO,EchoStar  Corporation Common Stock,94.14,27392683512.0,2810593,Consumer Discretionary

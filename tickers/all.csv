@@ -3,7 +3,7 @@ AAPL,Apple Inc. Common Stock,341.39,4961141612980.0,40289251,Technology
 GOOGL,Alphabet Inc. Class A Common Stock,271.9,3342738600000.0,35049938,Technology
 GOOG,Alphabet Inc. Class C Capital Stock,268.34,3298971960000.0,24636899,Technology
 MSFT,Microsoft Corporation Common Stock,441.28,3277031131907.0,25869301,Technology
-NVDA,NVIDIA Corporation Common Stock,125.51,3024791000000.0,269217180,Technology
+NVDA,NVIDIA Corporation Common Stock,125.51,3012240000000.0,269217180,Technology
 AMZN,Amazon.com Inc. Common Stock,249.9,2702203262669.0,35441883,Consumer Discretionary
 SPCX,Space Exploration Technologies Corp. Class A Common Stock,139.17,1890076636382.0,94417565,Technology
 META,Meta Platforms Inc. Class A Common Stock,649.37,1659946382461.0,14897144,Technology
@@ -24,7 +24,7 @@ MA,Mastercard Incorporated Common Stock,663.45,577981792833.0,1934208,Consumer D
 ABBV,AbbVie Inc. Common Stock,292.94,517805520680.0,6571747,Health Care
 GOOGM,Alphabet Inc. Depositary Shares representing a 1/20th Interest in a Share of Series A Mandatory Convertible Preferred Stock,40.67,499996980000.0,1392531,Technology
 GOOGN,Alphabet Inc. Depositary Shares representing a 1/20th Interest in a Share of Series B Mandatory Convertible Preferred Stock,40.4,496677600000.0,3140030,Technology
-COST,Costco Wholesale Corporation Common Stock,1067.2,472907641253.0,2682968,Consumer Discretionary
+COST,Costco Wholesale Corporation Common Stock,1067.2,473636171736.0,2682968,Consumer Discretionary
 CSCO,Cisco Systems Inc. Common Stock (DE),116.09,457678809681.0,27845057,Telecommunications
 PLTR,Palantir Technologies Inc. Class A Common Stock,180.72,435444383501.0,17905873,Technology
 CVX,Chevron Corporation Common Stock,210.05,412836825144.0,7909744,Energy
@@ -302,7 +302,7 @@ PRU,Prudential Financial Inc. Common Stock,109.09,37417870000.0,2625849,Finance
 INSM,Insmed Incorporated Common Stock,170.44,37391179866.0,4397106,Health Care
 PEG,Public Service Enterprise Group Incorporated Common Stock,73.7,36740586233.0,2785121,Utilities
 CCI,Crown Castle Inc. Common Stock,86.18,36667968868.0,2413634,Real Estate
-P,Everpure Inc. Class A common stock,109.12,36361757629.0,2538323,Technology
+P,Everpure Inc. Class A common stock,109.12,36513207787.0,2538323,Technology
 HBANM,Huntington Bancshares Incorporated Depositary Shares each representing a 1/1000th interest in a share of Huntington Series I Preferred Stock,18.0,36276970518.0,44474,Finance
 VMC,Vulcan Materials Company (Holding Company) Common Stock,281.095,36076975302.0,1193376,Industrials
 FOX,Fox Corporation Class B Common Stock,63.48,35948813761.0,851598,Industrials
@@ -350,7 +350,6 @@ AGNCM,AGNC Investment Corp. Depositary Shares rep 6.875% Series D Fixed-to-Float
 AGNCL,AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 7.75% Series G Fixed-Rate Reset Cumulative Redeemable Preferred Stock,23.39,29794313966.0,12056,Real Estate
 TDY,Teledyne Technologies Incorporated Common Stock,645.42,29712824260.0,272403,Industrials
 KHC,The Kraft Heinz Company Common Stock,25.005,29601642795.0,24297672,Consumer Staples
-CPRT,Copart Inc. (DE) Common Stock,31.93,29579250051.0,17872325,Consumer Discretionary
 DG,Dollar General Corporation Common Stock,134.81,29440993993.0,2567323,Consumer Discretionary
 EXPE,Expedia Group Inc. Common Stock,248.27,29438442454.0,1450877,Consumer Discretionary
 RJF,Raymond James Financial Inc. Common Stock,153.98,29429917464.0,1085999,Finance
@@ -369,6 +368,7 @@ WRB,W.R. Berkley Corporation Common Stock,75.63,28097738139.0,1797936,Finance
 FWONK,Liberty Media Corporation Series C Common Stock,111.7,28014332745.0,4053275,Industrials
 CTSH,Cognizant Technology Solutions Corporation Class A Common Stock,62.66,28010926431.0,3725283,Technology
 MTB,M&T Bank Corporation Common Stock,195.04,27975451812.0,1167908,Finance
+CPRT,Copart Inc. (DE) Common Stock,31.93,27851339709.0,17872325,Consumer Discretionary
 CINF,Cincinnati Financial Corporation Common Stock,180.69,27737780444.0,496769,Finance
 EME,EMCOR Group Inc. Common Stock,631.19,27634763105.0,301578,Industrials
 MCHPP,Microchip Technology Incorporated Depositary Shares Each Representing a 1/20th Interest in a Share of 7.50% Series A Mandatory Convertible Preferred Stock,50.4998,27483184319.0,151265,Technology
@@ -402,8 +402,8 @@ PPL,PPL Corporation Common Stock,33.73,25390184137.0,11252809,Utilities
 OMC,Omnicom Group Inc. Common Stock,91.82,25052854512.0,3043860,Consumer Discretionary
 HAL,Halliburton Company Common Stock,30.245,25016436214.0,10756815,Energy
 STRD,Strategy Inc 10.00% Series A Perpetual Stride Preferred Stock,58.85,24855568622.0,95034,Technology
+CRWV,CoreWeave Inc. Class A Common Stock,43.93,24738113055.0,43285345,Technology
 BRO,Brown & Brown Inc. Common Stock,73.73,24455638552.0,2233648,Finance
-CRWV,CoreWeave Inc. Class A Common Stock,43.93,24430603055.0,43285345,Technology
 CBRS,Cerebras Systems Inc. Class A Common Stock,100.44,24407257880.0,6128351,Technology
 STRK,Strategy Inc 8.00% Series A Perpetual Strike Preferred Stock,57.27,24188248343.0,108938,Technology
 STE,STERIS plc (Ireland) Ordinary Shares,249.045,24184017796.0,597583,Health Care
@@ -424,7 +424,7 @@ GPN,Global Payments Inc. Common Stock,86.47,22883058491.0,2971832,Consumer Discr
 PHM,PulteGroup Inc. Common Stock,123.7,22771531470.0,2189264,Consumer Discretionary
 MKL,Markel Group Inc. Common Stock,1859.55,22741115686.0,51862,Finance
 RL,Ralph Lauren Corporation Common Stock,382.02,22578034872.0,990040,Industrials
-ARXS,Arxis Inc. Class A Common Stock,52.17,22470760636.0,2063242,Industrials
+ARXS,Arxis Inc. Class A Common Stock,52.17,22270106834.0,2063242,Industrials
 THC,Tenet Healthcare Corporation Common Stock,278.4,22157299200.0,627910,Health Care
 RGLD,Royal Gold Inc. Common Stock,261.72,22126962462.0,589277,Industrials
 VTRS,Viatris Inc. Common Stock,19.29,22115111722.0,8429592,Health Care
@@ -528,10 +528,10 @@ SOFI,SoFi Technologies Inc. Common Stock  ,12.65,16417681655.0,63303567,Finance
 HAS,Hasbro Inc. Common Stock,117.36,16414273445.0,3483919,Consumer Discretionary
 CRDO,Credo Technology Group Holding Ltd Ordinary Shares,86.75,16403728224.0,7269099,Technology
 JLL,Jones Lang LaSalle Incorporated Common Stock,357.99,16352740483.0,782147,Finance
+RIVN,Rivian Automotive Inc. Class A Common Stock,11.015,16297947329.0,41813034,Industrials
 RGA,Reinsurance Group of America Incorporated Common Stock,250.09,16268331992.0,757388,Finance
 TME,Tencent Music Entertainment Group American Depositary Shares each representing two Class A Ordinary Shares,10.33,16258433485.0,8446447,Consumer Discretionary
 CHRW,C.H. Robinson Worldwide Inc. Common Stock,139.92,16229246363.0,2606408,Industrials
-RIVN,Rivian Automotive Inc. Class A Common Stock,11.015,16077589148.0,41813034,Industrials
 CACI,CACI International Inc. Class A Common Stock,723.4,16068041439.0,201358,Technology
 ULS,UL Solutions Inc. Class A Common Stock,79.2,15990713402.0,502483,Health Care
 MAS,Masco Corporation Common Stock,82.63,15928510981.0,2083701,Industrials
@@ -596,11 +596,11 @@ DOC,Healthpeak Properties Inc. Common Stock,19.725,13601250508.0,9198815,Real Es
 AVY,Avery Dennison Corporation Common Stock,179.805,13577333930.0,357302,Consumer Discretionary
 BTSG,BrightSpring Health Services Inc. Common Stock,68.02,13534933308.0,1977121,Health Care
 MOD,Modexus Solutions Inc. Common Stock,252.91,13454032531.0,8975057,Consumer Discretionary
+SAIL,SailPoint Inc. Common Stock,23.385,13453897042.0,8619321,Technology
 LOGI,Logitech International S.A. Ordinary Shares,94.65,13423125190.0,728099,Technology
 DT,Dynatrace Inc. Common Stock,46.69,13397421570.0,3110937,Technology
 FICO,Fair Isaac Corporation Common Stock,624.97,13362439197.0,583657,Consumer Discretionary
 BURL,Burlington Stores Inc. Common Stock,213.63,13358450318.0,1674074,Consumer Discretionary
-SAIL,SailPoint Inc. Common Stock,23.385,13350768538.0,8619321,Technology
 MAA,Mid-America Apartment Communities Inc. Common Stock,115.03,13342699061.0,1309094,Real Estate
 KKRS,KKR Group Finance Co. IX LLC 4.625% Subordinated Notes due 2061,14.95,13337486033.0,63916,Finance
 CART,Maplebear Inc. Common Stock,56.34,13331739271.0,1635174,Consumer Discretionary
@@ -699,12 +699,12 @@ HZN,Bright Horizon Energy Corporation Common Stock,77.15,10548318629.0,1971819,U
 R,Ryder System Inc. Common Stock,275.82,10541485971.0,481759,Consumer Discretionary
 OGE,OGE Energy Corp Common Stock,50.99,10540957465.0,1396619,Utilities
 ACM,AECOM Common Stock,81.83,10540526964.0,1208691,Consumer Discretionary
+LTH,Life Time Group Holdings Inc. Common Stock,45.1,10512967895.0,4122884,Consumer Discretionary
 HRL,Hormel Foods Corporation Common Stock,19.065,10492996835.0,7104573,Consumer Staples
 UHAL,U-Haul Holding Company Common Stock,54.03,10481810761.0,171533,Consumer Discretionary
 LLYVK,Liberty Live Holdings Inc. Series C Liberty Live Group Common Stock,113.41,10434342621.0,418167,Consumer Discretionary
 KRYS,Krystal Biotech Inc. Common Stock,351.56,10417943416.0,166239,Health Care
 EVR,Evercore Inc. Class A Common Stock,274.15,10412437965.0,436152,Finance
-CHWY,Chewy Inc. Class A Common Stock,25.785,10363694115.0,18027720,Consumer Discretionary
 EGP,EastGroup Properties Inc. Common Stock,192.58,10355921134.0,585772,Real Estate
 AIT,Applied Industrial Technologies Inc. Common Stock,282.19,10304162771.0,184605,Consumer Discretionary
 UHS,Universal Health Services Inc. Common Stock,178.37,10283408109.0,813895,Health Care
@@ -715,7 +715,7 @@ FIVE,Five Below Inc. Common Stock,192.17,10254323029.0,1028915,Consumer Discreti
 LLYVA,Liberty Live Holdings Inc. Series A Liberty Live Group Common Stock,111.37,10246651421.0,97544,Consumer Discretionary
 ALGN,Align Technology Inc. Common Stock,144.96,10217803203.0,897067,Health Care
 TGTX,TG Therapeutics Inc. Common Stock,67.47,10197943888.0,1349124,Health Care
-LTH,Life Time Group Holdings Inc. Common Stock,45.1,10129617895.0,4122884,Consumer Discretionary
+CHWY,Chewy Inc. Class A Common Stock,25.785,10129092439.0,18027720,Consumer Discretionary
 ALSN,Allison Transmission Holdings Inc. Common Stock,122.91,10095082565.0,593051,Consumer Discretionary
 DVA,DaVita Inc. Common Stock,160.43,10091047000.0,509127,Health Care
 AGNC,AGNC Investment Corp. Common Stock,7.92,10088540685.0,42520451,Real Estate
@@ -767,7 +767,7 @@ ZETA,Zeta Global Holdings Corp. Class A Common Stock,34.11,9061627705.0,3845375,
 SATA,Strive Inc. Variable Rate Series A Perpetual Preferred Stock,70.76,9046944441.0,337627,Finance
 SNAP,Snap Inc. Class A Common Stock,5.235,9038629297.0,26658509,Technology
 KNSL,Kinsale Capital Group Inc. Common Stock,401.27,9032565630.0,148382,Finance
-UMBF,UMB Financial Corporation Common Stock,118.37,8990515181.0,1071719,Finance
+UMBF,UMB Financial Corporation Common Stock,118.37,8990857980.0,1071719,Finance
 DOCN,DigitalOcean Holdings Inc. Common Stock,75.83,8947698481.0,1667731,Technology
 HLI,Houlihan Lokey Inc. Class A Common Stock,128.81,8941513345.0,592537,Finance
 JEF,Jefferies Financial Group Inc. Common Stock,38.71,8890511648.0,1901879,Finance
@@ -871,7 +871,7 @@ FR,First Industrial Realty Trust Inc. Common Stock,53.67,7115448487.0,1088275,Re
 HUT,Hut 8 Corp. Common Stock,59.23,7109824442.0,4062617,Finance
 IESC,IES Holdings Inc. Common Stock,178.04,7105920195.0,326286,Industrials
 KMX,CarMax Inc,50.06,7105656918.0,1567422,Consumer Discretionary
-AVAV,AeroVironment Inc. Common Stock,139.7,7099652069.0,2694980,Industrials
+AVAV,AeroVironment Inc. Common Stock,139.7,7099231153.0,2694980,Industrials
 VFC,V.F. Corporation Common Stock,17.96,7069757554.0,8178094,Industrials
 MSA,MSA Safety Incorporated Common Stock,183.0,7049448042.0,277347,Health Care
 MBGL,Mobility Global Inc. Common Stock,23.85,7037590266.0,3876928,Consumer Discretionary
@@ -901,7 +901,7 @@ PPC,Pilgrim's Pride Corporation Common Stock,28.75,6845720288.0,903238,Consumer 
 LNC,Lincoln National Corporation Common Stock,35.95,6845709223.0,3161569,Finance
 LINE,Lineage Inc. Common Stock,29.98,6827957652.0,4318336,Real Estate
 AAON,AAON Inc. Common Stock,82.66,6816353143.0,1279495,Industrials
-ESE,ESCO Technologies Inc. Common Stock,219.41,6804416422.0,258855,Telecommunications
+ESE,ESCO Technologies Inc. Common Stock,219.41,6811024832.0,258855,Telecommunications
 BOKF,BOK Financial Corporation Common Stock,111.78,6791615646.0,242111,Finance
 CHE,Chemed Corp,521.715,6790076379.0,174699,Health Care
 WAL,Western Alliance Bancorporation Common Stock (DE),63.03,6778881290.0,1716129,Finance
@@ -921,7 +921,7 @@ CHRD,Chord Energy Corporation Common Stock,123.9,6589397613.0,821558,Energy
 PRS,Prudential Financial Inc. 5.625% Junior Subordinated Notes due 2058,18.71,6585920000.0,206759,Finance
 NE,Noble Corporation plc A Ordinary Shares,41.24,6584453251.0,978003,Energy
 MOS,Mosaic Company (The) Common Stock,20.695,6579016140.0,6745618,Industrials
-CPB,The Campbell's Company Common Stock,22.0,6561163246.0,8023119,Consumer Staples
+CPB,The Campbell's Company Common Stock,22.0,6577375508.0,8023119,Consumer Staples
 NXST,Nexstar Media Group Inc. Common Stock,212.66,6554399814.0,410943,Industrials
 ERAS,Erasca Inc. Common Stock,18.65,6545337158.0,6008537,Health Care
 TXNM,TXNM Energy Inc. Common Stock,59.36,6537064936.0,902796,Utilities
@@ -1006,7 +1006,7 @@ WH,Wyndham Hotels & Resorts Inc. Common Stock ,77.415,5643615587.0,776277,Consum
 CMSD,CMS Energy Corporation 5.875% Junior Subordinated Notes due 2079,18.75,5612539894.0,168627,Utilities
 GVA,Granite Construction Incorporated Common Stock,126.905,5600354833.0,252193,Industrials
 OLLI,Ollie's Bargain Outlet Holdings Inc. Common Stock,95.2,5582561701.0,1551345,Consumer Discretionary
-NJR,NewJersey Resources Corporation Common Stock,54.77,5572221096.0,424960,Utilities
+NJR,NewJersey Resources Corporation Common Stock,54.77,5572771644.0,424960,Utilities
 TENB,Tenable Holdings Inc. Common Stock,53.27,5567121077.0,2102440,Technology
 MRCY,Mercury Systems Inc Common Stock,91.15,5553058530.0,467720,Technology
 NPO,Enpro Inc. Common Stock,262.24,5552311278.0,78965,Industrials
@@ -1113,7 +1113,7 @@ HRI,Herc Holdings Inc. Common Stock ,142.8,4778572949.0,996142,Industrials
 CNO,CNO Financial Group Inc. Common Stock,52.09,4758388110.0,893668,Finance
 CE,Celanese Corporation Common Stock,43.32,4754489217.0,2961553,Industrials
 KBR,KBR Inc. Common Stock,37.65,4748003361.0,1518320,Industrials
-MTN,Vail Resorts Inc. Common Stock,132.45,4730789630.0,1875281,Consumer Discretionary
+MTN,Vail Resorts Inc. Common Stock,132.45,4731011351.0,1875281,Consumer Discretionary
 OPCH,Option Care Health Inc. Common Stock,31.54,4724682664.0,1946473,Health Care
 NSIT,Insight Enterprises Inc. Common Stock,163.58,4712815210.0,425983,Consumer Discretionary
 DHCNL,Diversified Healthcare Trust 6.25% Senior Notes Due 2046,19.51,4709994105.0,22876,Real Estate
@@ -1262,9 +1262,9 @@ NVST,Envista Holdings Corporation Common Stock,23.0,3687933574.0,3265326,Health 
 BATRK,Atlanta Braves Holdings Inc. Series C Common Stock,57.1,3682893814.0,675224,Consumer Discretionary
 AZZ,AZZ Inc.,122.84,3675714172.0,143331,Industrials
 MC,Moelis & Company Class A Common Stock,47.07,3673332633.0,1163154,Finance
+KFY,Korn Ferry Common Stock,67.09,3662786735.0,796075,Consumer Discretionary
 IRTC,iRhythm Holdings Inc. Common Stock,108.91,3661352281.0,799785,Health Care
 CNR,Core Natural Resources Inc. Common Stock,75.18,3660991969.0,781984,Energy
-KFY,Korn Ferry Common Stock,67.09,3660353314.0,796075,Consumer Discretionary
 OGN,Organon & Co. Common Stock ,13.935,3659631773.0,2495945,Health Care
 RGTI,Rigetti Computing Inc. Common Stock,10.66,3654066972.0,19989960,Technology
 NP,Neptune Insurance Holdings Inc. Class A Common Stock,26.455,3651209709.0,367984,Finance
@@ -1417,6 +1417,7 @@ CBU,Community Financial System Inc. Common Stock,56.81,2975666670.0,368308,Finan
 DTG,DTE Energy Company 2021 Series E 4.375% Junior Subordinated Debentures,14.29,2974650427.0,77057,Utilities
 MGEE,MGE Energy Inc,78.57,2971793574.0,159341,Energy
 FFBC,First Financial Bancorp. Common Stock,28.14,2959910008.0,938105,Finance
+ATEN,A10 Networks Inc. Common Stock,36.92,2952607664.0,1284634,Telecommunications
 RSI,Rush Street Interactive Inc. Class A Common Stock,12.79,2949423561.0,2615880,Consumer Discretionary
 FSK,FS KKR Capital Corp. Common Stock,10.8391,2948089945.0,2253093,Finance
 RWTN,Redwood Trust Inc. 9.125% Senior Notes Due 2029,22.8,2946294979.0,2097,Real Estate
@@ -1440,7 +1441,6 @@ PRK,Park National Corporation Common Stock,158.62,2866315427.0,88940,Finance
 VERX,Vertex Inc. Class A Common Stock,17.6,2855912875.0,921142,Technology
 SHAK,Shake Shack Inc. Class A Common Stock,66.72,2855745437.0,2090953,Consumer Discretionary
 CSQ,Calamos Strategic Total Return Common Stock,17.94,2850443939.0,268501,Finance
-ATEN,A10 Networks Inc. Common Stock,36.92,2846738161.0,1284634,Telecommunications
 MCHB,Mechanics Bancorp Class A Common Stock,12.84,2843735816.0,397571,Finance
 BEAM,Beam Therapeutics Inc. Common Stock,27.44,2839920471.0,1653873,Health Care
 IPGP,IPG Photonics Corporation Common Stock,66.73,2836568182.0,403583,Technology
@@ -1517,18 +1517,18 @@ FGN,F&G Annuities & Life Inc. 7.950% Senior Notes due 2053,19.39,2445050846.0,16
 USAR,USA Rare Earth Inc. Class A Common Stock,6.5,2439579545.0,11909685,Basic Materials
 PTON,Peloton Interactive Inc. Class A Common Stock,5.47,2438801836.0,9636615,Consumer Discretionary
 NTCT,NetScout Systems Inc. Common Stock,34.31,2438328876.0,500702,Technology
-WLYB,John Wiley & Sons Inc. Common Stock,47.96,2434621776.0,1486,Consumer Discretionary
+ONDS,Ondas Inc. Common Stock,4.105,2435256887.0,34103415,Technology
 KWR,Quaker Houghton Common Stock,141.49,2432490562.0,156635,Industrials
 TALO,Talos Energy Inc. Common Stock,14.67,2432164928.0,2832461,Energy
 ACCV,Accelevation Holdings Corp. Class A Ordinary Shares,10.8,2430000000.0,978738,Energy
-ONDS,Ondas Inc. Common Stock,4.105,2428199440.0,34103415,Technology
-WLY,John Wiley & Sons Inc. Common Stock,47.79,2425991966.0,659555,Consumer Discretionary
 TOWN,TowneBank Common Stock,32.51,2425809398.0,469365,Finance
 PEB,Pebblebrook Hotel Trust Common Shares of Beneficial Interest,21.705,2424319985.0,1556813,Real Estate
 LTC,LTC Properties Inc. Common Stock,43.02,2417365600.0,677945,Real Estate
 BANR,Banner Corporation Common Stock,66.29,2415744290.0,441601,Finance
+WLYB,John Wiley & Sons Inc. Common Stock,47.96,2415417441.0,1486,Consumer Discretionary
 FG,F&G Annuities & Life Inc. Common Stock,18.435,2413956696.0,1607252,Finance
 NBTB,NBT Bancorp Inc. Common Stock,46.54,2412079541.0,245924,Finance
+WLY,John Wiley & Sons Inc. Common Stock,47.79,2406855703.0,659555,Consumer Discretionary
 IVT,InvenTrust Properties Corp. Common Stock,30.8,2401735675.0,551535,Real Estate
 ARDT,Ardent Health Inc. Common Stock,17.0,2395918681.0,1146464,Health Care
 DXPE,DXP Enterprises Inc. Common Stock,153.93,2388529655.0,85350,Industrials
@@ -1632,7 +1632,7 @@ CALX,Calix Inc Common Stock,31.905,1971800563.0,705421,Consumer Discretionary
 UAA,Under Armour Inc. Class A Common Stock,4.585,1971345995.0,8244592,Consumer Discretionary
 HMN,Horace Mann Educators Corporation Common Stock,48.65,1971236798.0,212823,Finance
 NESR,National Energy Services Reunited Corp Ordinary Shares,19.27,1967913582.0,844735,Energy
-UMBFO,UMB Financial Corporation Depositary Shares Each Representing a 1/400th Interest in a Share of 7.750% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock Series B,25.9,1967173635.0,17890,Finance
+UMBFO,UMB Financial Corporation Depositary Shares Each Representing a 1/400th Interest in a Share of 7.750% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock Series B,25.9,1967248641.0,17890,Finance
 MARA,MARA Holdings Inc. Common Stock,5.07,1964150463.0,28398915,Finance
 NOVTU,Novanta Inc. Tangible Equity Units,51.92,1963710919.0,72327,Miscellaneous
 IDT,IDT Corporation Class B Common Stock,78.76,1957452051.0,155696,Telecommunications
@@ -1823,6 +1823,7 @@ DFIN,Donnelley Financial Solutions Inc. Common Stock ,61.51,1497966255.0,177001,
 ECCV,Eagle Point Credit Company 5.375% Notes due 2029,24.69,1497757718.0,930,Finance
 WD,Walker & Dunlop Inc Common Stock,43.255,1493768559.0,425687,Finance
 ENOV,Enovis Corporation Common Stock,25.86,1491987683.0,846891,Health Care
+VOR,Vor Biopharma Inc. Common Stock,23.25,1488790640.0,1098194,Health Care
 HLIO,Helios Technologies Inc. Common Stock,45.56,1487971285.0,335545,Industrials
 UZD,Array Digital Infrastructure Inc. 6.250% Senior Notes due 2069,17.28,1486080000.0,6927,Telecommunications
 EYE,National Vision Holdings Inc. Common Stock,19.0,1483275261.0,1963755,Health Care
@@ -1854,7 +1855,6 @@ FSUN,FirstSun Capital Bancorp Common Stock,33.7,1432195035.0,556521,Finance
 BL,BlackLine Inc. Common Stock,25.03,1429435617.0,1124864,Technology
 ASTH,Astrana Health Inc. Common Stock,28.77,1428927099.0,397809,Consumer Discretionary
 MYI,Blackrock MuniYield Quality Fund III Inc Common Stock,9.605,1428863534.0,1405160,Finance
-VOR,Vor Biopharma Inc. Common Stock,23.25,1428348498.0,1098194,Health Care
 PRSU,Pursuit Attractions and Hospitality Inc. Common Stock,52.35,1427504352.0,272559,Consumer Discretionary
 KMPB,Kemper Corporation 5.875% Fixed-Rate Reset Junior Subordinated Debentures due 2062,24.18,1424782175.0,16726,Finance
 USPH,U.S. Physical Therapy Inc. Common Stock,95.285,1422458406.0,283530,Health Care
@@ -2026,7 +2026,7 @@ STRA,Strategic Education Inc. Common Stock,49.16,1075725363.0,195944,Real Estate
 TNDM,Tandem Diabetes Care Inc. Common Stock,15.4,1074825228.0,1471830,Health Care
 AMRC,Ameresco Inc. Class A Common Stock,20.22,1073912003.0,442156,Consumer Discretionary
 HTFC,Horizon Technology Finance Corporation 6.25% Notes due 2027,25.2,1072152119.0,17892,Finance
-SMPL,The Simply Good Foods Company Common Stock,12.31,1069270814.0,1321251,Consumer Staples
+SMPL,The Simply Good Foods Company Common Stock,12.31,1070994201.0,1321251,Consumer Staples
 FOR,Forestar Group Inc Common Stock ,20.92,1068415926.0,214320,Finance
 GLIBK,Liberty Capital Corporation Series C GCI Group Common Stock,26.67,1064266190.0,289570,Telecommunications
 FUN,Six Flags Entertainment Corporation Common Stock New,10.39,1062999040.0,1159470,Consumer Discretionary
@@ -2069,7 +2069,7 @@ MBINL,Merchants Bancorp Depositary Shares Each Representing a 1/40thInterest in 
 OCSL,Oaktree Specialty Lending Corporation Common Stock,11.405,1004615390.0,414368,Finance
 BTZ,BlackRock Credit Allocation Income Trust,9.285,1004033475.0,590879,Finance
 CODI,D/B/A Compass Diversified Holdings Shares of Beneficial Interest,13.33,1002895427.0,347098,Consumer Discretionary
-ODC,Oil-Dri Corporation Of America Common Stock,69.29,999170046.0,148147,Consumer Discretionary
+ODC,Oil-Dri Corporation Of America Common Stock,69.29,1002794883.0,148147,Consumer Discretionary
 RPC,Ridgepost Capital Inc. Class A Common Stock,9.135,995547857.0,603527,Finance
 DCBG,Dime Commercial Bancshares Inc. 9.000% Junior Subordinated Notes,25.41,994766866.0,2756,Finance
 SHAZ,SharonAI Holdings Inc. Class A Common Stock,25.78,991971296.0,3821966,Technology
@@ -2141,6 +2141,7 @@ ORC,Orchid Island Capital Inc. Common Stock,5.185,912693566.0,8494012,Real Estat
 COUR,Coursera Inc. Common Stock,3.6,911880000.0,6568283,Technology
 EGBN,Eagle Bancorp Inc. Common Stock,29.86,910513097.0,321328,Finance
 CFFN,Capitol Federal Financial Inc. Common Stock,7.42,910185897.0,942044,Finance
+BBTX,Bambusa Therapeutics Inc. Common stock,17.48,908518158.0,179241,Health Care
 RWAYL,Runway Growth Finance Corp. 7.50% Notes due 2027,25.08,908313131.0,3222,Finance
 PTA,Cohen & Steers Tax-Advantaged Preferred Securities and Income Fund Common Shares of Beneficial Interest,16.36,904273757.0,568423,Finance
 SBSI,Southside Bancshares Inc. Common Stock,30.33,903267860.0,151730,Finance
@@ -2187,7 +2188,6 @@ PLOW,Douglas Dynamics Inc. Common Stock,37.05,855004554.0,117903,Industrials
 SCSC,ScanSource Inc. Common Stock,42.06,854871603.0,169075,Technology
 ODTX,Odyssey Therapeutics Inc. Common Stock,17.77,854166174.0,197196,Health Care
 SVRA,Savara Inc. Common Stock,3.86,851606752.0,2779453,Health Care
-BV,BrightView Holdings Inc. Common Stock,9.33,850896000.0,1279793,Consumer Staples
 AI,C3.ai Inc. Class A Common Stock,5.2899,850509360.0,6831273,Technology
 SIGIP,Selective Insurance Group Inc. Depositary Shares each representing a 1/1000th interest in a share of 4.60% Non-Cumulative Preferred Stock Series B,14.4,849545698.0,7488,Finance
 HAFC,Hanmi Financial Corporation Common Stock,28.78,848616721.0,173394,Finance
@@ -2253,6 +2253,7 @@ ORRF,Orrstown Financial Services Inc. Common Stock,38.71,761447339.0,106277,Fina
 KBDC,Kayne Anderson BDC Inc. Common Stock,11.555,760371679.0,853844,Uncategorized
 INR,Infinity Natural Resources Inc. Class A Common Stock,11.98,759798651.0,277303,Energy
 ARDX,Ardelyx Inc. Common Stock,3.015,757888247.0,4726193,Health Care
+BV,BrightView Holdings Inc. Common Stock,9.33,757596000.0,1279793,Consumer Staples
 TRON,Tron Inc. Common Stock,1.595,756719142.0,1212817,Finance
 FCBC,First Community Bankshares Inc. (VA) Common Stock,39.95,755698834.0,59370,Finance
 GTN,Gray Media Inc. Common Stock,7.33,754875527.0,2066745,Industrials
@@ -2298,12 +2299,11 @@ LXU,LSB Industries Inc. Common Stock,9.825,707426233.0,647095,Basic Materials
 SMBK,SmartFinancial Inc. Common Stock,41.34,706760587.0,79032,Finance
 NPKI,NPK International Inc. Common Stock,8.42,706632679.0,589591,Industrials
 BBSI,Barrett Business Services Inc. Common Stock,29.46,705988484.0,132897,Consumer Discretionary
-BBTX,Bambusa Therapeutics Inc. Common stock,17.48,705962575.0,179241,Health Care
 WLKP,Westlake Chemical Partners LP Common Units representing limited partner interests,20.01,705420274.0,55906,Industrials
 PGC,Peapack-Gladstone Financial Corporation Common Stock,39.77,705383150.0,113476,Finance
 TLS,Telos Corporation Common Stock,9.59,705181192.0,1096340,Technology
-DAKT,Daktronics Inc. Common Stock,14.6,702152690.0,3827403,Consumer Discretionary
 VRTS,Virtus Investment Partners Inc. Common Stock,106.61,699357869.0,159688,Finance
+DAKT,Daktronics Inc. Common Stock,14.6,699206191.0,3827403,Consumer Discretionary
 TXO,TXO Partners L.P. Common Units Representing Limited Partner Interests,12.605,698901960.0,153784,Energy
 SABR,Sabre Corporation Common Stock,1.725,696535578.0,4390713,Technology
 LTGO,Latigo Biotherapeutics Inc. Common Stock,10.49,695480150.0,425664,Health Care
@@ -2321,6 +2321,7 @@ JBSS,John B. Sanfilippo & Son Inc. Common Stock,58.43,683250095.0,157097,Consume
 SGHT,Sight Sciences Inc. Common Stock,12.29,683065627.0,237758,Health Care
 DJCO,Daily Journal Corp. (S.C.) Common Stock,494.52,681424823.0,24506,Consumer Discretionary
 OABI,OmniAb Inc. Common Stock,4.665,680438383.0,912952,Health Care
+KURA,Kura Oncology Inc. Common Stock,7.32,680335484.0,1006882,Health Care
 DCTH,Delcath Systems Inc. Common Stock,19.53,679410968.0,290803,Health Care
 LEGH,Legacy Housing Corporation Common Stock (TX),28.56,679243565.0,55192,Consumer Discretionary
 FCEL,FuelCell Energy Inc. Common Stock,8.475,677611811.0,4036345,Energy
@@ -2329,7 +2330,6 @@ APMD,Apnimed Inc. Common Stock,16.24,676083851.0,425356,Health Care
 SMBC,Southern Missouri Bancorp Inc. Common Stock,61.8,675326051.0,60957,Finance
 SCHL,Scholastic Corporation Common Stock,36.64,674522028.0,174940,Consumer Discretionary
 ADIG,ADI Global Distribution Inc. Common Stock,8.85,672619072.0,678444,Industrials
-KURA,Kura Oncology Inc. Common Stock,7.32,672552040.0,1006882,Health Care
 SHBI,Shore Bancshares Inc Common Stock,20.2,671616165.0,150082,Finance
 GDRX,GoodRx Holdings Inc. Class A Common Stock,1.95,671466272.0,3122146,Technology
 BFS,Saul Centers Inc. Common Stock,27.0,670519836.0,89473,Real Estate
@@ -2391,6 +2391,7 @@ CBNK,Capital Bancorp Inc. Common Stock,37.36,610731130.0,54160,Finance
 PFLT,PennantPark Floating Rate Capital Ltd. Common Stock,6.15,610190060.0,912669,Finance
 BHB,Bar Harbor Bankshares Inc. Common Stock,36.295,608524874.0,51503,Finance
 PKOH,Park-Ohio Holdings Corp. Common Stock,42.0,607720176.0,55171,Industrials
+SWRD,Stewards Inc Common Stock,2.08,607286948.0,906012,Finance
 SVC,Service Properties Trust Common Shares of Beneficial Interest,4.675,606880011.0,1343763,Real Estate
 IVR,INVESCO MORTGAGE CAPITAL INC Common Stock,5.555,606070954.0,3453275,Real Estate
 SPT,Sprout Social Inc Class A Common Stock,10.29,605460163.0,823297,Technology
@@ -2425,6 +2426,7 @@ HIFS,Hingham Institution for Savings Common Stock,266.29,571831146.0,37727,Finan
 AII,American Integrity Insurance Group Inc. Common Stock,29.08,569827456.0,128163,Finance
 TCBX,Third Coast Bancshares Inc. Common Stock,33.92,569735788.0,133854,Finance
 SENS,Senseonics Holdings Inc. Common Stock,10.39,569169478.0,658354,Health Care
+WOOF,Petco Health and Wellness Company Inc. Class A Common Stock,1.745,568677546.0,14927132,Consumer Discretionary
 RMT,Royce Micro-Cap Trust Inc. Common Stock,12.28,568184634.0,195282,Finance
 ACRS,Aclaris Therapeutics Inc. Common Stock,3.58,567831493.0,1051276,Health Care
 DSGN,Design Therapeutics Inc. Common Stock,8.85,566721078.0,691206,Health Care
@@ -2439,7 +2441,6 @@ NUAI,New Era Energy & Digital Inc. Common Stock,3.985,560169318.0,19705855,Energ
 MOBI,Mobia Medical Inc. Common Stock,16.74,557909247.0,137177,Health Care
 TREE,LendingTree Inc. Common Stock,39.69,557413782.0,210322,Finance
 GCBC,Greene Bancorp Inc. Common Stock,32.73,557244124.0,16131,Finance
-WOOF,Petco Health and Wellness Company Inc. Class A Common Stock,1.745,557178500.0,14927132,Consumer Discretionary
 NRC,NRC Health Common Stock,26.23,556640942.0,87725,Health Care
 SLRC,SLR Investment Corp. Common Stock,10.37,556564454.0,497409,Finance
 BW,Babcock & Wilcox Enterprises Inc. Common Stock,3.825,556330958.0,3567993,Industrials
@@ -2459,8 +2460,8 @@ WRLD,World Acceptance Corporation Common Stock,122.72,544368371.0,45166,Finance
 SHEN,Shenandoah Telecommunications Co Common Stock,9.815,543413865.0,409457,Telecommunications
 ZVRA,Zevra Therapeutics Inc. Common Stock,9.13,543277190.0,471638,Health Care
 BSTZ,BlackRock Science and Technology Term Trust Common Shares of Beneficial Interest,24.48,542423678.0,171544,Finance
+BNED,Barnes & Noble Education Inc Common Stock,15.565,541061549.0,684651,Consumer Discretionary
 FUBO,FuboTV Inc. Class A Common Stock,4.9499,540761943.0,2229424,Consumer Discretionary
-BNED,Barnes & Noble Education Inc Common Stock,15.565,539560414.0,684651,Consumer Discretionary
 NRGV,Energy Vault Holdings Inc. Common Stock,2.905,535770794.0,2725061,Miscellaneous
 DC,Dakota Gold Corp. Common Stock,3.985,534778157.0,1094512,Basic Materials
 QDEL,QuidelOrtho Corporation Common Stock,7.79,534492061.0,3799639,Health Care
@@ -2558,7 +2559,6 @@ OLP,One Liberty Properties Inc. Common Stock,21.0,460041582.0,123435,Real Estate
 LWLG,Lightwave Logic Inc. Common Stock,2.97,458991641.0,2048855,Industrials
 CWH,Camping World Holdings Inc. Class A Common Stock,4.44,458905488.0,1276525,Consumer Discretionary
 CZNC,Citizens & Northern Corp Common Stock,25.56,458816314.0,52049,Finance
-SWRD,Stewards Inc Common Stock,2.08,457336518.0,906012,Finance
 ATER,Aterian Inc. Common Stock,1.74,455675414.0,384117,Consumer Discretionary
 WTI,W&T Offshore Inc. Common Stock,2.94,455392194.0,2715517,Energy
 VKQ,Invesco Municipal Trust Common Stock,8.21,454304578.0,939246,Finance
@@ -2614,6 +2614,7 @@ GOOD,Gladstone Commercial Corporation Real Estate Investment Trust,8.75,42507435
 CHCT,Community Healthcare Trust Incorporated Common Stock,14.79,425055475.0,188364,Real Estate
 TYG,Tortoise Energy Infrastructure Corporation Common Stock,35.61,424752626.0,117889,Finance
 YDES,YD Bio Limited Ordinary Shares,5.99,424279763.0,13380,Health Care
+ASPN,Aspen Aerogels Inc. Common Stock,4.505,424048613.0,2048137,Consumer Discretionary
 RXT,Rackspace Technology Inc. Common Stock,1.61,423508658.0,2886170,Technology
 FPI,Farmland Partners Inc. Common Stock,10.08,423140377.0,1045407,Real Estate
 LPTH,LightPath Technologies Inc. Class A Common Stock,6.03,422630797.0,1623279,Technology
@@ -2685,7 +2686,6 @@ WYFI,WhiteFiber Inc. Ordinary Shares,8.34,377699843.0,1506012,Finance
 ATLCZ,Atlanticus Holdings Corporation 9.25% Senior Notes due 2029,24.96,377531207.0,22695,Finance
 JAKK,JAKKS Pacific Inc. Common Stock,32.7,376677578.0,80183,Consumer Discretionary
 GEVO,Gevo Inc. Common Stock,1.52,376011885.0,2414478,Industrials
-ASPN,Aspen Aerogels Inc. Common Stock,4.505,374493613.0,2048137,Consumer Discretionary
 NECB,NorthEast Community Bancorp Inc. Common Stock,27.13,373591006.0,50051,Finance
 GUT,Gabelli Utility Trust (The) Common Stock,5.08,372867067.0,219876,Finance
 PCB,PCB Bancorp Common Stock,26.515,372720851.0,46505,Finance
@@ -2724,7 +2724,6 @@ CUB,Lionheart Holdings Class A Ordinary Shares,11.015,349930865.0,7190,Industria
 HVT,Haverty Furniture Companies Inc. Common Stock,22.43,349765031.0,101533,Consumer Discretionary
 QUAD,Quad Graphics Inc Class A Common Stock,6.815,347012106.0,190641,Consumer Discretionary
 VALU,Value Line Inc. Common Stock,36.9734,346888062.0,1212,Finance
-SONN,Southern Company (The) 2026 Series A Corporate Units,51.19,345755279.0,148598,Finance
 OXM,Oxford Industries Inc. Common Stock,22.98,344200737.0,3037980,Industrials
 ABTC,American Bitcoin Corp. Class A Common Stock,4.72,343721284.0,1404058,Finance
 VKI,Invesco Advantage Municipal Income Trust II Common Shares of Beneficial Interest (DE),7.74,343702595.0,323235,Finance
@@ -2807,7 +2806,7 @@ FRAF,Franklin Financial Services Corporation Common Stock,65.97,296910058.0,5366
 FULC,Fulcrum Therapeutics Inc. Common Stock,3.885,296743868.0,5690410,Health Care
 JMSB,John Marshall Bancorp Inc. Common Stock,21.02,296632853.0,110081,Finance
 FGBIP,First Guaranty Bancshares Inc. 6.75% Series A Fixed-Rate Non-Cumulative Perpetual Preferred Stock,17.825,296578963.0,7558,Finance
-CTRN,Citi Trends Inc. Common Stock,35.47,295800185.0,177012,Consumer Discretionary
+CTRN,Citi Trends Inc. Common Stock,35.47,295743007.0,177012,Consumer Discretionary
 STLN,Starling Oncology Inc. Common Stock,2.895,295264014.0,1991463,Health Care
 CPS,Cooper-Standard Holdings Inc. Common Stock,16.57,294473142.0,238387,Consumer Discretionary
 CAMP,CAMP4 Therapeutics Corporation Common Stock,4.66,292434572.0,151176,Health Care
@@ -2886,9 +2885,9 @@ CHSCN,CHS Inc Preferred Class B Series 2 Reset Rate,21.5,263848065.0,325050,Indu
 EDIT,Editas Medicine Inc. Common Stock,1.705,263149270.0,1999035,Health Care
 MEC,Mayville Engineering Company Inc. Common Stock,10.27,261895784.0,1053610,Industrials
 ULBI,Ultralife Corporation Common Stock,15.695,261605029.0,78250,Miscellaneous
+JACK,Jack In The Box Inc. Common Stock,13.555,261547236.0,1178253,Consumer Discretionary
 FLXS,Flexsteel Industries Inc. Common Stock,62.75,261163806.0,30082,Consumer Discretionary
 ACU,Acme United Corporation. Common Stock,65.59,260244395.0,29125,Consumer Discretionary
-JACK,Jack In The Box Inc. Common Stock,13.555,259975818.0,1178253,Consumer Discretionary
 EVI,EVI Industries Inc.  Common Stock,17.7,259843965.0,56338,Consumer Discretionary
 GLSI,Greenwich LifeSciences Inc. Common Stock,17.66,259217153.0,164816,Health Care
 RCKT,Rocket Pharmaceuticals Inc. Common Stock,2.315,258493555.0,998345,Health Care
@@ -2935,7 +2934,7 @@ STRT,STRATTEC SECURITY CORPORATION Common Stock,58.87,237220550.0,32736,Consumer
 FCNCN,First Citizens BancShares Inc. Depositary Shares each representing a 1/40th interest in a share of 6.625% Non-Cumulative Perpetual Preferred Stock Series E,21.41,236835151.0,77656,Finance
 AENT,Alliance Entertainment Holding Corporation Class A Common Stock,4.645,236800381.0,29942,Consumer Discretionary
 XPOF,Xponential Fitness Inc. Class A Common Stock,4.79,236587680.0,651066,Consumer Discretionary
-KRUS,Kura Sushi USA Inc. Class A Common Stock,19.41,235903608.0,304520,Consumer Discretionary
+KRUS,Kura Sushi USA Inc. Class A Common Stock,19.41,235904190.0,304520,Consumer Discretionary
 EOT,Eaton Vance Municipal Income Trust EATON VANCE NATIONAL MUNICIPAL OPPORTUNITIES TRUST,15.0,234373815.0,227776,Finance
 FWDI,Forward Industries Inc. Common Stock,2.875,234138255.0,1205708,Finance
 SMHI,SEACOR Marine Holdings Inc. Common Stock ,8.59,233228138.0,116183,Consumer Discretionary
@@ -3060,16 +3059,15 @@ STRW,Strawberry Fields REIT Inc. Common Stock,12.37,178922463.0,63108,Real Estat
 RUMBW,RUM Group Inc. Warrant,0.3599,178500380.0,88998,Technology
 MSB,Mesabi Trust Common Stock,13.6,178432136.0,87882,Industrials
 VOGX,Vogenx Inc Common Stock,12.01,178409595.0,85704,Health Care
-JILL,J. Jill Inc. Common Stock,11.95,177612575.0,644808,Consumer Discretionary
 ECBK,ECB Bancorp Inc. Common Stock,20.33,177371687.0,7249,Finance
 BRCC,BRC Inc. Class A Common Stock,7.06,176981068.0,57258,Consumer Staples
 LTRX,Lantronix Inc. Common Stock,3.76,176510226.0,392701,Telecommunications
+JILL,J. Jill Inc. Common Stock,11.95,175923168.0,644808,Consumer Discretionary
 VRA,Vera Bradley Inc. Common Stock,6.12,175574624.0,2107150,Consumer Discretionary
 LMNR,Limoneira Co Common Stock,9.68,175517828.0,119291,Consumer Staples
 QUIK,QuickLogic Corporation Common Stock,9.34,175426075.0,130435,Technology
 GRX,The Gabelli Healthcare & Wellness Trust Common Shares of Beneficial Interest,10.2556,175298694.0,5525,Finance
 ZUMZ,Zumiez Inc. Common Stock,11.48,175258341.0,420265,Consumer Discretionary
-CYPH,Cypherpunk Technologies Inc. Common Stock,1.175,175123872.0,10186565,Health Care
 PAMT,PAMT CORP Common Stock,8.33,174339178.0,17140,Industrials
 NXDT,NexPoint Diversified Real Estate Trust Common Stock,3.4,174283521.0,180332,Real Estate
 AMWL,American Well Corporation Class A Common Stock,10.1,173925495.0,187598,Consumer Discretionary
@@ -3117,7 +3115,7 @@ CXDO,Crexendo Inc. Common Stock,4.7,156865254.0,193184,Telecommunications
 FOA,Finance of America Companies Inc. Class A Common Stock,9.01,155980868.0,49437,Finance
 CHCI,Comstock Holding Companies Inc. Class A Common Stock,15.12,155480170.0,17344,Finance
 RAIL,FreightCar America Inc. Common Stock,4.72,154791409.0,216469,Industrials
-MEI,Methode Electronics Inc. Common Stock,4.3201,153990193.0,13533122,Technology
+MEI,Methode Electronics Inc. Common Stock,4.3201,154198755.0,13533122,Technology
 OPAL,OPAL Fuels Inc. Class A Common Stock,0.88,153810590.0,379872,Utilities
 TUSK,Mammoth Energy Services Inc. Common Stock,3.185,153286358.0,447440,Energy
 BYND,Beyond Meat Inc. Common Stock,8.165,153140568.0,4761205,Consumer Staples
@@ -3186,7 +3184,7 @@ SION,Sionna Therapeutics Inc. Common Stock,2.795,126433413.0,325850,Health Care
 NSLR,Neostellar Capital Corp. Common Stock,4.77,126277269.0,231560,Finance
 SES,SES AI Corporation Class A Common Stock,0.3535,126139809.0,10325636,Miscellaneous
 WHG,Westwood Holdings Group Inc Common Stock,13.235,125963504.0,8803,Finance
-SIF,SIFCO Industries Inc. Common Stock,20.12,125833055.0,173074,Industrials
+SIF,SIFCO Industries Inc. Common Stock,20.12,125792815.0,173074,Industrials
 BHR,Braemar Hotels & Resorts Inc. Common Stock,1.83,125683152.0,609791,Real Estate
 ARQ,Arq Inc. Common Stock,2.8375,125387309.0,296054,Industrials
 HOFT,Hooker Furnishings Corporation Common Stock,11.71,125205627.0,231107,Consumer Discretionary
@@ -3356,6 +3354,7 @@ LENZ,LENZ Therapeutics Inc. Common Stock,2.595,81536413.0,452493,Health Care
 HFFG,HF Foods Group Inc. Common Stock,1.46,81180111.0,65980,Consumer Discretionary
 SIEB,Siebert Financial Corp. Common Stock,1.905,80437551.0,8182,Finance
 MNOV,Medicinova Inc Common Stock,1.57,80435289.0,23254,Health Care
+HNNA,Hennessy Advisors Inc. Common Stock,10.02,80299819.0,3958,Finance
 DTF,DTF Tax-Free Income 2028 Term Fund Inc. Common Stock,11.42,80277655.0,5979,Finance
 BARK,BARK Inc. Class A Common Stock,8.98,80024704.0,18589,Consumer Discretionary
 LAKE,Lakeland Industries Inc. Common Stock,8.01,79550081.0,168208,Health Care
@@ -3364,7 +3363,6 @@ CRT,Cross Timbers Royalty Trust Common Stock,13.2289,79373400.0,5653,Energy
 CBUS,Cibus Inc. Class A Common Stock,1.035,79322411.0,105279,Industrials
 PLYX,Polaryx Therapeutics Inc. Common Stock,1.59,79255129.0,83215,Health Care
 HSDT,Solana Company Class A Common Stock (DE),1.26,79237083.0,321030,Health Care
-HNNA,Hennessy Advisors Inc. Common Stock,10.02,79202188.0,3958,Finance
 ASRV,AmeriServ Financial Inc. Common Stock,4.635,78745253.0,5488,Finance
 UBCP,United Bancorp Inc. Common Stock,13.75,78564241.0,3664,Finance
 ATRA,Atara Biotherapeutics Inc. Common Stock,7.69,78349088.0,35369,Health Care
@@ -3494,8 +3492,8 @@ SPRO,Spero Therapeutics Inc. Common Stock,0.9439,54995934.0,525519,Health Care
 LNSR,LENSAR Inc. Common Stock,4.45,54709372.0,26804,Health Care
 SELF,Global Self Storage Inc. Common Stock,4.7862,54666780.0,11226,Real Estate
 COCH,Envoy Medical Inc. Class A Common Stock,6.955,53862914.0,8237,Health Care
+SPWH,Sportsman's Warehouse Holdings Inc. Common Stock,1.37,53740820.0,1041858,Consumer Discretionary
 CRDF,Cardiff Oncology Inc. Common Stock,0.6907,53733178.0,388431,Health Care
-SPWH,Sportsman's Warehouse Holdings Inc. Common Stock,1.37,53623807.0,1041858,Consumer Discretionary
 AMPG,Amplitech Group Inc. Common Stock,1.765,53449444.0,438764,Telecommunications
 GOSS,Gossamer Bio Inc. Common Stock,8.73,53396085.0,240848,Health Care
 GFUZW,General Fusion Group Ltd. Warrant,0.84,53380926.0,469,Utilities
@@ -3515,6 +3513,7 @@ VOC,VOC Energy Trust Units of Beneficial Interest,2.98,50660000.0,30569,Energy
 OPXS,Optex Systems Holdings Inc. Common Stock,7.225,50285082.0,23223,Technology
 NRDY,Nerdy Inc. Class A Common Stock,3.91,50233788.0,11727,Real Estate
 TENX,Tenax Therapeutics Inc. Common Stock,1.085,49407046.0,1274982,Health Care
+CTOR,Citius Oncology Inc. Common Stock,0.52,49375666.0,97176,Health Care
 PODC,PodcastOne Inc. Common Stock,1.57,49164063.0,26881,Technology
 LFVN,Lifevantage Corporation Common Stock (Delaware),3.87,49080195.0,57301,Health Care
 FBDT,First Breach Inc. Common Stock,0.9501,49003051.0,249970,Industrials
@@ -3524,7 +3523,6 @@ PFXNZ,PhenixFIN Corporation  5.25% Notes due 2028,24.25,48593823.0,1088,Finance
 DTCX,Datacentrex Inc. Common Stock,1.0301,48558546.0,214504,Technology
 APLM,Apollomics Inc. Class A Ordinary Shares,16.73,48450967.0,4225,Health Care
 HOWL,Werewolf Therapeutics Inc. Common Stock,0.9966,48433829.0,213939,Health Care
-CTOR,Citius Oncology Inc. Common Stock,0.52,48350226.0,97176,Health Care
 RGS,Regis Corporation Common Stock,19.09,48085820.0,12303,Consumer Discretionary
 TACT,TransAct Technologies Incorporated Common Stock,4.65,48072728.0,6176,Technology
 OESX,Orion Energy Systems Inc. Common Stock,11.705,48043769.0,18873,Consumer Discretionary
@@ -3612,6 +3610,7 @@ SLND,Southland Holdings Inc. Common Stock,0.6277,34219157.0,42118,Industrials
 XPL,Solitario Resources Corp. Common Stock,0.36,34135277.0,94891,Basic Materials
 CCEL,Cryo-Cell International Inc. Common Stock,4.23,34105010.0,1196,Health Care
 SRTS,Sensus Healthcare Inc. Common Stock,2.07,34076462.0,96864,Health Care
+VERU,Veru Inc. Common Stock,1.84,33897152.0,724199,Health Care
 IDN,Intellicheck Inc. Common Stock,1.66,33894461.0,232095,Technology
 CIRC,Circle8 Group Inc. Common Stock,0.2857,33600791.0,2261295,Industrials
 CRBU,Caribou Biosciences Inc. Common Stock,0.3107,33567012.0,1017978,Health Care
@@ -3632,7 +3631,6 @@ NXTC,NextCure Inc. Common Stock,7.005,32076056.0,16868,Health Care
 VERI,Veritone Inc. Common Stock,0.2637,32073569.0,1046470,Technology
 GPUS,Hyperscale Data Inc. Common Stock,0.1227,31970146.0,17757066,Technology
 GAIA,Gaia Inc. Class A Common Stock,1.25,31782241.0,79270,Consumer Discretionary
-VERU,Veru Inc. Common Stock,1.84,31372589.0,724199,Health Care
 KOSS,Koss Corporation Common Stock,3.3103,31336750.0,15844,Consumer Staples
 GEOS,Geospace Technologies Corporation Common Stock (Texas),2.405,31111063.0,81498,Industrials
 BATL,Battalion Oil Corporation Common Stock,0.5168,30752964.0,759341,Energy
@@ -3646,10 +3644,9 @@ TYGO,Tigo Energy Inc. Common Stock,0.3835,29755144.0,834269,Technology
 EDSA,Edesa Biotech Inc. Common Shares,2.2,29708191.0,56193,Health Care
 QTI,QT Imaging Holdings Inc. Common Stock,2.005,29457893.0,6681,Health Care
 BCG,Binah Capital Group Inc. Common Stock,1.72,29343425.0,26490,Finance
-MIND,MIND Technology Inc. Common Stock (DE),3.22,29266757.0,63369,Industrials
-BLNK,Blink Energy Co. Common Stock,0.2014,29243514.0,2799245,Miscellaneous
 CRVO,CervoMed Inc. Common Stock,1.9299,29196569.0,476999,Health Care
 AYTU,Aytu BioPharma Inc.  Common Stock,2.68,29126797.0,37324,Health Care
+AOMC,American Ocean Minerals Corporation Common Stock,12.4001,29110078.0,34988,Consumer Discretionary
 TOON,Kartoon Studios Inc. Common Stock,0.465,29038267.0,362988,Consumer Discretionary
 CKX,CKX Lands Inc. Common Stock,14.135,29020978.0,13455,Energy
 AAME,Atlantic American Corporation Common Stock,1.42,28964149.0,23797,Finance
@@ -3662,6 +3659,7 @@ FRMM,Forum Markets Incorporated Common Stock,2.04,28536224.0,90879,Finance
 GAME,GameSquare Holdings Inc. Common Stock,1.58,28525704.0,44457,Consumer Discretionary
 TELA,TELA Bio Inc. Common Stock,0.6294,28441472.0,98477,Health Care
 EYPT,EyePoint Inc. Common Stock,0.247,28104301.0,1781848,Industrials
+MIND,MIND Technology Inc. Common Stock (DE),3.22,27925630.0,63369,Industrials
 XTIA,XTI Aerospace Inc. Common Stock,0.675,27889973.0,362255,Technology
 ABVC,ABVC BioPharma Inc. Common Stock,1.02,27516158.0,36736,Health Care
 WKHS,Workhorse Group Inc. Common Stock,2.5,27321463.0,51795,Industrials
@@ -3683,8 +3681,8 @@ PROP,Prairie Operating Co. Common Stock,0.2207,26237945.0,1526310,Energy
 THRY,Thryv Holdings Inc. Common Stock,0.5902,26236734.0,946751,Consumer Discretionary
 RYM,RYTHM Inc. Common Stock,12.0,26161536.0,10820,Consumer Staples
 ATNM,Actinium Pharmaceuticals Inc. (Delaware) Common Stock,0.8294,26077527.0,178010,Health Care
+DLHC,DLH Holdings Corp.,1.77,26033312.0,59503,Consumer Discretionary
 ELTX,Elicio Therapeutics Inc. Common Stock,0.9111,25790713.0,335130,Health Care
-DLHC,DLH Holdings Corp.,1.77,25652672.0,59503,Consumer Discretionary
 FGC,FG Communities Holdings Inc. Common Stock ,5.59,25575927.0,67777,Finance
 SOWG,Sow Good Inc. Common Stock,1.21,25551843.0,36448,Consumer Staples
 TLSIW,TriSalus Life Sciences Inc. Warrant,0.41,25296604.0,5303,Health Care
@@ -3756,6 +3754,7 @@ TELO,Telomir Pharmaceuticals Inc. Common Stock,0.2394,17637964.0,165599,Health C
 GIFT,Giftify Inc. Common Stock,0.4899,17538908.0,28870,Consumer Discretionary
 NXPL,NextPlat Corp Common Stock,6.3864,17531185.0,4173,Telecommunications
 FTCI,FTC Solar Inc. Common Stock,0.9573,17512638.0,754794,Technology
+CYPH,Cypherpunk Technologies Inc. Common Stock,1.175,17512387.0,10186565,Health Care
 XHLD,TEN Holdings Inc. Common Stock,1.03,17457654.0,1998662,Consumer Discretionary
 TLF,Tandy Leather Factory Inc. Common Stock,2.13,17449120.0,1276,Consumer Discretionary
 PAAI,Paradium.AI Inc. Common Stock,0.3661,17430260.0,233876,Technology
@@ -3775,8 +3774,8 @@ ARKR,Ark Restaurants Corp. Common Stock,4.45,16047399.0,8503,Consumer Discretion
 MCRB,Seres Therapeutics Inc. Common Stock,1.56,15904248.0,65914,Health Care
 PRHI,Presurance Holdings Inc. Common Stock,4.24,15883430.0,22375,Finance
 SEAT,Vivid Seats Inc. Class A Common Stock,1.365,15640820.0,177334,Consumer Discretionary
+SKIL,Skillsoft Corp. Class A Common Stock,1.68,15423499.0,262279,Technology
 CMCT,Creative Media & Community Trust Corporation Common stock,4.4399,15297822.0,37951,Real Estate
-SKIL,Skillsoft Corp. Class A Common Stock,1.68,15288746.0,262279,Technology
 CNTX,Context Therapeutics Inc. Common Stock,0.1663,15279507.0,808153,Health Care
 AIFF,Firefly Neuroscience Inc. Common Stock,0.97,15276538.0,117460,Technology
 SNWV,SANUWAVE Health Inc. Common Stock,1.77,15226087.0,20431,Health Care
@@ -3909,6 +3908,7 @@ AUID,authID Inc. Common Stock,0.4289,7171353.0,21984998,Technology
 CALC,CalciMedica Inc. Common Stock,1.0399,7170265.0,99003,Health Care
 CLRB,Cellectar Biosciences Inc.  Common Stock,0.7101,7128824.0,45255,Health Care
 MOBX,Mobix Labs Inc. Class A Common Stock,2.0699,6992290.0,40809667,Technology
+CURX,Curanex Pharmaceuticals Inc Common Stock,4.09,6966153.0,3045,Health Care
 MEDS,DataMeds AI Inc. Common Stock,1.2,6869828.0,737175,Health Care
 CVR,Chicago Rivet & Machine Co. Common Stock,7.0,6762924.0,9128,Industrials
 EQS,Equus Total Return Inc. Common Stock,0.48,6704014.0,16906,Finance
@@ -3918,7 +3918,6 @@ ASTC,Astrotech Corporation (DE) Common Stock,3.1,6595222.0,20132,Industrials
 SUNE,SUNation Energy Inc. Common Stock,1.01,6578239.0,293053,Consumer Discretionary
 IQST,iQSTEL Inc. Common Stock,0.587,6565732.0,140892,Telecommunications
 HAIN,Hain Celestial Group Inc. (The) Common Stock,0.0715,6548226.0,2094655,Consumer Staples
-CURX,Curanex Pharmaceuticals Inc Common Stock,4.09,6414003.0,3045,Health Care
 RAIN,Rain Enhancement Technologies Holdco Inc. Class A Common Stock,0.5424,6395920.0,42063,Technology
 DFNS,T3 Defense Inc. Common Stock,1.13,6390527.0,653422,Consumer Discretionary
 MIRA,MIRA Pharmaceuticals Inc. Common Stock,0.152,6387357.0,19181991,Health Care
@@ -3942,8 +3941,8 @@ NDRA,ENDRA Life Sciences Inc. Common Stock,3.91,5864367.0,7581,Health Care
 CISO,CISO Global Inc. Common Stock,0.1286,5861425.0,1320892,Consumer Discretionary
 EXYN,Exyn Technologies Inc. Common Stock,0.7335,5834227.0,43897,Technology
 EDUC,Educational Development Corporation Common Stock,0.6809,5804648.0,32087,Consumer Discretionary
+OPNW,OpenWorld Inc. Common Stock,3.63,5745938.0,30871,Technology
 XWEL,XWELL Inc. Common Stock,0.5388,5722532.0,38347,Consumer Discretionary
-OPNW,OpenWorld Inc. Common Stock,3.63,5668318.0,30871,Technology
 NUCLW,Eagle Nuclear Energy Corp. Warrants,0.1904,5651827.0,32536,Basic Materials
 REBN,Reborn Coffee Inc. Common Stock,0.6549,5645318.0,13062,Consumer Discretionary
 CYCU,Cycurion Inc. Common Stock,1.48,5617521.0,52199,Technology
@@ -4028,7 +4027,7 @@ DFLI,Dragonfly Energy Holdings Corp. Common Stock (NV),1.64,3196135.0,18006,Misc
 CWD,CaliberCos Inc. Class A Common Stock,0.2817,3108113.0,47666,Finance
 RENX,RenX Enterprises Corp. Common Stock,0.8945,3106158.0,158829,Utilities
 XELB,Xcel Brands Inc. Common Stock,0.4001,3046448.0,8083,Miscellaneous
-TNON,Tenon Medical Inc. Common Stock,1.12,3004655.0,36477,Health Care
+TNON,Tenon Medical Inc. Common Stock,1.12,3011391.0,36477,Health Care
 APRE,Aprea Therapeutics Inc. Common stock,1.66,2944661.0,72996,Health Care
 AMST,Amesite Inc. Common Stock,0.447,2927783.0,20434,Technology
 SCNX,Scienture Holdings Inc. Common Stock,1.61,2878604.0,5933,Health Care
@@ -4040,6 +4039,7 @@ TOVX,Theriva Biologics Inc. Common Stock,1.83,2799453.0,32055,Health Care
 GDC,GD Culture Group Limited Common Stock,0.6708,2792205.0,238071,Industrials
 FBLG,FibroBiologics Inc. Common Stock,0.3096,2783141.0,444121,Health Care
 FLYE,Fly-E Group Inc. Common Stock,1.69,2758732.0,6611,Industrials
+XGPU,Reliance Global Group Inc. Common Stock,1.42,2636978.0,73012,Finance
 HCWB,HCW Biologics Inc. Common Stock,0.8375,2629698.0,78163,Health Care
 DETX,Liberty Defense Holdings Ltd. Common Shares,0.4551,2585870.0,1233520,Industrials
 AIRI,Air Industries Group Common Stock,2.66,2583488.0,39474,Industrials
@@ -4048,7 +4048,6 @@ OLOX,Olenox Industries Inc. Common Stock,0.23,2564063.0,661784010,Consumer Discr
 SNTI,Senti Biosciences Holdings Inc. Common Stock,0.9855,2559500.0,6741,Health Care
 ESLAW,Estrella Immunopharma Inc. Warrant,0.0581,2554662.0,9504,Health Care
 SDOT,Sadot Group Inc. Common Stock,1.485,2540785.0,288790,Consumer Discretionary
-XGPU,Reliance Global Group Inc. Common Stock,1.42,2506820.0,73012,Finance
 TVGNW,Tevogen Inc. Warrant,0.036,2472435.0,1090331,Health Care
 UPLD,Upland Software Inc. Common Stock,0.8673,2462002.0,150999,Technology
 ERNA,Ernexa Therapeutics Inc. Common Stock,1.445,2445735.0,34532,Health Care
@@ -4070,7 +4069,8 @@ NXL,Nexalin Technology Inc. Common Stock,1.75,2163980.0,19796843,Health Care
 SXTP,60 Degrees Pharmaceuticals Inc. Common Stock,3.3,2133915.0,36061,Health Care
 ARAI,Arrive AI Inc. Common Stock,1.39,2068363.0,28838,Consumer Discretionary
 CTNT,Cheetah Net Supply Chain Service Inc Class A Common Stock,1.39,1992489.0,13395,Consumer Discretionary
-PARA,Parabolic Technologies Inc. Class A Common Stock,2.24,1967605.0,119014,Technology
+PARA,Parabolic Technologies Inc. Class A Common Stock,2.24,1967941.0,119014,Technology
+OPTT,Ocean Power Technologies Inc. Common Stock,0.0855,1957950.0,3198022,Utilities
 MKZR,MacKenzie Realty Capital Inc. Common Stock,0.7003,1943114.0,33194,Real Estate
 ISPC,iSpecimen Inc. Common Stock,1.985,1915340.0,59670,Health Care
 IMNN,Imunon Inc. Common Stock,0.295,1913749.0,276564,Health Care
@@ -4113,7 +4113,7 @@ BCGWW,Binah Capital Group Inc. Warrants,0.0701,1195915.0,200,Finance
 RAINW,Rain Enhancement Technologies Holdco Inc. Warrants,0.1,1179189.0,300,Technology
 VJET,Flyte Aviation Inc. Common Stock,0.3448,1171501.0,243600,Health Care
 VIVK,Vivakor Inc. Common Stock,0.8604,1117383.0,320559,Utilities
-RIME,Algorhythm Holdings Inc. Common Stock,0.2548,1040832.0,423187,Technology
+RIME,Algorhythm Holdings Inc. Common Stock,0.2548,1046696.0,423187,Technology
 HDRNW,Hadron Energy Inc. Warrant,0.0144,1022026.0,324687,Utilities
 AUUD,Auddia Inc. Common Stock,2.03,1017134.0,9399,Technology
 EDBL,Edible Garden AG Incorporated Common Stock,2.015,1015832.0,132428,Consumer Staples
@@ -4124,11 +4124,11 @@ MTNB,Matinas Biopharma Holdings Inc. Common Stock,0.8931,994492.0,7489,Health Ca
 SMTK,SmartKem Inc. Common Stock,0.97,977658.0,19005,Technology
 SRTM,Stratum Holdings Corp. Common Stock,0.0993,977302.0,1219308,Finance
 SLND.WS,Southland Holdings Inc. Warrants,0.0179,975821.0,4199,Industrials
+BLNK,Blink Energy Co. Common Stock,0.2014,974784.0,2799245,Miscellaneous
 HSCSW,HeartSciences Inc. Warrant,0.1687,956279.0,7000,Health Care
 SGRX,SANGRIX INC. Class A Ordinary Shares,1.8,929529.0,6298,Finance
-OPTT,Ocean Power Technologies Inc. Common Stock,0.0855,925272.0,3198022,Utilities
 BNAIW,Brand Engagement Network Inc. Warrant,0.12,918586.0,295013,Technology
-CAPS,Capstone Holding Corp. Common Stock,0.9787,915461.0,20180,Health Care
+CAPS,Capstone Holding Corp. Common Stock,0.9787,915461.0,20180,Consumer Discretionary
 BBLG,Bone Biologics Corp Common Stock,0.2697,914029.0,43971,Health Care
 IPW,iPower Inc. Common Stock,1.1,882558.0,46288,Consumer Discretionary
 IPDN,Professional Diversity Network Inc. Common Stock,0.6484,856191.0,18709,Technology
@@ -4198,751 +4198,791 @@ FGIWW,FGI Industries Ltd. Warrant,0.0081,15643.0,7986,Industrials
 DFLIW,Dragonfly Energy Holdings Corp. Warrant,0.008,15591.0,29529,Miscellaneous
 CDTTW,CDT Equity Inc. Warrant,0.0064,12161.0,12363,Health Care
 SQFTW,Presidio Property Trust Inc. Series A Common Stock Purchase Warrants,0.0052,11733.0,20107,Real Estate
-TNONW,Tenon Medical Inc. Warrant,0.0043,11536.0,9050,Health Care
-PARAW,Banzai International Inc. Warrant,0.012,10541.0,8971,Technology
+TNONW,Tenon Medical Inc. Warrant,0.0043,11562.0,9050,Health Care
+PARAW,Banzai International Inc. Warrant,0.012,10543.0,8971,Technology
 EDBLW,Edible Garden AG Incorporated Warrant,0.0198,9982.0,7630,Consumer Staples
 VWAVW,VisionWave Holdings Inc. Warrant,0.009,9963.0,68446,Technology
 KIDZW,KIDZ AI Inc. Warrants,0.008,8202.0,2148,Real Estate
 NXGLW,NexGel Inc Warrant,0.0076,4074.0,1152,Health Care
 REVBW,Revelation Biosciences Inc. Warrant,0.003,2050.0,18728,Health Care
-ALFUW,Centurion Acquisition Corp. Warrant,0.0405,0.0,51890,Finance
-HIX,Western Asset High Income Fund II Inc. Common Stock,3.245,0.0,765867,Finance
-HLXC,Helix Acquisition Corp. III Class A Ordinary Shares,10.32,0.0,759,Uncategorized
-ALIS,Calisa Acquisition Corp Ordinary shares,6.03,0.0,33440,Uncategorized
-CTGG,Qwest Corporation 6.500% Senior Notes due 2051,13.08,0.0,34833,Telecommunications
-ALISU,Calisa Acquisition Corp Units,7.0,0.0,6056,Uncategorized
-CTHH,Qwest Corporation 6.750% Senior Notes due 2052,13.49,0.0,42158,Telecommunications
-ALISR,Calisa Acquisition Corp Right,0.65,0.0,8499,Finance
-HCMAU,HCM III Acquisition Corp. Units,10.56,0.0,33,Uncategorized
-CTAAU,ClearThink 1 Acquisition Corp. Units,10.14,0.0,316,Finance
-CXIIU,Churchill Capital Corp XII Units,10.62,0.0,200,Finance
-TWN,Taiwan Fund Inc. (The) Common Stock,74.08,0.0,27157,Finance
-HTD,John Hancock Tax Advantaged Dividend Income Fund Common Shares of Beneficial Interest,22.31,0.0,84745,Finance
-TWLVU,Twelve Seas Investment Company III Units,10.17,0.0,2296,Finance
-CUBWU,Lionheart Holdings Unit,11.0,0.0,714,Finance
-ALF,Centurion Acquisition Corp. Class A Ordinary Shares,10.85,0.0,31135,Uncategorized
-CUBWW,Lionheart Holdings Warrant,0.122,0.0,76122,Industrials
-CXII,Churchill Capital Corp XII Class A Ordinary Shares,10.32,0.0,50277,Finance
-HPF,John Hancock Pfd Income Fund II Pfd Income Fund II,12.36,0.0,108944,Finance
-TWLVR,Twelve Seas Investment Company III Rights,0.078,0.0,1003,Finance
-HPI,John Hancock Preferred Income Fund Common Shares of Beneficial Interest,12.28,0.0,171203,Finance
-TWLV,Twelve Seas Investment Company III Class A Ordinary Shares,10.145,0.0,700018,Finance
-IAF,abrdn Australia Equity Fund Inc. Common Stock,11.47,0.0,27995,Finance
-IACQU,Irenic Acquisition Corp. Unit,10.1199,0.0,13922,Finance
-IACQW,Irenic Acquisition Corp. Warrants,0.69,0.0,688,Finance
-HCICR,Hennessy Capital Investment Corp. VIII Share Rights,0.0862,0.0,3953,Uncategorized
-CXIIW,Churchill Capital Corp XII Warrants,1.02,0.0,16105,Finance
-CTAAR,ClearThink 1 Acquisition Corp. Rights,0.195,0.0,50000,Finance
-CTAA,ClearThink 1 Acquisition Corp. Class A Ordinary Shares,10.04,0.0,493,Finance
-HPS,John Hancock Preferred Income Fund III Preferred Income Fund III,11.13,0.0,94726,Finance
-HCICU,Hennessy Capital Investment Corp. VIII Units,10.06,0.0,390,Uncategorized
-HIO,Western Asset High Income Opportunity Fund Inc. Common Stock,3.11,0.0,2557875,Finance
-HCIC,Hennessy Capital Investment Corp. VIII Class A Ordinary Shares,10.02,0.0,4459,Uncategorized
-JBK,Lehman ABS 3.50 3.50% Adjustable Corp Backed Tr Certs GS Cap I,26.16,0.0,513,Finance
-JCE,Nuveen Core Equity Alpha Fund Common Shares of Beneficial Interest,15.965,0.0,47268,Finance
-JFR,Nuveen Floating Rate Income Fund Common Stock,6.99,0.0,1723955,Finance
-JGH,Nuveen Global Credit Income Fund Common Shares of Beneficial Interest,11.11,0.0,146924,Finance
-JLS,Nuveen Mortgage and Income Fund,16.05,0.0,34138,Finance
-JMM,Nuveen Multi-Market Income Fund (MA),5.53,0.0,776,Finance
-JOF,Japan Smaller Capitalization Fund Inc Common Stock,10.145,0.0,75767,Finance
-JONE,Jones Ventures INTL Acquisition1 Corp Class A Ordinary Shares,9.9,0.0,409,Finance
-ITHA,ITHAX Acquisition Corp III Class A Ordinary Shares,10.15,0.0,128157,Uncategorized
-ITHAU,ITHAX Acquisition Corp III Units,10.15,0.0,360,Uncategorized
-ITHAW,ITHAX Acquisition Corp III Warrants,0.125,0.0,76689,Uncategorized
-TRGS,TRG Latin America Acquisitions Corp. Class A Ordinary Shares,10.04,0.0,942,Finance
-TRGSR,TRG Latin America Acquisitions Corp. Rights,0.125,0.0,202,Finance
-IGD,Voya Global Equity Dividend and Premium Opportunity Fund,5.975,0.0,211778,Finance
-TRLN,Treeline Biosciences Inc. Common Stock,26.52,0.0,120354,Uncategorized
-IPHX,Inflection Point Acquisition Corp. VIII Class A Ordinary Shares,9.81,0.0,573,Uncategorized
-IPHXU,Inflection Point Acquisition Corp. VIII Unit,9.89,0.0,1152,Uncategorized
-IPHXW,Inflection Point Acquisition Corp. VIII Warrant,0.265,0.0,73265,Uncategorized
-IPVV,InterPrivate Investment Partners V Inc. Class A Ordinary Shares,9.89,0.0,630,Finance
-IPVVU,InterPrivate Investment Partners V Inc. Units,9.87,0.0,403,Finance
-IPVVW,InterPrivate Investment Partners V Inc. Warrants,0.1497,0.0,206,Finance
-IRHO,Iron Horse Acquisitions II Corp. Common Stock,10.145,0.0,7812,Finance
-IRHOR,Iron Horse Acquisitions Corp. II Rights,0.0759,0.0,141775,Finance
-IRHOU,Iron Horse Acquisitions II Corp. Units,10.4,0.0,1,Finance
-ISD,PGIM High Yield Bond Fund Inc.,11.08,0.0,194255,Finance
-ISNR,Snow Rothschild Acquisition Corp. Class A Ordinary Shares,9.85,0.0,2974,Finance
-ISNRU,Snow Rothschild Acquisition Corp. Units,9.89,0.0,1324,Finance
-TRGSU,TRG Latin America Acquisitions Corp. Units,10.07,0.0,2395,Uncategorized
-TLNC,Talon Capital Corp. Class A Ordinary Shares,10.33,0.0,3117,Finance
-TLNCW,Talon Capital Corp. Warrants,0.25,0.0,3000,Uncategorized
-KCHV,Kochav Defense Acquisition Corp. Class A Ordinary Shares,10.61,0.0,693,Uncategorized
-KCHVR,Kochav Defense Acquisition Corp. Right,0.06,0.0,166723,Finance
-KCHVU,Kochav Defense Acquisition Corp. Units,10.8,0.0,180,Uncategorized
-KEYY,Keystone Acquisition Corp. Class A Ordinary Shares,9.97,0.0,1697,Finance
-KEYYU,Keystone Acquisition Corp. Unit,10.12,0.0,142,Finance
-KEYYW,Keystone Acquisition Corp. Warrants,0.2503,0.0,10013,Finance
-KF,Korea Fund Inc. (The) New Common Stock,52.98,0.0,4224,Finance
-KFII,K&F Growth Acquisition Corp. II Class A Ordinary shares,10.64,0.0,185,Finance
-KFIIR,K&F Growth Acquisition Corp. II Rights,0.1001,0.0,94095,Uncategorized
-KFIIU,K&F Growth Acquisition Corp. II Unit,10.72,0.0,8,Finance
-JONER,Jones Ventures INTL Acquisition1 Corp Rights,0.0999,0.0,400,Finance
-TMUSZ,T-Mobile US Inc. 5.500% Senior Notes due March 2070,17.81,0.0,97728,Telecommunications
-JPC,Nuveen Preferred & Income Opportunities Fund,6.54,0.0,2336682,Finance
-JQC,Nuveen Credit Strategies Income Fund Shares of Beneficial Interest,4.485,0.0,1366436,Finance
-JRI,Nuveen Real Asset Income and Growth Fund Common Shares of Beneficial Interest,10.85,0.0,276886,Finance
-JRS,Nuveen Real Estate Income Fund Common Shares of Beneficial Interest,7.41,0.0,120136,Finance
-JTTT,JATT III Acquisition Corp Ordinary Shares,10.4,0.0,1426,Finance
-KBON,Karbon Capital Partners Corp. Class A Ordinary Shares,10.2,0.0,511,Finance
-KBONU,Karbon Capital Partners Corp. Units,10.3199,0.0,3965,Finance
-KBONW,Karbon Capital Partners Corp. Warrant,0.3501,0.0,16250,Finance
-TMTS,Spartacus Acquisition Corp. II Class A Ordinary Shares,10.0553,0.0,1331,Uncategorized
-TMTSU,Spartacus Acquisition Corp. II Unit,10.16,0.0,4654,Finance
-TMTSW,Spartacus Acquisition Corp. II Warrants,0.2801,0.0,2364,Uncategorized
-TMUSI,T-Mobile US Inc. 5.500% Senior Notes due June 2070,17.81,0.0,95377,Telecommunications
-TMUSL,T-Mobile US Inc. 6.250% Senior Notes due 2069,20.59,0.0,64618,Telecommunications
-JONEU,Jones Ventures INTL Acquisition1 Corp Units,9.92,0.0,15,Uncategorized
-TVAIU,Thayer Ventures Acquisition Corporation II Unit,10.5001,0.0,1620,Finance
-TVC,Tennessee Valley Authority Common Stock,23.71,0.0,11058,Utilities
-TVE,Tennessee Valley Authority,23.07,0.0,10324,Utilities
-TVIV,Texas Ventures Acquisition IV Corp Class A Ordinary Shares,10.0,0.0,109,Uncategorized
-TVIVU,Texas Ventures Acquisition IV Corp Units,10.06,0.0,182,Uncategorized
-TVIVW,Texas Ventures Acquisition IV Corp Warrant,0.1099,0.0,400,Uncategorized
-IBAC,IB Acquisition Corp. Common Stock,10.89,0.0,116,Finance
-IBACR,IB Acquisition Corp. Right,0.1,0.0,8308,Finance
-IDAC,Iron Dome Acquisition I Corp. Class A Ordinary Shares,10.06,0.0,254028,Uncategorized
-IDACU,Iron Dome Acquisition I Corp. Units,10.15,0.0,101,Uncategorized
-IDACW,Iron Dome Acquisition I Corp. Warrant,0.1403,0.0,20389,Uncategorized
-IDE,Voya Infrastructure Industrials and Materials Fund Common Shares of Beneficial Interest,11.39,0.0,21522,Finance
-CRAN,Crane Harbor Acquisition Corp. II Class A Ordinary Shares,10.17,0.0,77061,Finance
-ISNRW,Snow Rothschild Acquisition Corp. Warrants,0.1099,0.0,35317,Finance
-CRANU,Crane Harbor Acquisition Corp. II Units,10.49,0.0,654,Uncategorized
-CRAQ,Cal Redwood Acquisition Corp. Class A Ordinary Shares,10.51,0.0,254,Finance
-CRAQR,Cal Redwood Acquisition Corp. Right,0.06,0.0,33837,Finance
-CRAQU,Cal Redwood Acquisition Corp. Units,10.65,0.0,230,Finance
-CRBD,Corebridge Financial Inc. 6.375% Junior Subordinated Notes due 2064,20.24,0.0,207944,Finance
-HVMC,Highview Merger Corp. Class A Ordinary Share,10.37,0.0,76013,Uncategorized
-HVMCU,Highview Merger Corp. Units,10.4,0.0,105,Finance
-HVMCW,Highview Merger Corp. Warrants,0.16,0.0,25305,Uncategorized
-HYT,Blackrock Corporate High Yield Fund Inc. Common Stock,7.495,0.0,1846033,Finance
-IACO,Idea Acquisition Corp. Class A Ordinary Shares,10.07,0.0,50099,Finance
-IACOU,Idea Acquisition Corp. Units,10.14,0.0,2333,Finance
-IACOW,Idea Acquisition Corp. Warrants,0.2501,0.0,315900,Finance
-IACQ,Irenic Acquisition Corp. Class A Ordinary Shares,10.0,0.0,395,Finance
-CRANR,Crane Harbor Acquisition Corp. II Rights,0.11,0.0,1162,Finance
-ILLUU,Illumination Acquisition Corp I Units,10.1,0.0,250,Finance
-ILLUW,Illumination Acquisition Corp I Warrant,0.26,0.0,128333,Uncategorized
-INAC,Indigo Acquisition Corp. Ordinary Shares,10.48,0.0,1132,Uncategorized
-INACR,Indigo Acquisition Corp. Right,0.0551,0.0,224,Uncategorized
-INACU,Indigo Acquisition Corp. Unit,10.46,0.0,878,Uncategorized
-ALPX,Alpex Acquisition Corporation Class A Ordinary Shares,10.04,0.0,25304,Finance
-ALPXR,Alpex Acquisition Corporation Rights,0.1547,0.0,369,Finance
-ALPXU,Alpex Acquisition Corporation Unit,10.22,0.0,1136,Finance
-ALPXW,Alpex Acquisition Corporation Warrants,0.02,0.0,100500,Finance
-CRF,Cornerstone Total Return Fund Inc. (The) Common Stock,5.04,0.0,1429156,Finance
-IEAG,Infinite Eagle Acquisition Corp. Class A Ordinary Shares,10.1,0.0,135755,Finance
-IEAGR,Infinite Eagle Acquisition Corp. Rights,0.13,0.0,600500,Finance
-IEAGU,Infinite Eagle Acquisition Corp. Unit,10.3,0.0,614,Uncategorized
-TVAIR,Thayer Ventures Acquisition Corporation II Rights,0.06,0.0,20722,Uncategorized
-IGA,Voya Global Advantage and Premium Opportunity Fund Common Shares of Beneficial Interest,9.81,0.0,84405,Finance
-IGAC,Invest Green Acquisition Corporation Class A Ordinary Shares,10.1875,0.0,11917,Finance
-IGACR,Invest Green Acquisition Corporation Rights,0.0799,0.0,290482,Uncategorized
-IGACU,Invest Green Acquisition Corporation Units,10.23,0.0,5095,Finance
-IGI,Western Asset Investment Grade Opportunity Trust Inc. Common Stock,15.12,0.0,58113,Finance
-IGR,CBRE Global Real Estate Income Fund Common Shares of Beneficial Interest,10.64,0.0,951593,Finance
-IIF,Morgan Stanley India Investment Fund Inc. Common Stock,23.99,0.0,16924,Finance
-AMAN,Amanat Acquisition Corp Class A Ordinary Shares,10.1,0.0,13349,Finance
-TSI,TCW Strategic Income Fund Inc. Common Stock,4.2701,0.0,111550,Finance
-TVA,Texas Ventures Acquisition III Corp Class A Ordinary Share,10.71,0.0,325,Uncategorized
-TVACU,Texas Ventures Acquisition III Corp Unit,10.72,0.0,203,Finance
-TVACW,Texas Ventures Acquisition III Corp Warrants,0.1106,0.0,22641,Uncategorized
-TVAI,Thayer Ventures Acquisition Corporation II Class A Ordinary Shares,10.56,0.0,12363,Uncategorized
-IFN,Aberdeen India Fund Inc. Common Stock,11.43,0.0,372762,Finance
-WENN,Wen Acquisition Corp Class A Ordinary Shares,10.52,0.0,537,Uncategorized
-WENNU,Wen Acquisition Corp Unit,10.56,0.0,8242,Finance
-WENNW,Wen Acquisition Corp Warrant,0.1699,0.0,601,Finance
-WIA,Western Asset Inflation-Linked Income Fund,7.47,0.0,103864,Finance
-ADAC,American Drive Acquisition Company Class A Ordinary Shares,10.19,0.0,199597,Finance
-ADACU,American Drive Acquisition Company Units,10.18,0.0,488,Finance
-ADACW,American Drive Acquisition Company Warrant,0.1815,0.0,33381,Finance
-ADAMG,Adamas Trust Inc. 9.125% Senior Notes Due 2030,24.05,0.0,7483,Real Estate
-FACT,FACT II Acquisition Corp. Class A Ordinary Shares,10.65,0.0,472,Uncategorized
-FACTU,FACT II Acquisition Corp. Unit,10.77,0.0,1,Finance
-FACTW,FACT II Acquisition Corp. Warrant,0.09,0.0,100100,Finance
-FAX,abrdn Asia-Pacific Income Fund Inc. Common Stock,12.06,0.0,241210,Finance
-DPG,Duff & Phelps Utility and Infrastructure Fund Inc.,13.65,0.0,56481,Finance
-DRDB,Roman DBDR Acquisition Corp. II Ordinary shares,10.77,0.0,1014,Uncategorized
-TLNCU,Talon Capital Corp. Units,10.39,0.0,360,Finance
-DRDBW,Roman DBDR Acquisition Corp. II Warrants,0.07,0.0,75000,Uncategorized
-DSM,BNY Mellon Strategic Municipal Bond Fund Inc. Common Stock,5.39,0.0,185318,Finance
-ADAMH,Adamas Trust Inc. 9.875% Senior Notes Due 2030,23.951,0.0,18102,Real Estate
-ADAMK,Adamas Trust Inc. 9.600% Senior Notes Due 2031 ,23.13,0.0,25571,Real Estate
-ADAMO,Adamas Trust Inc. 9.250% Senior Notes Due 2031,22.9873,0.0,15395,Real Estate
-WIW,Western Asset Inflation-Linked Opportunities & Income Fund,7.78,0.0,764443,Finance
-WLII,Willow Lane Acquisition Corp. II Class A Ordinary Shares,10.1372,0.0,63526,Finance
-WLIIU,Willow Lane Acquisition Corp. II Unit,10.21,0.0,1690,Uncategorized
-WLIIW,Willow Lane Acquisition Corp. II Warrants,0.45,0.0,1349,Finance
-DYOR,Insight Digital Partners II Class A Ordinary Shares,10.23,0.0,3718,Finance
-DYORU,Insight Digital Partners II Units,10.21,0.0,20189,Finance
-DYORW,Insight Digital Partners II Warrants,0.16,0.0,1500,Finance
-EAD,Allspring Income Opportunities Fund Common Shares,5.845,0.0,712034,Finance
-EVOX,Evolution Global Acquisition Corp Class A Ordinary Shares,10.2,0.0,1191,Finance
-DRDBU,Roman DBDR Acquisition Corp. II Unit,10.8,0.0,306,Uncategorized
-DMIIR,Drugs Made In America Acquisition II Corp. Right,0.05,0.0,38726,Finance
-DMIIU,Drugs Made In America Acquisition II Corp. Unit,10.29,0.0,56,Uncategorized
-DMO,Western Asset Mortgage Opportunity Fund Inc. Common Stock,9.14,0.0,78938,Finance
-AESP,Aeon Acquisition I Corp. Class A Ordinary Shares,10.09,0.0,3924,Finance
-AESPR,Aeon Acquisition I Corp. Rights,0.1601,0.0,1427,Finance
-AESPU,Aeon Acquisition I Corp. Units,10.29,0.0,100,Uncategorized
-AESPW,Aeon Acquisition I Corp. Warrants,0.055,0.0,395,Finance
-AFB,AllianceBernstein National Municipal Income Fund Inc,9.39,0.0,447673,Finance
-VVR,Invesco Senior Income Trust Common Stock (DE),2.845,0.0,1237720,Finance
-WDI,Western Asset Diversified Income Fund Common Shares of Beneficial Interest,10.925,0.0,460273,Finance
-FFA,First Trust Enhanced Equity Income Fund Common Shares of Beneficial Interest,20.32,0.0,31494,Finance
-FFC,Flaherty & Crumrine Preferred and Income Securities Fund Incorporated,14.23,0.0,277013,Finance
-FGII,FG Imperii Acquisition Corp. Class A Ordinary Shares,10.135,0.0,1181,Finance
-FGIIU,FG Imperii Acquisition Corp. Units,10.21,0.0,569,Finance
-WEA,Western Asset Bond Fund Share of Beneficial Interest,9.495,0.0,82107,Finance
-FGSN,F&G Annuities & Life Inc. 7.300% Junior Subordinated Notes due 2065,15.855,0.0,121369,Finance
-FIGX,FIGX Capital Acquisition Corp. Class A Ordinary Share,10.43,0.0,738,Finance
-FIGXU,FIGX Capital Acquisition Corp. Units,10.44,0.0,31,Finance
-FIGXW,FIGX Capital Acquisition Corp. Warrant,0.08,0.0,116899,Uncategorized
-DSU,Blackrock Debt Strategies Fund Inc. Common Stock,8.28,0.0,537466,Finance
-DTK,DTE Energy Company 2025 Series H 6.25% Junior Subordinated Debentures due 2085,20.565,0.0,405847,Utilities
-DTSQ,DT Cloud Star Acquisition Corporation Ordinary Shares,12.5,0.0,454,Uncategorized
-DTSQR,DT Cloud Star Acquisition Corporation Right,0.1007,0.0,501,Finance
-DTSQU,DT Cloud Star Acquisition Corporation Units,11.68,0.0,926,Finance
-FDGX,First Digital Acquisition Corp Ltd. Class A Ordinary Shares,10.35,0.0,6744,Uncategorized
-FDGXU,First Digital Acquisition Corp Ltd. Units,10.395,0.0,48,Uncategorized
-FDGXW,First Digital Acquisition Corp Ltd. Warrants,0.1,0.0,68453,Uncategorized
-FDMM,Freedom Metals Acquisition Corp. Class A Ordinary Shares,9.8601,0.0,2026,Finance
-FDMMU,Freedom Metals Acquisition Corp. Units,9.9,0.0,1218,Finance
-FDMMW,Freedom Metals Acquisition Corp. Warrants,0.27,0.0,37966,Finance
-FGIIW,FG Imperii Acquisition Corp. Warrants,0.2387,0.0,48848,Finance
-AACOW,Abony Acquisition Corp. I Warrants,0.2699,0.0,901,Uncategorized
-AACOU,Abony Acquisition Corp. I Units,10.1,0.0,514,Uncategorized
-AACO,Abony Acquisition Corp. I Class A Ordinary Share,10.2086,0.0,42,Uncategorized
-AACIW,Armada Acquisition Corp. III Warrant,0.15,0.0,889,Finance
-AACI,Armada Acquisition Corp. III Class A Ordinary Share,10.14,0.0,392868,Finance
-AACIU,Armada Acquisition Corp. III Units,10.19,0.0,1155,Finance
-XSLLW,Xsolla SPAC 1 Warrants,0.0869,0.0,1024,Finance
-XTER,Xterax Corporation II Class A Ordinary Shares,9.83,0.0,27290,Finance
-XTERU,Xterax Corporation II Units,9.85,0.0,2121,Uncategorized
-XTERW,Xterax Corporation II Warrants,0.14,0.0,89590,Finance
-QUMS,Quantumsphere Acquisition Corp. Ordinary Shares,10.46,0.0,3641,Uncategorized
-QUMSR,Quantumsphere Acquisition Corp. Rights,0.1,0.0,49394,Uncategorized
-QUMSU,Quantumsphere Acquisition Corp. Units,10.5,0.0,10,Uncategorized
-RA,Brookfield Real Assets Income Fund Inc. Common Stock,11.5,0.0,446233,Finance
-EVOXU,Evolution Global Acquisition Corp Units,10.26,0.0,100,Finance
-RACD,Research Alliance Corporation IV Class A Ordinary Shares,10.64,0.0,4383,Uncategorized
-RACV,Research Alliance Corporation V Ordinary Shares,10.35,0.0,6122,Uncategorized
-RANG,Range Capital Acquisition Corp. Ordinary Shares,10.98,0.0,325,Finance
-RANGR,Range Capital Acquisition Corp. Rights,0.16,0.0,310,Finance
-RANGU,Range Capital Acquisition Corp. Units,11.0,0.0,450,Finance
-RCD,Ready Capital Corporation 9.00% Senior Notes due 2029,16.76,0.0,53270,Real Estate
-RCG,RENN Fund Inc Common Stock,2.5587,0.0,225,Finance
-BEAGU,Bold Eagle Acquisition Corp. Units,10.82,0.0,83,Finance
-QADR,QDRO Acquisition Corp. Class A Ordinary Shares,10.12,0.0,740,Finance
-QADRU,QDRO Acquisition Corp. Units,10.13,0.0,3510,Finance
-QADRW,QDRO Acquisition Corp. Warrant,0.15,0.0,2248,Finance
-QSEA,Quartzsea Acquisition Corporation Ordinary Shares,10.81,0.0,2662,Finance
-QSEAR,Quartzsea Acquisition Corporation Rights,0.2451,0.0,8500,Finance
-QSEAU,Quartzsea Acquisition Corporation Units,11.5,0.0,500,Finance
-RACC,Research Alliance Corporation III Class A Ordinary Shares,9.56,0.0,11825,Finance
-EVOXW,Evolution Global Acquisition Corp Warrants,0.1876,0.0,53901,Finance
-EVT,Eaton Vance Tax Advantaged Dividend Income Fund Common Shares of Beneficial Interest,26.15,0.0,109815,Finance
-EVV,Eaton Vance Limited Duration Income Fund Common Shares of Beneficial Interest,8.335,0.0,896047,Finance
-EWAV,East West Ave Acquisition Corp. Common Stock,9.95,0.0,214,Finance
+NAD,Nuveen Municipal Income Fund Shares of Beneficial Interest,9.85,0.0,2234638,Finance
+NAC,Nuveen California Quality Municipal Income Fund,9.36,0.0,2002458,Finance
+MYXXW,Maywood Acquisition Corp. 2 Warrants,0.055,0.0,7482,Finance
+APURR,Aperture AC Rights,0.21,0.0,500,Finance
+MYXXU,Maywood Acquisition Corp. 2 Units,10.28,0.0,973,Finance
+APXT,Apex Treasury Corporation Class A Ordinary Share,10.24,0.0,18156,Finance
 EWAVR,East West Ave Acquisition Corp. Rights,0.16,0.0,466,Finance
-EWAVU,East West Ave Acquisition Corp. Units,10.3,0.0,1344,Finance
-EXG,Eaton Vance Tax-Managed Global Diversified Equity Income Fund Common Shares of Beneficial Interest,9.09,0.0,654338,Finance
-ETG,Eaton Vance Tax-Advantaged Global Dividend Income Fund Common Shares of Beneficial Interest,21.215,0.0,211602,Finance
-ETJ,Eaton Vance Risk-Managed Diversified Equity Income Fund Common Shares of Beneficial Interest,7.48,0.0,159547,Finance
-ETY,Eaton Vance Tax-Managed Diversified Equity Income Fund Common Shares of Beneficial Interest,12.8,0.0,514521,Finance
-EURK,Eureka Acquisition Corp Class A Ordinary Share,11.58,0.0,2981,Uncategorized
-EURKR,Eureka Acquisition Corp Right,0.2747,0.0,913,Consumer Discretionary
-EEA,The European Equity Fund Inc. Common Stock,9.7323,0.0,5556,Finance
-ZTR,Virtus Total Return Fund Inc.,6.37,0.0,54281,Finance
-AACP,Apogee Acquisition Corp Class A Ordinary Shares,10.16,0.0,135664,Finance
-EGHAR,EGH Acquisition Corp. Rights,0.1399,0.0,90117,Finance
-EGHAU,EGH Acquisition Corp. Unit,10.66,0.0,2234,Finance
-EHI,Western Asset Global High Income Fund Inc Common Stock,5.02,0.0,183384,Finance
-EIM,Eaton Vance Municipal Bond Fund Common Shares of Beneficial Interest $.01 par value,8.67,0.0,629882,Finance
-ELLA,Ellington Credit Company 8.50% Notes due 2031,25.15,0.0,51079,Real Estate
-EMD,Western Asset Emerging Markets Debt Fund Inc Common Stock,8.7,0.0,520945,Finance
-XIII,Churchill Capital Corp XIII Class A Ordinary Shares,10.27,0.0,233,Uncategorized
-XIIIU,Churchill Capital Corp XIII Units,10.5,0.0,3900,Uncategorized
-XIIIW,Churchill Capital Corp XIII Warrants,0.9,0.0,1635,Uncategorized
-ACAA,Averin Capital Acquisition Corp. Class A Ordinary Shares,10.19,0.0,1340,Finance
-ACAAU,Averin Capital Acquisition Corp. Units,10.11,0.0,335,Finance
-ACAAW,Averin Capital Acquisition Corp. Warrants,0.45,0.0,24611,Finance
-ACGC,ACP Holdings Acquisition Corp. Class A Ordinary Shares,10.18,0.0,13252,Finance
-ACGCU,ACP Holdings Acquisition Corp. Units,11.25,0.0,1987,Finance
-ACGCW,ACP Holdings Acquisition Corp. Warrants,0.27,0.0,56055,Finance
-EGHA,EGH Acquisition Corp. Class A Ordinary Shares,10.52,0.0,1742,Finance
-GUAC,Berto Acquisition Corp. II Ordinary Shares,9.9,0.0,48598,Finance
-DAAQU,Digital Asset Acquisition Corp. Units,10.54,0.0,103,Finance
-DAAQW,Digital Asset Acquisition Corp. Warrant,0.08,0.0,6346,Finance
-DBCA,D. Boral Acquisition I Corp. Class A Ordinary Shares,10.12,0.0,5558,Finance
-DBCAU,D. Boral Acquisition I Corp. Unit,10.12,0.0,931,Finance
-DBCAW,D. Boral Acquisition I Corp. Warrants,0.1813,0.0,1419,Finance
-GPAC,General Purpose Acquisition Corp. Class A Ordinary Shares,10.2,0.0,133,Uncategorized
-GPACU,General Purpose Acquisition Corp. Units,10.25,0.0,1,Uncategorized
-GPACW,General Purpose Acquisition Corp. Warrant,0.199,0.0,79100,Industrials
-GPAT,GP-Act III Acquisition Corp. Class A Ordinary Share,11.4499,0.0,161,Uncategorized
-GPATU,GP-Act III Acquisition Corp. Units,11.55,0.0,686,Uncategorized
-GPATW,GP-Act III Acquisition Corp. Warrants,0.0981,0.0,5694,Uncategorized
-VBF,Invesco Bond Fund Common Stock,13.88,0.0,340426,Finance
-GLQ,Clough Global Equity Fund Clough Global Equity Fund Common Shares of Beneficial Interest,6.965,0.0,43498,Finance
-DMII,Drugs Made In America Acquisition II Corp. Ordinary Shares,10.3,0.0,54238,Finance
-DAAQ,Digital Asset Acquisition Corp. Class A Ordinary shares,10.57,0.0,2352,Finance
-VGI,Virtus Global Multi-Sector Income Fund Common Shares of Beneficial Interest,6.545,0.0,37896,Finance
-VHCP,Vine Hill Capital Investment Corp. II Class A Ordinary Shares,10.14,0.0,54921,Uncategorized
-VHCPU,Vine Hill Capital Investment Corp. II Units,10.2005,0.0,3626,Finance
-VHCPW,Vine Hill Capital Investment Corp. II Warrants,0.2201,0.0,7653,Uncategorized
-AGD,abrdn Global Dynamic Dividend Fund Common Shares of Beneficial Interest,10.46,0.0,124109,Finance
-GHXI,Gores Holdings XI Inc. Class A Ordinary Shares,9.9,0.0,52039,Uncategorized
-GHXIU,Gores Holdings XI Inc. Units,9.9899,0.0,1542,Uncategorized
-GHXIW,Gores Holdings XI Inc. Warrant,0.22,0.0,22500,Uncategorized
-GHY,PGIM Global High Yield Fund Inc.,10.2,0.0,311467,Finance
-GIW,GigCapital8 Corp. Class A Ordinary Shares,10.3,0.0,2584,Finance
-GIWWR,GigCapital8 Corp. Rights,0.1902,0.0,8513,Uncategorized
-GIWWU,GigCapital8 Corp. Units,10.29,0.0,8,Finance
-GIX,GigCapital9 Corp. Class A Ordinary Share,10.2,0.0,184,Finance
-GOF,Guggenheim Strategic Opportunities Fund Common Shares of Beneficial Interest,8.445,0.0,1193290,Finance
-HEQ,John Hancock Diversified Income Fund Common Shares of Beneficial Interest,11.1,0.0,21985,Finance
-HERZ,Herzfeld Credit Income Fund Inc. Common Stock,13.02,0.0,13266,Finance
-HFRO,Highland Opportunities and Income Fund Common Shares of Beneficial Interest,5.2,0.0,122196,Finance
-ALOV,Aldabra 4 Liquidity Opportunity Vehicle Inc. Class A Ordinary Shares,10.09,0.0,147,Uncategorized
-ALOVU,Aldabra 4 Liquidity Opportunity Vehicle Inc. Units,10.2,0.0,424,Finance
-ALOVW,Aldabra 4 Liquidity Opportunity Vehicle Inc. Warrants,0.3952,0.0,277,Uncategorized
-GUACU,Berto Acquisition Corp. II Unit,10.13,0.0,160,Finance
-GUACW,Berto Acquisition Corp. II Warrants,0.3997,0.0,1000,Finance
-GUG,Guggenheim Active Allocation Fund Common Shares of Beneficial Interest,13.615,0.0,135702,Finance
-HACQ,HCM IV Acquisition Corp. Class A Ordinary Share,10.05,0.0,2043,Finance
-HACQU,HCM IV Acquisition Corp. Unit,10.09,0.0,3610,Uncategorized
-HACQW,HCM IV Acquisition Corp. Warrants,0.26,0.0,44900,Finance
-USA,Liberty All-Star Equity Fund Common Stock,5.57,0.0,2092290,Finance
-UTF,Cohen & Steers Infrastructure Fund Inc Common Stock,24.96,0.0,243611,Finance
-GTENW,Gores Holdings X Inc. Warrants,0.4,0.0,104590,Uncategorized
-UYSC,UY Scuti Acquisition Corp. Ordinary Shares,11.074,0.0,11277,Finance
-UYSCR,UY Scuti Acquisition Corp. Rights,0.17,0.0,5706,Finance
-UYSCU,UY Scuti Acquisition Corp. Units,11.03,0.0,211,Uncategorized
-GRF,Eagle Capital Growth Fund Inc. Common Stock,9.85,0.0,9696,Finance
-GSHR,Gesher Acquisition Corp. II Class A Ordinary Shares,10.67,0.0,79464,Uncategorized
-GSHRU,Gesher Acquisition Corp. II Units,10.7,0.0,438,Finance
-GSHRW,Gesher Acquisition Corp. II Warrants,0.14,0.0,172500,Finance
-GSRF,GSR IV Acquisition Corp. Class A ordinary share,10.35,0.0,1026,Uncategorized
-GSRFR,GSR IV Acquisition Corp. Rights,1.19,0.0,1040,Uncategorized
-GSRFU,GSR IV Acquisition Corp. Units,10.5,0.0,339,Uncategorized
-GSRV,GSR V Acquisition Corp. Class A ordinary shares,9.97,0.0,6209,Finance
-GSRVR,GSR V Acquisition Corp. Rights,1.25,0.0,50072,Finance
-GSRVU,GSR V Acquisition Corp. Units,10.12,0.0,501,Finance
-GTEN,Gores Holdings X Inc. Class A ordinary shares,10.51,0.0,3204,Uncategorized
-GTENU,Gores Holdings X Inc. Units,10.5995,0.0,2390,Uncategorized
-UTG,Reaves Utility Income Fund Common Shares of Beneficial Interest,31.525,0.0,506648,Finance
-FXACW,FortuneX Acquisition Corporation Warrant,0.1,0.0,25818,Finance
-GAING,Gladstone Investment Corporation 7.125% Notes due 2031,24.72,0.0,3496,Finance
-GAINI,Gladstone Investment Corporation 7.875% Notes due 2030,25.1,0.0,8486,Finance
-DHY,UBS Asset Management High Yield Credit Fund Common Stock,16.18,0.0,29575,Finance
-FSHP,Flag Ship Acquisition Corp. Ordinary Shares,11.4301,0.0,1842,Uncategorized
-FSHPR,Flag Ship Acquisition Corp. Right,0.07,0.0,200394,Uncategorized
-FSHPU,Flag Ship Acquisition Corp. Unit,11.51,0.0,2091,Uncategorized
-FSSL,FS Specialty Lending Fund Common Shares of Beneficial Interest,11.61,0.0,255047,Finance
-FPF,First Trust Intermediate Duration Preferred & Income Fund Common Shares of Beneficial Interest,15.2001,0.0,483605,Finance
-DHF,BNY Mellon High Yield Strategies Fund Common Stock,2.21,0.0,1358362,Finance
-VNMEW,Vendome Acquisition Corporation I Warrant,0.2072,0.0,898,Finance
-ADX,Adams Diversified Equity Fund Inc.,22.75,0.0,271720,Finance
-AEFC,Aegon Funding Company LLC 5.10% Subordinated Notes due 2049,17.33,0.0,90217,Uncategorized
-DNMX,Dynamix Corporation III Class A Ordinary Shares,10.2,0.0,23473,Finance
-GIXXR,GigCapital9 Corp. Rights,0.182,0.0,17449,Finance
-DNMXW,Dynamix Corporation III Warrants,0.135,0.0,14788,Finance
-DNP,DNP Select Income Fund Inc. Common Stock,9.8,0.0,945588,Finance
-FLSC,Frazier Life Sciences Acquisition Corp. II Class A Ordinary Shares,10.2,0.0,4312,Uncategorized
-FMAC,Future Money Acquisition Corporation Ordinary Shares,10.16,0.0,403,Finance
-FMACR,Future Money Acquisition Corporation Rights,0.0604,0.0,177484,Finance
-FMACU,Future Money Acquisition Corporation Units,10.21,0.0,957,Finance
+EWAV,East West Ave Acquisition Corp. Common Stock,9.95,0.0,214,Finance
+EVT,Eaton Vance Tax Advantaged Dividend Income Fund Common Shares of Beneficial Interest,26.15,0.0,109815,Finance
+PAXS,PIMCO Access Income Fund Common Shares of Beneficial Interest,12.46,0.0,622588,Finance
+PAXGU,Pine Tree Acquisition Corp. Units,10.01,0.0,4100,Finance
 FMY,First Trust Mortgage Income Fund Common Shares of Beneficial Interest,10.951,0.0,1404,Finance
-FJDI,ARC Group Securities Acquisition I Class A Ordinary Shares,9.94,0.0,115,Uncategorized
-FJDIR,ARC Group Securities Acquisition I Rights,0.12,0.0,23076,Uncategorized
-FJDIU,ARC Group Securities Acquisition I Units,10.03,0.0,407,Uncategorized
-FJDIW,ARC Group Securities Acquisition I Warrants,0.03,0.0,100,Uncategorized
-FLC,Flaherty & Crumrine Total Return Fund Inc Common Stock,15.21,0.0,29627,Finance
-DMAA,Drugs Made In America Acquisition Corp. Ordinary Shares,10.925,0.0,243912,Uncategorized
-DMAAR,Drugs Made In America Acquisition Corp. Rights,0.11,0.0,11848,Finance
-DMAAU,Drugs Made In America Acquisition Corp. Units,10.95,0.0,360,Finance
-DNMXU,Dynamix Corporation III Unit,10.35,0.0,1065,Finance
-GIXXU,GigCapital9 Corp. Units,10.15,0.0,200,Finance
-GJH,Synthetic Fixed-Income Securities Inc 6.375% (STRATS) Cl A-1,9.55,0.0,105,Finance
+PALOU,Paloma Acquisition Corp I Units,10.11,0.0,203,Finance
+PALO,Paloma Acquisition Corp I Class A Ordinary Shares,10.0699,0.0,978,Finance
+PAI,Western Asset Investment Grade Income Fund Inc.,11.26,0.0,35678,Finance
+PACHW,Pioneer Acquisition I Corp Warrants,0.1149,0.0,46417,Uncategorized
+UYSCR,UY Scuti Acquisition Corp. Rights,0.17,0.0,5706,Finance
+EVV,Eaton Vance Limited Duration Income Fund Common Shares of Beneficial Interest,8.335,0.0,896047,Finance
+MEVO,M Evo Global Acquisition Corp II Class A Ordinary Shares,10.08,0.0,5317,Finance
+METCZ,Ramaco Resources Inc. 8.375% Senior Notes due 2029,24.7,0.0,2145,Energy
+METCI,Ramaco Resources Inc. 8.250% Senior Notes due 2030,24.79,0.0,2516,Energy
+MESHW,Meshflow Acquisition Corp. Warrants,0.06,0.0,166666,Uncategorized
+MESHU,Meshflow Acquisition Corp. Units,10.35,0.0,1,Uncategorized
+MESH,Meshflow Acquisition Corp. Class A Ordinary Shares,10.19,0.0,65374,Uncategorized
+MEGI,NYLIM CBRE Global Infrastructure Megatrends Term Fund Common Shares,14.01,0.0,122362,Finance
+PCAPU,ProCap Acquisition Corp Unit,10.52,0.0,176,Uncategorized
+PCAP,ProCap Acquisition Corp Class A Ordinary Shares,10.495,0.0,200211,Finance
+EXG,Eaton Vance Tax-Managed Global Diversified Equity Income Fund Common Shares of Beneficial Interest,9.09,0.0,654338,Finance
+EWAVU,East West Ave Acquisition Corp. Units,10.3,0.0,1344,Finance
+CGO,Calamos Global Total Return Fund Common Stock,10.975,0.0,30210,Finance
+NPV,Nuveen Virginia Quality Municipal Income Fund Common Stock,9.01,0.0,475814,Finance
+NPFD,Nuveen Variable Rate Preferred & Income Fund Common Shares,16.105,0.0,285971,Finance
+JBK,Lehman ABS 3.50 3.50% Adjustable Corp Backed Tr Certs GS Cap I,26.16,0.0,513,Finance
+NPACW,New Providence Acquisition Corp. III Warrants,0.1,0.0,22701,Finance
+NPACU,New Providence Acquisition Corp. III Units,10.6,0.0,4551,Finance
+MYXXR,Maywood Acquisition Corp. 2 Rights,0.18,0.0,100,Finance
+MYX,Maywood Acquisition Corp. 2 Class A Ordinary Share,10.1,0.0,4033,Finance
+IBACR,IB Acquisition Corp. Right,0.1,0.0,8308,Finance
+IBAC,IB Acquisition Corp. Common Stock,10.89,0.0,116,Finance
+USA,Liberty All-Star Equity Fund Common Stock,5.57,0.0,2092290,Finance
+ADAMO,Adamas Trust Inc. 9.250% Senior Notes Due 2031,22.9873,0.0,15395,Real Estate
+ADAMK,Adamas Trust Inc. 9.600% Senior Notes Due 2031 ,23.13,0.0,25571,Real Estate
+CEPV,Cantor Equity Partners V Inc. Class A Ordinary Shares,10.24,0.0,139,Finance
+CEPS,Cantor Equity Partners VI Inc. Class A Ordinary Shares,10.11,0.0,4543,Finance
+JCE,Nuveen Core Equity Alpha Fund Common Shares of Beneficial Interest,15.965,0.0,47268,Finance
+UYSC,UY Scuti Acquisition Corp. Ordinary Shares,11.074,0.0,11277,Finance
+APXTU,Apex Treasury Corporation Units,10.3299,0.0,905,Finance
+NPCT,Nuveen Credit and Impact Bond Fund Common Shares of Beneficial Interest,8.58,0.0,216554,Finance
+OXSQH,Oxford Square Capital Corp. 7.75% Notes due 2030,24.709,0.0,2502,Finance
+AOMN,Angel Oak Mortgage REIT Inc. 9.500% Senior Notes due 2029,23.23,0.0,2336,Finance
+AOMD,Angel Oak Mortgage REIT Inc. 9.750% Senior Notes due 2030,21.89,0.0,10469,Finance
+AOD,abrdn Total Dynamic Dividend Fund Common Shares of Beneficial Interest,9.31,0.0,466048,Finance
+OXLCI,Oxford Lane Capital Corp. 8.75% Notes due 2030,25.5,0.0,410,Uncategorized
+OXLCG,Oxford Lane Capital Corp. 7.95% Notes due 2032,24.8,0.0,4043,Finance
 GJO,Synthetic Fixed-Income Securities Inc. on behalf of STRATS(SM) Trust for Wal-Mart Stores Inc. Securities Series 2004-5,24.599,0.0,1505,Finance
-GJP,Synthetic Fixed-Income Securities Inc. on behalf of STRATS (SM) Trust for Dominion Resources Inc. Securities Series 2005-6 Floating Rate Structured Repackaged Asset-Backed Trust Securities (STRATS) Certificates,24.61,0.0,136,Finance
-GJR,Synthetic Fixed-Income Securities Inc. STRATS Trust for Procter&Gamble Securities Series 2006-1,24.695,0.0,300,Finance
-GJT,Synthetic Fixed-Income Securities Inc. Floating Rate Structured Repackaged Asset-Backed Trust Securities Certificates Series 2006-3,23.06,0.0,3079,Finance
+VBF,Invesco Bond Fund Common Stock,13.88,0.0,340426,Finance
+CCAQU,Collective Acquisition Corp. Units,10.59,0.0,100,Finance
+CCAQ,Collective Acquisition Corp. Class A Ordinary Shares,10.68,0.0,28407,Finance
+UYSCU,UY Scuti Acquisition Corp. Units,11.03,0.0,211,Uncategorized
+PACHU,Pioneer Acquisition I Corp Units,10.6,0.0,4019,Uncategorized
+VHCP,Vine Hill Capital Investment Corp. II Class A Ordinary Shares,10.14,0.0,54921,Uncategorized
+CCII,Cohen Circle Acquisition Corp. II Class A Ordinary Shares,10.38,0.0,19554,Uncategorized
+GIXXU,GigCapital9 Corp. Units,10.15,0.0,200,Finance
+GIXXR,GigCapital9 Corp. Rights,0.182,0.0,17449,Finance
+GIX,GigCapital9 Corp. Class A Ordinary Share,10.2,0.0,184,Finance
+GIWWU,GigCapital8 Corp. Units,10.29,0.0,8,Finance
+GIWWR,GigCapital8 Corp. Rights,0.1902,0.0,8513,Uncategorized
+MIACW,Meridian3 Industrials Acquisition Corp Warrant,0.21,0.0,37500,Uncategorized
+MIACU,Meridian3 Industrials Acquisition Corp Units,9.93,0.0,3,Uncategorized
+MIAC,Meridian3 Industrials Acquisition Corp Class A Ordinary Shares,9.84,0.0,433,Uncategorized
+MHF,Western Asset Municipal High Income Fund Inc. Common Stock,5.91,0.0,241042,Finance
+OTGAW,OTG Acquisition Corp. I Warrants,0.13,0.0,113653,Finance
+VGI,Virtus Global Multi-Sector Income Fund Common Shares of Beneficial Interest,6.545,0.0,37896,Finance
+IAF,abrdn Australia Equity Fund Inc. Common Stock,11.47,0.0,27995,Finance
+IACQW,Irenic Acquisition Corp. Warrants,0.69,0.0,688,Finance
+IACQU,Irenic Acquisition Corp. Unit,10.1199,0.0,13922,Finance
+GJH,Synthetic Fixed-Income Securities Inc 6.375% (STRATS) Cl A-1,9.55,0.0,105,Finance
+CCIIW,Cohen Circle Acquisition Corp. II Warrant,0.36,0.0,30544,Uncategorized
+CCIIU,Cohen Circle Acquisition Corp. II Unit,10.5,0.0,100,Uncategorized
+MEVOU,M Evo Global Acquisition Corp II Units,10.155,0.0,2310,Finance
+CCD,Calamos Dynamic Convertible & Income Fund Common Stock,19.6,0.0,71097,Finance
+CCCTW,Columbus Circle Capital Corp III Warrants,0.3,0.0,2482,Uncategorized
+CCCTU,Columbus Circle Capital Corp III Units,9.96,0.0,358,Uncategorized
+CCCT,Columbus Circle Capital Corp III Class A Ordinary Shares,9.86,0.0,4211,Uncategorized
+CCAQW,Collective Acquisition Corp. Warrants,0.13,0.0,10001,Finance
+UTG,Reaves Utility Income Fund Common Shares of Beneficial Interest,31.525,0.0,506648,Finance
+UTF,Cohen & Steers Infrastructure Fund Inc Common Stock,24.96,0.0,243611,Finance
+PACH,Pioneer Acquisition I Corp Class A Ordinary Shares,10.455,0.0,601,Uncategorized
+PAACW,Proem Acquisition Corp I Warrants,0.44,0.0,230,Finance
+PAACU,Proem Acquisition Corp I Units,10.575,0.0,16580,Finance
+OYSE,Oyster Enterprises II Acquisition Corp Class A Ordinary Shares,10.5,0.0,300018,Finance
+FACTW,FACT II Acquisition Corp. Warrant,0.09,0.0,100100,Finance
+GLQ,Clough Global Equity Fund Clough Global Equity Fund Common Shares of Beneficial Interest,6.965,0.0,43498,Finance
 GLO,Clough Global Opportunities Fund Common Stock,5.095,0.0,180660,Finance
+FACTU,FACT II Acquisition Corp. Unit,10.77,0.0,1,Finance
+FACT,FACT II Acquisition Corp. Class A Ordinary Shares,10.65,0.0,472,Uncategorized
+NPAC,New Providence Acquisition Corp. III Class A Ordinary Shares,10.59,0.0,97962,Finance
+NOEMW,CO2 Energy Transition Corp. Warrant,0.0399,0.0,100,Uncategorized
+NOEMU,CO2 Energy Transition Corp. Unit,10.71,0.0,902,Uncategorized
+PAXGR,Pine Tree Acquisition Corp. Rights,0.15,0.0,48396,Finance
+PAXG,Pine Tree Acquisition Corp. Class A Ordinary Shares,9.89,0.0,100321,Finance
+PALOW,Paloma Acquisition Corp I Warrants,0.21,0.0,1520,Finance
+IACQ,Irenic Acquisition Corp. Class A Ordinary Shares,10.0,0.0,395,Finance
+OYSEU,Oyster Enterprises II Acquisition Corp Units,10.47,0.0,3,Finance
+OYSER,Oyster Enterprises II Acquisition Corp Rights,0.0574,0.0,2377,Finance
+FAX,abrdn Asia-Pacific Income Fund Inc. Common Stock,12.06,0.0,241210,Finance
+ETJ,Eaton Vance Risk-Managed Diversified Equity Income Fund Common Shares of Beneficial Interest,7.48,0.0,159547,Finance
+ETG,Eaton Vance Tax-Advantaged Global Dividend Income Fund Common Shares of Beneficial Interest,21.215,0.0,211602,Finance
+APXTW,Apex Treasury Corporation Warrants,0.14,0.0,110819,Finance
+TVACU,Texas Ventures Acquisition III Corp Unit,10.72,0.0,203,Finance
+TVA,Texas Ventures Acquisition III Corp Class A Ordinary Share,10.71,0.0,325,Uncategorized
+TSI,TCW Strategic Income Fund Inc. Common Stock,4.2701,0.0,111550,Finance
+CICC,CION Investment Corporation 7.50% Notes due 2031,24.0999,0.0,3276,Finance
+CICB,CION Investment Corporation 7.50% Notes due 2029,24.85,0.0,4538,Finance
+CHY,Calamos Convertible and High Income Fund Common Stock,10.235,0.0,325418,Finance
+CHW,Calamos Global Dynamic Income Fund Common Stock,6.91,0.0,117891,Finance
+PHK,Pimco High Income Fund,3.89,0.0,1163930,Finance
+PGP,Pimco Global StocksPlus & Income Fund Common Shares of Beneficial Interest,7.4994,0.0,51595,Finance
+PGACU,Pantages Capital Acquisition Corporation Unit,11.0,0.0,220,Uncategorized
+PCF,High Income Securities Fund Common Stock,5.05,0.0,32186,Finance
+PGAC,Pantages Capital Acquisition Corporation Class A Ordinary Shares,10.94,0.0,920,Uncategorized
+PFO,Flaherty & Crumrine Preferred and Income Opportunity Fund Incorporated,8.3277,0.0,24008,Finance
+PFN,PIMCO Income Strategy Fund II,5.975,0.0,468758,Finance
+PFLA,PennantPark Floating Rate Capital Ltd. 7.375% Notes Due 2031,25.03,0.0,8005,Finance
+PFL,PIMCO Income Strategy Fund Shares of Beneficial Interest,6.595,0.0,125037,Finance
+JQC,Nuveen Credit Strategies Income Fund Shares of Beneficial Interest,4.485,0.0,1366436,Finance
+JPC,Nuveen Preferred & Income Opportunities Fund,6.54,0.0,2336682,Finance
+JONEU,Jones Ventures INTL Acquisition1 Corp Units,9.92,0.0,15,Uncategorized
+JONER,Jones Ventures INTL Acquisition1 Corp Rights,0.0999,0.0,400,Finance
+JONE,Jones Ventures INTL Acquisition1 Corp Class A Ordinary Shares,9.9,0.0,409,Finance
+JOF,Japan Smaller Capitalization Fund Inc Common Stock,10.145,0.0,75767,Finance
+IACOW,Idea Acquisition Corp. Warrants,0.2501,0.0,315900,Finance
+IACOU,Idea Acquisition Corp. Units,10.14,0.0,2333,Finance
+IACO,Idea Acquisition Corp. Class A Ordinary Shares,10.07,0.0,50099,Finance
+PGACR,Pantages Capital Acquisition Corporation Right,0.1897,0.0,1007,Uncategorized
+PMTV,PennyMac Mortgage Investment Trust 9.00% Senior Notes due 2030,24.205,0.0,24568,Real Estate
+TRGSU,TRG Latin America Acquisitions Corp. Units,10.07,0.0,2395,Uncategorized
+TRGSR,TRG Latin America Acquisitions Corp. Rights,0.125,0.0,202,Finance
+TRGS,TRG Latin America Acquisitions Corp. Class A Ordinary Shares,10.04,0.0,942,Finance
+KCHVR,Kochav Defense Acquisition Corp. Right,0.06,0.0,166723,Finance
+KCHV,Kochav Defense Acquisition Corp. Class A Ordinary Shares,10.61,0.0,693,Uncategorized
+KBONW,Karbon Capital Partners Corp. Warrant,0.3501,0.0,16250,Finance
+KBONU,Karbon Capital Partners Corp. Units,10.3199,0.0,3965,Finance
+KBON,Karbon Capital Partners Corp. Class A Ordinary Shares,10.2,0.0,511,Finance
+PLMKW,Plum Acquisition Corp. IV Warrants,0.25,0.0,3503,Uncategorized
+PLMKU,Plum Acquisition Corp. IV Unit,10.78,0.0,1156,Uncategorized
+PLMK,Plum Acquisition Corp. IV Class A Ordinary Shares,10.71,0.0,116,Uncategorized
+PLCIU,Pelican Acquisition II Corporation Unit,10.3,0.0,12,Finance
+MBVI,M3-Brigade Acquisition VI Corp. Class A Ordinary Shares,10.33,0.0,723,Uncategorized
+PLCIR,Pelican Acquisition II Corporation Right,0.06,0.0,99800,Finance
+PLCI,Pelican Acquisition II Corporation Ordinary Shares,9.97,0.0,106,Finance
+TRLN,Treeline Biosciences Inc. Common Stock,26.52,0.0,120354,Uncategorized
+GAINI,Gladstone Investment Corporation 7.875% Notes due 2030,25.1,0.0,8486,Finance
+MTAKW,Market Technology Acquisition Corp Warrants,0.16,0.0,38270,Uncategorized
+MTAKU,Market Technology Acquisition Corp Unit,9.96,0.0,504,Finance
+MCGAW,Yorkville Acquisition Corp. Warrant,0.0655,0.0,6000,Uncategorized
+MCGAU,Yorkville Acquisition Corp. Unit,10.45,0.0,2035,Finance
+MCGA,Yorkville Acquisition Corp. Class A Ordinary Share,10.46,0.0,157811,Utilities
+MCAHU,Mountain Crest Acquisition 6 Corp. Units,10.25,0.0,4,Finance
+MCAHR,Mountain Crest Acquisition 6 Corp. Rights,0.19,0.0,300,Finance
+MCAH,Mountain Crest Acquisition 6 Corp. Ordinary Shares,10.16,0.0,107,Finance
+MBVIW,M3-Brigade Acquisition VI Corp. Warrant,0.1306,0.0,23668,Uncategorized
+MBVIU,M3-Brigade Acquisition VI Corp. Units,10.44,0.0,6,Finance
+ERC,Allspring Multi-Sector Income Fund Common Stock,8.08,0.0,109804,Finance
+TWLVU,Twelve Seas Investment Company III Units,10.17,0.0,2296,Finance
+TWLVR,Twelve Seas Investment Company III Rights,0.078,0.0,1003,Finance
+MCN,XAI Madison Equity Premium Income Fund Common Shares,5.19,0.0,59011,Uncategorized
+GOF,Guggenheim Strategic Opportunities Fund Common Shares of Beneficial Interest,8.445,0.0,1193290,Finance
+PECEU,Peace Acquisition Corp Units,10.5001,0.0,887,Finance
+PECER,Peace Acquisition Corp Right,0.3602,0.0,43583,Finance
+PECE,Peace Acquisition Corp Ordinary Shares,10.09,0.0,1307,Finance
+PDT,John Hancock Premium Dividend Fund,11.71,0.0,201579,Finance
+TWLV,Twelve Seas Investment Company III Class A Ordinary Shares,10.145,0.0,700018,Finance
+CGCFW,Cartesian Growth Corporation IV Warrants,0.31,0.0,62008,Finance
+CGCFU,Cartesian Growth Corporation IV Unit,9.9299,0.0,2001,Finance
+CGCF,Cartesian Growth Corporation IV Class A Ordinary Shares,9.815,0.0,516,Finance
+HYT,Blackrock Corporate High Yield Fund Inc. Common Stock,7.495,0.0,1846033,Finance
+CHPGU,ChampionsGate Acquisition Corporation Unit,10.66,0.0,173,Uncategorized
+JLS,Nuveen Mortgage and Income Fund,16.05,0.0,34138,Finance
+JGH,Nuveen Global Credit Income Fund Common Shares of Beneficial Interest,11.11,0.0,146924,Finance
+JFR,Nuveen Floating Rate Income Fund Common Stock,6.99,0.0,1723955,Finance
+EVOXW,Evolution Global Acquisition Corp Warrants,0.1876,0.0,53901,Finance
+EVOXU,Evolution Global Acquisition Corp Units,10.26,0.0,100,Finance
+EVOX,Evolution Global Acquisition Corp Class A Ordinary Shares,10.2,0.0,1191,Finance
+PCQ,PIMCO California Municipal Income Fund Common Stock,7.7685,0.0,274418,Finance
+PCN,Pimco Corporate & Income Strategy Fund Common Stock,10.03,0.0,534427,Finance
+PCM,PCM Fund Inc. Common Stock,4.755,0.0,185946,Finance
+MPA,Blackrock MuniYield Pennsylvania Quality Fund Common Stock,9.72,0.0,392110,Finance
+PCAPW,ProCap Acquisition Corp Warrant,0.16,0.0,1000,Finance
+CEPO,Cantor Equity Partners I Inc. Class A Ordinary Shares,10.865,0.0,36963,Finance
+CEPF,Cantor Equity Partners IV Inc. Class A Ordinary Shares,10.36,0.0,58228,Finance
+CEE,The Central and Eastern Europe Fund Inc. (The) Common Stock,17.57,0.0,28151,Finance
+JMM,Nuveen Multi-Market Income Fund (MA),5.53,0.0,776,Finance
+CHPGR,ChampionsGate Acquisition Corporation Rights,0.1001,0.0,120720,Uncategorized
+TVC,Tennessee Valley Authority Common Stock,23.71,0.0,11058,Utilities
+TVAIU,Thayer Ventures Acquisition Corporation II Unit,10.5001,0.0,1620,Finance
+TVAIR,Thayer Ventures Acquisition Corporation II Rights,0.06,0.0,20722,Uncategorized
+TVAI,Thayer Ventures Acquisition Corporation II Class A Ordinary Shares,10.56,0.0,12363,Uncategorized
+TVACW,Texas Ventures Acquisition III Corp Warrants,0.1106,0.0,22641,Uncategorized
+AEFC,Aegon Funding Company LLC 5.10% Subordinated Notes due 2049,17.33,0.0,90217,Uncategorized
+ADX,Adams Diversified Equity Fund Inc.,22.75,0.0,271720,Finance
+TVIVW,Texas Ventures Acquisition IV Corp Warrant,0.1099,0.0,400,Uncategorized
+TVIVU,Texas Ventures Acquisition IV Corp Units,10.06,0.0,182,Uncategorized
+TVIV,Texas Ventures Acquisition IV Corp Class A Ordinary Shares,10.0,0.0,109,Uncategorized
+TVE,Tennessee Valley Authority,23.07,0.0,10324,Utilities
+BEAGU,Bold Eagle Acquisition Corp. Units,10.82,0.0,83,Finance
+TWN,Taiwan Fund Inc. (The) Common Stock,74.08,0.0,27157,Finance
+BEAG,Bold Eagle Acquisition Corp. Class A Ordinary Shares,10.67,0.0,11114,Finance
+EVG,Eaton Vance Short Diversified Income Fund Eaton Vance Short Duration Diversified Income Fund Common Shares of Beneficial Interest,9.855,0.0,71115,Finance
+EURKU,Eureka Acquisition Corp Unit,11.81,0.0,50,Consumer Discretionary
+PFD,Flaherty & Crumrine Preferred and Income Fund Incorporated,10.189,0.0,50267,Finance
+PEO,Adams Natural Resources Fund Inc. Common Stock,26.525,0.0,38683,Finance
+PECEW,Peace Acquisition Corp Warrant,0.0354,0.0,1984,Finance
+JRS,Nuveen Real Estate Income Fund Common Shares of Beneficial Interest,7.41,0.0,120136,Finance
+JRI,Nuveen Real Asset Income and Growth Fund Common Shares of Beneficial Interest,10.85,0.0,276886,Finance
+MEVOW,M Evo Global Acquisition Corp II Warrants,0.17,0.0,13743,Finance
+CHPG,ChampionsGate Acquisition Corporation Class A Ordinary Share,10.6,0.0,4328,Uncategorized
+CHI,Calamos Convertible Opportunities and Income Fund Common Stock,9.65,0.0,400945,Finance
+CHARU,Charlton Aria Acquisition Corporation Units,11.0,0.0,1763,Uncategorized
+CHARR,Charlton Aria Acquisition Corporation Rights,0.2071,0.0,10016,Finance
+CHAR,Charlton Aria Acquisition Corporation Class A Ordinary Shares,11.01,0.0,100979,Uncategorized
+BEAGR,Bold Eagle Acquisition Corp. Right,0.1701,0.0,10741,Finance
+WLII,Willow Lane Acquisition Corp. II Class A Ordinary Shares,10.1372,0.0,63526,Finance
+BTO,John Hancock Financial Opportunities Fund Common Stock,34.06,0.0,37230,Finance
+APMCR,AmperCap Acquisition Company Right,0.1,0.0,2795,Finance
+APMC,AmperCap Acquisition Company Ordinary Shares,10.04,0.0,225338,Finance
+OCLT,OceanLight Acquisition Corporation Ordinary Shares,9.98,0.0,1710,Finance
+FGSN,F&G Annuities & Life Inc. 7.300% Junior Subordinated Notes due 2065,15.855,0.0,121369,Finance
+FGIIW,FG Imperii Acquisition Corp. Warrants,0.2387,0.0,48848,Finance
+FGIIU,FG Imperii Acquisition Corp. Units,10.21,0.0,569,Finance
+FGII,FG Imperii Acquisition Corp. Class A Ordinary Shares,10.135,0.0,1181,Finance
+ACAAW,Averin Capital Acquisition Corp. Warrants,0.45,0.0,24611,Finance
+ACAAU,Averin Capital Acquisition Corp. Units,10.11,0.0,335,Finance
+ACAA,Averin Capital Acquisition Corp. Class A Ordinary Shares,10.19,0.0,1340,Finance
+BPACU,Blueport Acquisition Ltd Units,10.41,0.0,825,Finance
+ITHAW,ITHAX Acquisition Corp III Warrants,0.125,0.0,76689,Uncategorized
+BPAC,Blueport Acquisition Ltd Class A Ordinary Shares,10.33,0.0,2408,Uncategorized
+OACCW,Oaktree Acquisition Corp. III Life Sciences Warrant,0.89,0.0,4568,Finance
+OACCU,Oaktree Acquisition Corp. III Life Sciences Unit,10.7598,0.0,2500,Finance
+OACC,Oaktree Acquisition Corp. III Life Sciences Class A Ordinary Share,10.74,0.0,816,Finance
 GF,New Germany Fund Inc. (The) Common Stock,9.92,0.0,19850,Finance
-GGN,GAMCO Global Gold Natural Resources & Income Trust,4.835,0.0,773047,Finance
-DBL,DoubleLine Opportunistic Credit Fund Common Shares of Beneficial Interest,13.09,0.0,128065,Uncategorized
-GCGR,General Catalyst Global Resilience Merger Corp. Class A Ordinary Shares,10.0,0.0,250,Uncategorized
-GCGRU,General Catalyst Global Resilience Merger Corp. Units,10.1,0.0,1707,Uncategorized
-GCGRW,General Catalyst Global Resilience Merger Corp. Warrants,0.3,0.0,26799,Uncategorized
-GDL,GDL Fund The Common Shares of Beneficial Interest,8.24,0.0,2786,Finance
-FXACU,FortuneX Acquisition Corporation Units,10.21,0.0,838,Finance
-GECCG,Great Elm Capital Corp. 7.75% Notes Due 2030,24.8,0.0,2447,Finance
-GECCH,Great Elm Capital Corp. 8.125% Notes Due 2029,24.8301,0.0,3322,Uncategorized
-GECCI,Great Elm Capital Corp. 8.50% NOTES DUE 2029,25.295,0.0,468,Finance
-VLOS,Velos Acquisition I Corp. Class A Ordinary shares,10.79,0.0,177,Uncategorized
-VLOSU,Velos Acquisition I Corp. Units,10.81,0.0,4,Finance
-VLOSW,Velos Acquisition I Corp. Warrant,0.21,0.0,61398,Finance
-VLT,Invesco High Income Trust II,8.59,0.0,46557,Finance
-VNME,Vendome Acquisition Corporation I Class A Ordinary Shares,10.39,0.0,39100,Finance
-VNMEU,Vendome Acquisition Corporation I Unit,10.4,0.0,3,Finance
-FVAV,Fortress Value Acquisition Corp. V Class A Ordinary Shares,10.09,0.0,7929,Uncategorized
-FWAC,Futurewave Acquisition Corporation Ordinary Shares,10.03,0.0,106,Finance
-FWACR,Futurewave Acquisition Corporation Rights,0.1503,0.0,40568,Finance
-FWACU,Futurewave Acquisition Corporation Units,10.2,0.0,267,Finance
-FWACW,Futurewave Acquisition Corporation Warrants,0.015,0.0,5008,Finance
-FXAC,FortuneX Acquisition Corporation Ordinary shares,10.205,0.0,596,Finance
-GDO,Western Asset Global Corporate Opportunity Fund Inc. Common Stock,8.8,0.0,44208,Finance
-RWAYM,Runway Growth Finance Corp. 7.75% Notes Due 2031,24.97,0.0,653,Finance
-RWTP,Redwood Trust Inc. 9.125% Senior Notes Due 2030,21.64,0.0,12247,Real Estate
-RWTQ,Redwood Trust Inc. 9.500% Senior Notes Due 2030,19.75,0.0,44137,Real Estate
-RWTS,Redwood Trust Inc. 9.75% Senior Notes Due 2031,19.3,0.0,44446,Real Estate
-SAAQ,Space Asset Acquisition Corp. Class A Ordinary Shares,10.08,0.0,236014,Finance
-SAAQU,Space Asset Acquisition Corp. Units,10.14,0.0,642,Finance
-SAAQW,Space Asset Acquisition Corp. Warrants,0.299,0.0,119,Finance
-OPP,RiverNorth/DoubleLine Strategic Opportunity Fund Inc. Common Stock,6.75,0.0,100405,Finance
-BRRK,Bluerock Acquisition Corp. II Class A Ordinary Shares,9.83,0.0,418,Uncategorized
-BRRKU,Bluerock Acquisition Corp. II Units,9.98,0.0,8986,Uncategorized
-BRRKW,Bluerock Acquisition Corp. II Warrants,0.17,0.0,114114,Uncategorized
-OHAC,Oceanhawk Acquisition Corp. Class A Ordinary Shares,10.06,0.0,10066,Uncategorized
-OHACR,Oceanhawk Acquisition Corp. Rights,0.18,0.0,150000,Uncategorized
-OHACU,Oceanhawk Acquisition Corp. Units,10.24,0.0,1,Uncategorized
-OIM,OneIM Acquisition Corp. Class A Ordinary Shares,10.12,0.0,1409107,Uncategorized
-LPBBW,Launch Two Acquisition Corp. Warrant,0.1199,0.0,100,Finance
+MMD,NYLIM MacKay DefinedTerm Muni Opportunities Fund Common Shares,13.52,0.0,325044,Finance
+MLCIL,Mount Logan Capital Inc. 8.00% Notes Due 2031,21.501,0.0,806,Finance
+MLAAW,Mountain Lake Acquisition Corp. II Warrants,0.14,0.0,2841,Finance
+MLAAU,Mountain Lake Acquisition Corp. II Units,10.13,0.0,515,Finance
+MLAA,Mountain Lake Acquisition Corp. II Class A Ordinary Shares,10.1,0.0,95062,Finance
+NZF,Nuveen Municipal Credit Income Fund ,10.34,0.0,1759354,Finance
+BRTMU,B&R Technology Merger Corp. Units,9.82,0.0,452,Uncategorized
+BRTM,B&R Technology Merger Corp. Class A Ordinary Shares,9.81,0.0,5298,Finance
+ILLUW,Illumination Acquisition Corp I Warrant,0.26,0.0,128333,Uncategorized
+BPACR,Blueport Acquisition Ltd Rights,0.1351,0.0,238000,Finance
+WIW,Western Asset Inflation-Linked Opportunities & Income Fund,7.78,0.0,764443,Finance
+WIA,Western Asset Inflation-Linked Income Fund,7.47,0.0,103864,Finance
+WENNW,Wen Acquisition Corp Warrant,0.1699,0.0,601,Finance
+WENNU,Wen Acquisition Corp Unit,10.56,0.0,8242,Finance
+WENN,Wen Acquisition Corp Class A Ordinary Shares,10.52,0.0,537,Uncategorized
+WEA,Western Asset Bond Fund Share of Beneficial Interest,9.495,0.0,82107,Finance
+WDI,Western Asset Diversified Income Fund Common Shares of Beneficial Interest,10.925,0.0,460273,Finance
+BUI,BlackRock Utility Infrastructure & Power Opportunities Trust,23.595,0.0,98682,Finance
+OCCIM,OFS Credit Company Inc. 7.875% Series F Term Preferred Stock,24.9122,0.0,918,Uncategorized
+AVK,Advent Convertible and Income Fund,9.92,0.0,266525,Finance
+IGR,CBRE Global Real Estate Income Fund Common Shares of Beneficial Interest,10.64,0.0,951593,Finance
+IGI,Western Asset Investment Grade Opportunity Trust Inc. Common Stock,15.12,0.0,58113,Finance
+IGD,Voya Global Equity Dividend and Premium Opportunity Fund,5.975,0.0,211778,Finance
+WLIIU,Willow Lane Acquisition Corp. II Unit,10.21,0.0,1690,Uncategorized
+IGACR,Invest Green Acquisition Corporation Rights,0.0799,0.0,290482,Uncategorized
+IGAC,Invest Green Acquisition Corporation Class A Ordinary Shares,10.1875,0.0,11917,Finance
+IGA,Voya Global Advantage and Premium Opportunity Fund Common Shares of Beneficial Interest,9.81,0.0,84405,Finance
+OFSSO,OFS Capital Corporation 7.50% Notes due 2028,25.3,0.0,734,Uncategorized
 OCLTW,OceanLight Acquisition Corporation Warrants,0.0294,0.0,255,Finance
 OCLTU,OceanLight Acquisition Corporation Units,10.07,0.0,656,Finance
 OCLTR,OceanLight Acquisition Corporation Rights,0.1503,0.0,301,Finance
-OCLT,OceanLight Acquisition Corporation Ordinary Shares,9.98,0.0,1710,Finance
-SCATW,Southern Cross Acquisition II Corp. Warrants,0.0204,0.0,31495,Finance
-SCATU,Southern Cross Acquisition II Corp. Units,10.0991,0.0,3526,Finance
-SCATR,Southern Cross Acquisition II Corp. Rights,0.09,0.0,54130,Finance
-OIMAU,OneIM Acquisition Corp. Units,10.18,0.0,1001,Finance
-SBI,Western Asset Intermediate Muni Fund Inc Common Stock,6.88,0.0,181090,Finance
-SAX,Saratoga Investment Corp 8.00% Notes due 2031,24.39,0.0,14130,Finance
-SAV,Saratoga Investment Corp 7.50% Notes due 2031,23.65,0.0,3606,Finance
-SABA,Saba Capital Income & Opportunities Fund II Shares of Beneficial Interest,7.42,0.0,115053,Uncategorized
-ONCHW,1RT Acquisition Corp. Warrant,0.2352,0.0,49336,Finance
-ONCHU,1RT Acquisition Corp. Units,10.4,0.0,1126,Uncategorized
-ONCH,1RT Acquisition Corp. Class A Ordinary Share,10.43,0.0,326888,Uncategorized
-OIMAW,OneIM Acquisition Corp. Warrant,0.3941,0.0,300,Uncategorized
-SCAT,Southern Cross Acquisition II Corp. Ordinary Shares,9.98,0.0,737,Finance
-PAXS,PIMCO Access Income Fund Common Shares of Beneficial Interest,12.46,0.0,622588,Finance
-BLRK,Bluerock Acquisition Corp. Class A Ordinary Shares,10.21,0.0,2660,Uncategorized
-BLRKU,Bluerock Acquisition Corp. Unit,10.25,0.0,1061,Uncategorized
-BLRKW,Bluerock Acquisition Corp. Warrants,0.18,0.0,19750,Uncategorized
-RREV,RRE Ventures Acquisition Corp. Class A Ordinary Shares,9.95,0.0,3136,Finance
-RREVU,RRE Ventures Acquisition Corp. Units,9.98,0.0,2905,Finance
-RREVW,RRE Ventures Acquisition Corp. Warrants,0.24,0.0,1389,Finance
-RTAC,Renatus Tactical Acquisition Corp I Class A Ordinary Shares,10.54,0.0,83993,Finance
-RTACU,Renatus Tactical Acquisition Corp I Unit,10.585,0.0,300,Finance
-RTACW,Renatus Tactical Acquisition Corp I Warrant,0.1499,0.0,131451,Finance
-AVK,Advent Convertible and Income Fund,9.92,0.0,266525,Finance
+FLSC,Frazier Life Sciences Acquisition Corp. II Class A Ordinary Shares,10.2,0.0,4312,Uncategorized
+NSAIW,NorthStrive Acquisition Corp I. Warrants,0.0201,0.0,5500,Finance
+NSAIU,NorthStrive Acquisition Corp I. Units,10.1,0.0,216,Uncategorized
+IEAGU,Infinite Eagle Acquisition Corp. Unit,10.3,0.0,614,Uncategorized
+IEAGR,Infinite Eagle Acquisition Corp. Rights,0.13,0.0,600500,Finance
+IEAG,Infinite Eagle Acquisition Corp. Class A Ordinary Shares,10.1,0.0,135755,Finance
+WLIIW,Willow Lane Acquisition Corp. II Warrants,0.45,0.0,1349,Finance
+IGACU,Invest Green Acquisition Corporation Units,10.23,0.0,5095,Finance
+XTERU,Xterax Corporation II Units,9.85,0.0,2121,Uncategorized
+XTER,Xterax Corporation II Class A Ordinary Shares,9.83,0.0,27290,Finance
+XSLLW,Xsolla SPAC 1 Warrants,0.0869,0.0,1024,Finance
+XSLLU,Xsolla SPAC 1 Units,10.15,0.0,181,Finance
+XSLL,Xsolla SPAC 1 Class A Ordinary Shares,10.1,0.0,451,Finance
+AACOW,Abony Acquisition Corp. I Warrants,0.2699,0.0,901,Uncategorized
+AACP,Apogee Acquisition Corp Class A Ordinary Shares,10.16,0.0,135664,Finance
+INACU,Indigo Acquisition Corp. Unit,10.46,0.0,878,Uncategorized
+BRKHU,Burtech Acquisition Corp II Unit,10.25,0.0,4,Technology
+BRKH,Burtech Acquisition Corp II Class A Ordinary Shares,10.11,0.0,180512,Finance
+ZTR,Virtus Total Return Fund Inc.,6.37,0.0,54281,Finance
+XRPNW,Evernorth Holdings Inc. Warrants,1.41,0.0,17896,Finance
+XRPN,Evernorth Holdings Inc. Class A Ordinary Shares,7.15,0.0,284511,Finance
+ILLUU,Illumination Acquisition Corp I Units,10.1,0.0,250,Finance
+FSSL,FS Specialty Lending Fund Common Shares of Beneficial Interest,11.61,0.0,255047,Finance
+NFJ,Virtus Dividend Interest & Premium Strategy Fund Common Shares of Beneficial Interest,13.25,0.0,192768,Finance
+NEWTO,NewtekOne Inc. 8.50% Fixed Rate Senior Notes due 2031,24.43,0.0,504,Finance
+ALFUW,Centurion Acquisition Corp. Warrant,0.0405,0.0,51890,Finance
+ALF,Centurion Acquisition Corp. Class A Ordinary Shares,10.85,0.0,31135,Uncategorized
+DBL,DoubleLine Opportunistic Credit Fund Common Shares of Beneficial Interest,13.09,0.0,128065,Uncategorized
+DBCAW,D. Boral Acquisition I Corp. Warrants,0.1813,0.0,1419,Finance
+DBCAU,D. Boral Acquisition I Corp. Unit,10.12,0.0,931,Finance
+DBCA,D. Boral Acquisition I Corp. Class A Ordinary Shares,10.12,0.0,5558,Finance
+SDHIU,Siddhi Acquisition Corp Unit,10.85,0.0,575,Finance
+SDHIR,Siddhi Acquisition Corp Right,0.06,0.0,18310,Uncategorized
+SDHI,Siddhi Acquisition Corp Class A Common stock,10.7,0.0,25125,Finance
+INACR,Indigo Acquisition Corp. Right,0.0551,0.0,224,Uncategorized
+INAC,Indigo Acquisition Corp. Ordinary Shares,10.48,0.0,1132,Uncategorized
+XIIIW,Churchill Capital Corp XIII Warrants,0.9,0.0,1635,Uncategorized
+IIF,Morgan Stanley India Investment Fund Inc. Common Stock,23.99,0.0,16924,Finance
+FJDI,ARC Group Securities Acquisition I Class A Ordinary Shares,9.94,0.0,115,Uncategorized
+FIGXW,FIGX Capital Acquisition Corp. Warrant,0.08,0.0,116899,Uncategorized
+FIGXU,FIGX Capital Acquisition Corp. Units,10.44,0.0,31,Finance
+FIGX,FIGX Capital Acquisition Corp. Class A Ordinary Share,10.43,0.0,738,Finance
+APACU,StoneBridge Acquisition II Corporation Units,10.48,0.0,653,Finance
+APACR,StoneBridge Acquisition II Corporation Rights,0.1,0.0,1616,Uncategorized
+APAC,StoneBridge Acquisition II Corporation Class A Ordinary Shares,10.34,0.0,238,Finance
+BRRKW,Bluerock Acquisition Corp. II Warrants,0.17,0.0,114114,Uncategorized
+BRRKU,Bluerock Acquisition Corp. II Units,9.98,0.0,8986,Uncategorized
+BRRK,Bluerock Acquisition Corp. II Class A Ordinary Shares,9.83,0.0,418,Uncategorized
+NTWO,Newbury Street II Acquisition Corp Class A Ordinary Shares,10.89,0.0,91852,Uncategorized
+XELLL,Xcel Energy Inc. 6.25% Junior Subordinated Notes Series due 2085,20.22,0.0,455606,Utilities
+AACIU,Armada Acquisition Corp. III Units,10.19,0.0,1155,Finance
+XCBEU,X3 Acquisition Corp. Ltd. Unit,10.12,0.0,1366,Finance
+XCBE,X3 Acquisition Corp. Ltd. Class A Ordinary Shares,10.1,0.0,350448,Uncategorized
+MMU,Western Asset Managed Municipals Fund Inc. Common Stock,8.73,0.0,1505070,Finance
+GHY,PGIM Global High Yield Fund Inc.,10.2,0.0,311467,Finance
+GHXIW,Gores Holdings XI Inc. Warrant,0.22,0.0,22500,Uncategorized
+GHXIU,Gores Holdings XI Inc. Units,9.9899,0.0,1542,Uncategorized
+GHXI,Gores Holdings XI Inc. Class A Ordinary Shares,9.9,0.0,52039,Uncategorized
+GGN,GAMCO Global Gold Natural Resources & Income Trust,4.835,0.0,773047,Finance
+FLC,Flaherty & Crumrine Total Return Fund Inc Common Stock,15.21,0.0,29627,Finance
+FJDIW,ARC Group Securities Acquisition I Warrants,0.03,0.0,100,Uncategorized
+ACGC,ACP Holdings Acquisition Corp. Class A Ordinary Shares,10.18,0.0,13252,Finance
+BRW,Saba Capital Income & Opportunities Fund SBI,5.615,0.0,217693,Finance
+BRTMW,B&R Technology Merger Corp. Warrants,0.5339,0.0,1540,Finance
+MUZEU,Muzero Acquisition Corp Unit,10.11,0.0,2690,Finance
+XCBEW,X3 Acquisition Corp. Ltd. Warrant,0.16,0.0,1016,Finance
+NRK,Nuveen New York AMT-Free Quality Municipal Income Fund ,8.6599,0.0,1606329,Finance
+GECCG,Great Elm Capital Corp. 7.75% Notes Due 2030,24.8,0.0,2447,Finance
+VNME,Vendome Acquisition Corporation I Class A Ordinary Shares,10.39,0.0,39100,Finance
+IDACW,Iron Dome Acquisition I Corp. Warrant,0.1403,0.0,20389,Uncategorized
+IDACU,Iron Dome Acquisition I Corp. Units,10.15,0.0,101,Uncategorized
+IDAC,Iron Dome Acquisition I Corp. Class A Ordinary Shares,10.06,0.0,254028,Uncategorized
+IRHOU,Iron Horse Acquisitions II Corp. Units,10.4,0.0,1,Finance
+GIW,GigCapital8 Corp. Class A Ordinary Shares,10.3,0.0,2584,Finance
+ARTCU,Art Technology Acquisition Corp. Units,10.125,0.0,48,Uncategorized
+ARTC,Art Technology Acquisition Corp. Class A Ordinary Shares,10.03,0.0,1758,Finance
+GJT,Synthetic Fixed-Income Securities Inc. Floating Rate Structured Repackaged Asset-Backed Trust Securities Certificates Series 2006-3,23.06,0.0,3079,Finance
+GJR,Synthetic Fixed-Income Securities Inc. STRATS Trust for Procter&Gamble Securities Series 2006-1,24.695,0.0,300,Finance
+GJP,Synthetic Fixed-Income Securities Inc. on behalf of STRATS (SM) Trust for Dominion Resources Inc. Securities Series 2005-6 Floating Rate Structured Repackaged Asset-Backed Trust Securities (STRATS) Certificates,24.61,0.0,136,Finance
+BREZ,Breeze Acquisition Corp. II Ordinary Shares,10.15,0.0,5975,Finance
+IRHO,Iron Horse Acquisitions II Corp. Common Stock,10.145,0.0,7812,Finance
+ADAMH,Adamas Trust Inc. 9.875% Senior Notes Due 2030,23.951,0.0,18102,Real Estate
+ADAMG,Adamas Trust Inc. 9.125% Senior Notes Due 2030,24.05,0.0,7483,Real Estate
+CAPNU,Cayson Acquisition Corp Unit,11.46,0.0,300,Uncategorized
+CAPNR,Cayson Acquisition Corp Right,0.084,0.0,11509,Finance
+OPP,RiverNorth/DoubleLine Strategic Opportunity Fund Inc. Common Stock,6.75,0.0,100405,Finance
+FDMMW,Freedom Metals Acquisition Corp. Warrants,0.27,0.0,37966,Finance
+FDMMU,Freedom Metals Acquisition Corp. Units,9.9,0.0,1218,Finance
+FDMM,Freedom Metals Acquisition Corp. Class A Ordinary Shares,9.8601,0.0,2026,Finance
+FDGXW,First Digital Acquisition Corp Ltd. Warrants,0.1,0.0,68453,Uncategorized
+FDGXU,First Digital Acquisition Corp Ltd. Units,10.395,0.0,48,Uncategorized
+FDGX,First Digital Acquisition Corp Ltd. Class A Ordinary Shares,10.35,0.0,6744,Uncategorized
+BDCIW,BTC Development Corp. Warrant,0.27,0.0,10566,Finance
+BDCIU,BTC Development Corp. Unit,10.23,0.0,3735,Finance
+IRHOR,Iron Horse Acquisitions Corp. II Rights,0.0759,0.0,141775,Finance
+VLT,Invesco High Income Trust II,8.59,0.0,46557,Finance
+VLOSW,Velos Acquisition I Corp. Warrant,0.21,0.0,61398,Finance
+VLOSU,Velos Acquisition I Corp. Units,10.81,0.0,4,Finance
+VLOS,Velos Acquisition I Corp. Class A Ordinary shares,10.79,0.0,177,Uncategorized
+PMTW,PennyMac Mortgage Investment Trust 9.00% Senior Notes due 2030,24.0101,0.0,11078,Real Estate
+ITHAU,ITHAX Acquisition Corp III Units,10.15,0.0,360,Uncategorized
+ITHA,ITHAX Acquisition Corp III Class A Ordinary Shares,10.15,0.0,128157,Uncategorized
+ISNRW,Snow Rothschild Acquisition Corp. Warrants,0.1099,0.0,35317,Finance
+ISNRU,Snow Rothschild Acquisition Corp. Units,9.89,0.0,1324,Finance
+ISNR,Snow Rothschild Acquisition Corp. Class A Ordinary Shares,9.85,0.0,2974,Finance
+ISD,PGIM High Yield Bond Fund Inc.,11.08,0.0,194255,Finance
+IDE,Voya Infrastructure Industrials and Materials Fund Common Shares of Beneficial Interest,11.39,0.0,21522,Finance
+BOE,Blackrock Enhanced Global Dividend Trust Common Shares of Beneficial Interest,10.53,0.0,322550,Finance
+NRO,Neuberger Real Estate Securities Income Fund Inc. Common Stock,2.51,0.0,241259,Finance
+VHCPU,Vine Hill Capital Investment Corp. II Units,10.2005,0.0,3626,Finance
+ADACW,American Drive Acquisition Company Warrant,0.1815,0.0,33381,Finance
+ADACU,American Drive Acquisition Company Units,10.18,0.0,488,Finance
+CATLU,Catalyst Acquisition Corp. Units,9.91,0.0,42,Finance
+CATLR,Catalyst Acquisition Corp. Rights,0.08,0.0,67870,Finance
+CATL, Catalyst Acquisition Corp. Class A Ordinary Share,9.82,0.0,1174,Finance
+ADAC,American Drive Acquisition Company Class A Ordinary Shares,10.19,0.0,199597,Finance
 OTGAU,OTG Acquisition Corp. I Unit,10.4,0.0,4082,Finance
-OTGAW,OTG Acquisition Corp. I Warrants,0.13,0.0,113653,Finance
-OXLCG,Oxford Lane Capital Corp. 7.95% Notes due 2032,24.8,0.0,4043,Finance
-OXLCI,Oxford Lane Capital Corp. 8.75% Notes due 2030,25.5,0.0,410,Uncategorized
-RWAYI,Runway Growth Finance Corp. 7.25% Notes due 2031,24.81,0.0,874,Finance
-AWP,abrdn Global Premier Properties Fund Common Shares of Beneficial Interest,10.05,0.0,76525,Finance
-AWF,Alliancebernstein Global High Income Fund,9.28,0.0,1026878,Finance
 OTGA,OTG Acquisition Corp. I Class A Ordinary Share ,10.35,0.0,653,Finance
 OSPRW,Osprey Acquisition Corp. III Warrants,0.24,0.0,272,Finance
 OSPRU,Osprey Acquisition Corp. III Units,9.95,0.0,2763,Finance
 OSPR,Osprey Acquisition Corp. III Class A Ordinary Shares,9.86,0.0,4633,Finance
-BOE,Blackrock Enhanced Global Dividend Trust Common Shares of Beneficial Interest,10.53,0.0,322550,Finance
-OXSQH,Oxford Square Capital Corp. 7.75% Notes due 2030,24.709,0.0,2502,Finance
-PACHW,Pioneer Acquisition I Corp Warrants,0.1149,0.0,46417,Uncategorized
-PACHU,Pioneer Acquisition I Corp Units,10.6,0.0,4019,Uncategorized
-PACH,Pioneer Acquisition I Corp Class A Ordinary Shares,10.455,0.0,601,Uncategorized
-PAACW,Proem Acquisition Corp I Warrants,0.44,0.0,230,Finance
-PAACU,Proem Acquisition Corp I Units,10.575,0.0,16580,Finance
-OYSEU,Oyster Enterprises II Acquisition Corp Units,10.47,0.0,3,Finance
-OYSER,Oyster Enterprises II Acquisition Corp Rights,0.0574,0.0,2377,Finance
-OYSE,Oyster Enterprises II Acquisition Corp Class A Ordinary Shares,10.5,0.0,300018,Finance
-PAI,Western Asset Investment Grade Income Fund Inc.,11.26,0.0,35678,Finance
-NPV,Nuveen Virginia Quality Municipal Income Fund Common Stock,9.01,0.0,475814,Finance
-NRK,Nuveen New York AMT-Free Quality Municipal Income Fund ,8.6599,0.0,1606329,Finance
-NRO,Neuberger Real Estate Securities Income Fund Inc. Common Stock,2.51,0.0,241259,Finance
+BCV,Bancroft Fund Ltd.,19.67,0.0,25146,Finance
 NRUC,National Rural Utilities Cooperative Finance Corporation 5.500% Subordinated Notes due 2064 (Subordinated Deferrable Interest Notes),19.095,0.0,55213,Finance
-NSAI,NorthStrive Acquisition Corp I. Class A Ordinary Shares,9.97,0.0,25287,Finance
+VHCPW,Vine Hill Capital Investment Corp. II Warrants,0.2201,0.0,7653,Uncategorized
+MKLY,McKinley Acquisition Corporation Class A Ordinary Shares,10.35,0.0,3434,Finance
+ARTCW,Art Technology Acquisition Corp. Warrants,0.2502,0.0,10000,Uncategorized
+BBN,BlackRock Taxable Municipal Bond Trust Common Shares of Beneficial Interest,14.305,0.0,663450,Finance
+ONCHW,1RT Acquisition Corp. Warrant,0.2352,0.0,49336,Finance
+ONCHU,1RT Acquisition Corp. Units,10.4,0.0,1126,Uncategorized
+BTT,BlackRock Municipal 2030 Target Term Trust,21.85,0.0,248552,Finance
+BWG,BrandywineGLOBAL Global Income Opportunities Fund Inc.,6.42,0.0,158288,Finance
+ACP,abrdn Income Credit Strategies Fund Common Shares,16.32,0.0,913220,Finance
+IPVVW,InterPrivate Investment Partners V Inc. Warrants,0.1497,0.0,206,Finance
+IPVVU,InterPrivate Investment Partners V Inc. Units,9.87,0.0,403,Finance
+IPVV,InterPrivate Investment Partners V Inc. Class A Ordinary Shares,9.89,0.0,630,Finance
+FFC,Flaherty & Crumrine Preferred and Income Securities Fund Incorporated,14.23,0.0,277013,Finance
+FFA,First Trust Enhanced Equity Income Fund Common Shares of Beneficial Interest,20.32,0.0,31494,Finance
+BDCI,BTC Development Corp. Class A Ordinary Shares,10.2,0.0,1751393,Finance
+OIMAU,OneIM Acquisition Corp. Units,10.18,0.0,1001,Finance
+OIM,OneIM Acquisition Corp. Class A Ordinary Shares,10.12,0.0,1409107,Uncategorized
+OHACU,Oceanhawk Acquisition Corp. Units,10.24,0.0,1,Uncategorized
+OHACR,Oceanhawk Acquisition Corp. Rights,0.18,0.0,150000,Uncategorized
+OHAC,Oceanhawk Acquisition Corp. Class A Ordinary Shares,10.06,0.0,10066,Uncategorized
+IPHXW,Inflection Point Acquisition Corp. VIII Warrant,0.265,0.0,73265,Uncategorized
+IPHXU,Inflection Point Acquisition Corp. VIII Unit,9.89,0.0,1152,Uncategorized
 NSAIR,NorthStrive Acquisition Corp I. Rights,0.1773,0.0,83825,Finance
-NSAIU,NorthStrive Acquisition Corp I. Units,10.1,0.0,216,Uncategorized
-NSAIW,NorthStrive Acquisition Corp I. Warrants,0.0201,0.0,5500,Finance
-ATLQ,JAB Acquisition Corp I Class A Ordinary Shares,10.1,0.0,111,Finance
-ATLQR,JAB Acquisition Corp I Rights,0.13,0.0,34,Finance
-ATLQU,JAB Acquisition Corp I Unit,10.23,0.0,1246,Finance
-ATLQW,JAB Acquisition Corp I Warrants,0.0239,0.0,105193,Finance
-NPAC,New Providence Acquisition Corp. III Class A Ordinary Shares,10.59,0.0,97962,Finance
-NPACU,New Providence Acquisition Corp. III Units,10.6,0.0,4551,Finance
-NPACW,New Providence Acquisition Corp. III Warrants,0.1,0.0,22701,Finance
-OFSSO,OFS Capital Corporation 7.50% Notes due 2028,25.3,0.0,734,Uncategorized
-NMZ,Nuveen Municipal High Income Opportunity Fund Common Stock $0.01 par value per share,8.194,0.0,3009627,Finance
-NMT,Nuveen Massachusetts Quality Municipal Income Fund Common Stock,9.77,0.0,87042,Finance
-NMS,Nuveen Minnesota Quality Municipal Income Fund ,9.465,0.0,32062,Finance
-NMPAU,NMP Acquisition Corp. Units,10.62,0.0,626,Finance
+NSAI,NorthStrive Acquisition Corp I. Class A Ordinary Shares,9.97,0.0,25287,Finance
+APUR,Aperture AC Class A Ordinary Shares,10.14,0.0,18708,Finance
+APMCU,AmperCap Acquisition Company Unit,10.1,0.0,1530,Finance
+IFN,Aberdeen India Fund Inc. Common Stock,11.43,0.0,372762,Finance
+BSL,Blackstone Senior Floating Rate 2027 Term Fund Common Shares of Beneficial Interest,12.87,0.0,51238,Finance
+BREZR,Breeze Acquisition Corp. II Right,0.27,0.0,1396,Finance
+OIMAW,OneIM Acquisition Corp. Warrant,0.3941,0.0,300,Uncategorized
+CAPN,Cayson Acquisition Corp Ordinary shares,11.4,0.0,20747,Uncategorized
+VNMEW,Vendome Acquisition Corporation I Warrant,0.2072,0.0,898,Finance
+VNMEU,Vendome Acquisition Corporation I Unit,10.4,0.0,3,Finance
+ONCH,1RT Acquisition Corp. Class A Ordinary Share,10.43,0.0,326888,Uncategorized
+FWAC,Futurewave Acquisition Corporation Ordinary Shares,10.03,0.0,106,Finance
+MXF,Mexico Fund Inc. (The) Common Stock,19.87,0.0,32867,Finance
+MXE,Mexico Equity and Income Fund Inc. (The) Common Stock,12.39,0.0,49230,Finance
+ACGCW,ACP Holdings Acquisition Corp. Warrants,0.27,0.0,56055,Finance
+ACGCU,ACP Holdings Acquisition Corp. Units,11.25,0.0,1987,Finance
+CAIIW,Collective Acquisition Corp. II Warrants,0.1604,0.0,100,Finance
+CAIIU,Collective Acquisition Corp. II Units,10.26,0.0,2402,Finance
+CAII,Collective Acquisition Corp. II Class A Ordinary Shares,10.085,0.0,10531,Finance
+CAF,Morgan Stanley China A Share Fund Inc. Common Stock,16.0322,0.0,10301,Finance
+MKLYR,McKinley Acquisition Corporation Rights,0.2,0.0,17188,Finance
+VVR,Invesco Senior Income Trust Common Stock (DE),2.845,0.0,1237720,Finance
+CAQUW,Cambridge Acquisition Corp. Warrants,0.22,0.0,300,Uncategorized
+CAQUU,Cambridge Acquisition Corp. Unit,10.8,0.0,710,Uncategorized
+CAQ,Cambridge Acquisition Corp. Class A Ordinary Shares,10.1,0.0,217,Uncategorized
+IPHX,Inflection Point Acquisition Corp. VIII Class A Ordinary Shares,9.81,0.0,573,Uncategorized
+MYN,Blackrock MuniYield New York Quality Fund Inc.Common Stock,8.55,0.0,911946,Finance
+GAING,Gladstone Investment Corporation 7.125% Notes due 2031,24.72,0.0,3496,Finance
+FXACW,FortuneX Acquisition Corporation Warrant,0.1,0.0,25818,Finance
+FXACU,FortuneX Acquisition Corporation Units,10.21,0.0,838,Finance
+FXAC,FortuneX Acquisition Corporation Ordinary shares,10.205,0.0,596,Finance
+FWACW,Futurewave Acquisition Corporation Warrants,0.015,0.0,5008,Finance
+FWACU,Futurewave Acquisition Corporation Units,10.2,0.0,267,Finance
+FWACR,Futurewave Acquisition Corporation Rights,0.1503,0.0,40568,Finance
+MKLYU,McKinley Acquisition Corporation Units,10.55,0.0,200,Finance
+CAES,Cantor Equity Partners VII Inc. Class A Ordinary Shares,10.05,0.0,31399,Finance
+RNGT,Range Capital Acquisition Corp II Class A Ordinary Shares,10.265,0.0,888,Finance
+RNAQW,Rainier Acquisition Corporation Warrants,0.81,0.0,154937,Finance
+RNAQU,Rainier Acquisition Corporation Units,10.25,0.0,804,Finance
+RNAQ,Rainier Acquisition Corporation Class A Ordinary Shares,10.05,0.0,407045,Finance
+CUBWW,Lionheart Holdings Warrant,0.122,0.0,76122,Industrials
+CUBWU,Lionheart Holdings Unit,11.0,0.0,714,Finance
+BIXIW,Bitcoin Infrastructure Acquisition Corp Ltd. Warrant,0.12,0.0,4833,Uncategorized
+HACQW,HCM IV Acquisition Corp. Warrants,0.26,0.0,44900,Finance
+HACQU,HCM IV Acquisition Corp. Unit,10.09,0.0,3610,Uncategorized
+SONN,Southern Company (The) 2026 Series A Corporate Units,51.19,0.0,148598,Utilities
+SOJF,Southern Company (The) Series 2025A 6.50% Junior Subordinated Notes due March 15 2085,22.41,0.0,170518,Utilities
+CTHH,Qwest Corporation 6.750% Senior Notes due 2052,13.49,0.0,42158,Telecommunications
+CTGG,Qwest Corporation 6.500% Senior Notes due 2051,13.08,0.0,34833,Telecommunications
+GECCI,Great Elm Capital Corp. 8.50% NOTES DUE 2029,25.295,0.0,468,Finance
+CTAAR,ClearThink 1 Acquisition Corp. Rights,0.195,0.0,50000,Finance
+CTAA,ClearThink 1 Acquisition Corp. Class A Ordinary Shares,10.04,0.0,493,Finance
+SOCAW,Solarius Capital Acquisition Corp. Warrant,0.0211,0.0,210,Uncategorized
+SOCAU,Solarius Capital Acquisition Corp. Units,10.5,0.0,512,Finance
+SOCA,Solarius Capital Acquisition Corp. Class A Ordinary Share,10.47,0.0,523,Uncategorized
+HERZ,Herzfeld Credit Income Fund Inc. Common Stock,13.02,0.0,13266,Finance
+LATA,Galata Acquisition Corp. II Class A Ordinary Shares,10.28,0.0,3814,Finance
+HLXC,Helix Acquisition Corp. III Class A Ordinary Shares,10.32,0.0,759,Uncategorized
+HIX,Western Asset High Income Fund II Inc. Common Stock,3.245,0.0,765867,Finance
+DRDBU,Roman DBDR Acquisition Corp. II Unit,10.8,0.0,306,Uncategorized
+DRDB,Roman DBDR Acquisition Corp. II Ordinary shares,10.77,0.0,1014,Uncategorized
+SPE,Special Opportunities Fund Inc Common Stock,11.605,0.0,17067,Finance
+SORNW,Soren Acquisition Corp. Warrant,0.1853,0.0,1964,Finance
+DSU,Blackrock Debt Strategies Fund Inc. Common Stock,8.28,0.0,537466,Finance
+CTAAU,ClearThink 1 Acquisition Corp. Units,10.14,0.0,316,Finance
+DMAA,Drugs Made In America Acquisition Corp. Ordinary Shares,10.925,0.0,243912,Uncategorized
+NKX,Nuveen California AMT-Free Quality Municipal Income Fund,10.77,0.0,488401,Finance
+FSHPU,Flag Ship Acquisition Corp. Unit,11.51,0.0,2091,Uncategorized
+FSHPR,Flag Ship Acquisition Corp. Right,0.07,0.0,200394,Uncategorized
+FSHP,Flag Ship Acquisition Corp. Ordinary Shares,11.4301,0.0,1842,Uncategorized
+GCGRW,General Catalyst Global Resilience Merger Corp. Warrants,0.3,0.0,26799,Uncategorized
+HACQ,HCM IV Acquisition Corp. Class A Ordinary Share,10.05,0.0,2043,Finance
+RREVW,RRE Ventures Acquisition Corp. Warrants,0.24,0.0,1389,Finance
+RREVU,RRE Ventures Acquisition Corp. Units,9.98,0.0,2905,Finance
+RREV,RRE Ventures Acquisition Corp. Class A Ordinary Shares,9.95,0.0,3136,Finance
+ALOVW,Aldabra 4 Liquidity Opportunity Vehicle Inc. Warrants,0.3952,0.0,277,Uncategorized
+ALOVU,Aldabra 4 Liquidity Opportunity Vehicle Inc. Units,10.2,0.0,424,Finance
+ALOV,Aldabra 4 Liquidity Opportunity Vehicle Inc. Class A Ordinary Shares,10.09,0.0,147,Uncategorized
+RNGTU,Range Capital Acquisition Corp II Units,10.3,0.0,1293,Finance
+MRCOW,Mercator Acquisition Corp. Warrant,0.17,0.0,25000,Finance
+MRCOU,Mercator Acquisition Corp. Units,10.11,0.0,1635,Finance
+RTACW,Renatus Tactical Acquisition Corp I Warrant,0.1499,0.0,131451,Finance
+RTACU,Renatus Tactical Acquisition Corp I Unit,10.585,0.0,300,Finance
+RTAC,Renatus Tactical Acquisition Corp I Class A Ordinary Shares,10.54,0.0,83993,Finance
+LKSPU,Lake Superior Acquisition Corp. Units,10.51,0.0,397,Uncategorized
+LKSPR,Lake Superior Acquisition Corp. Rights,1.1,0.0,16300,Uncategorized
+LKSP,Lake Superior Acquisition Corp. Class A Ordinary Shares,10.36,0.0,237097,Uncategorized
+DPG,Duff & Phelps Utility and Infrastructure Fund Inc.,13.65,0.0,56481,Finance
+DNP,DNP Select Income Fund Inc. Common Stock,9.8,0.0,945588,Finance
+DNMXW,Dynamix Corporation III Warrants,0.135,0.0,14788,Finance
+DNMXU,Dynamix Corporation III Unit,10.35,0.0,1065,Finance
+DNMX,Dynamix Corporation III Class A Ordinary Shares,10.2,0.0,23473,Finance
+RNGTW,Range Capital Acquisition Corp II Warrants,0.2104,0.0,752,Finance
+DRDBW,Roman DBDR Acquisition Corp. II Warrants,0.07,0.0,75000,Uncategorized
 NMPAR,NMP Acquisition Corp. Right,0.175,0.0,40499,Finance
 NMP,NMP Acquisition Corp. Class A Ordinary Shares,10.5,0.0,1693,Finance
-NML,Neuberger Energy Infrastructure and Income Fund Inc. Common Stock,9.81,0.0,62848,Finance
-NPCT,Nuveen Credit and Impact Bond Fund Common Shares of Beneficial Interest,8.58,0.0,216554,Finance
-NMAI,Nuveen Multi-Asset Income Fund Common Shares of Beneficial Interest,12.22,0.0,89063,Finance
-NKX,Nuveen California AMT-Free Quality Municipal Income Fund,10.77,0.0,488401,Finance
-BSL,Blackstone Senior Floating Rate 2027 Term Fund Common Shares of Beneficial Interest,12.87,0.0,51238,Finance
-BRW,Saba Capital Income & Opportunities Fund SBI,5.615,0.0,217693,Finance
-BRTMW,B&R Technology Merger Corp. Warrants,0.5339,0.0,1540,Finance
-BRTMU,B&R Technology Merger Corp. Units,9.82,0.0,452,Uncategorized
-BRTM,B&R Technology Merger Corp. Class A Ordinary Shares,9.81,0.0,5298,Finance
-NPFD,Nuveen Variable Rate Preferred & Income Fund Common Shares,16.105,0.0,285971,Finance
-NMI,Nuveen Municipal High Income Fund Inc. Common Stock,8.56,0.0,99289,Finance
+SPXX,Nuveen S&P 500 Dynamic Overwrite Fund,17.1,0.0,336798,Finance
+DUKU,Duke Energy Corporation Corporate Units,51.58,0.0,2987279,Utilities
+BHAVU,BHAV Acquisition Corp Units,10.25,0.0,22,Finance
+LTGRW,Long Table Growth Corp. Warrants,0.2,0.0,128196,Uncategorized
+LTGRU,Long Table Growth Corp. Units,10.1,0.0,206,Finance
+LTGR,Long Table Growth Corp. Class A Ordinary Shares,10.0,0.0,6411,Finance
+KTN,Structured Products Corp 8.205% CorTS 8.205% Corporate Backed Trust Securities (CorTS),25.9001,0.0,1834,Finance
+KTH,Structures Products Cp 8% CorTS Issued by Peco Energy Cap Tr II Preferred Stock,27.88,0.0,650,Finance
+BHAIR,BHAV Acquisition Corp II Rights,0.1003,0.0,290,Uncategorized
+BHAI,BHAV Acquisition Corp II Class A Ordinary Shares,9.98,0.0,92884,Uncategorized
+BGY,Blackrock Enhanced International Dividend Trust,5.115,0.0,284389,Finance
+DSM,BNY Mellon Strategic Municipal Bond Fund Inc. Common Stock,5.39,0.0,185318,Finance
+SSACU,SPACSphere Acquisition Corp. Unit,10.35,0.0,432,Finance
+SSACR,SPACSphere Acquisition Corp. Rights,0.15,0.0,1212,Finance
+SSAC,SPACSphere Acquisition Corp. Class A Ordinary Shares,10.22,0.0,8008,Finance
+SRV,NXG Cushing Midstream Energy Fund Common Shares of Beneficial Interest,33.3,0.0,59371,Finance
+CRF,Cornerstone Total Return Fund Inc. (The) Common Stock,5.04,0.0,1429156,Finance
+CRBD,Corebridge Financial Inc. 6.375% Junior Subordinated Notes due 2064,20.24,0.0,207944,Finance
+CRAQU,Cal Redwood Acquisition Corp. Units,10.65,0.0,230,Finance
+SRJN,Spire Inc. 6.375% Junior Subordinated Notes due 2086,19.3901,0.0,62866,Utilities
+LPCVW,Launchpad Cadenza Acquisition Corp I Warrant,0.23,0.0,6938,Uncategorized
+LPCVU,Launchpad Cadenza Acquisition Corp I Unit,10.47,0.0,27,Finance
+LPCV,Launchpad Cadenza Acquisition Corp I Class A Ordinary Share,10.16,0.0,2249,Uncategorized
+LPBBW,Launch Two Acquisition Corp. Warrant,0.1199,0.0,100,Finance
+NMZ,Nuveen Municipal High Income Opportunity Fund Common Stock $0.01 par value per share,8.194,0.0,3009627,Finance
+NMT,Nuveen Massachusetts Quality Municipal Income Fund Common Stock,9.77,0.0,87042,Finance
+SSACW,SPACSphere Acquisition Corp. Warrant,0.0442,0.0,4197,Finance
+RIV,RiverNorth Opportunities Fund Inc. Common Stock,9.985,0.0,159506,Finance
+LPAAW,Launch One Acquisition Corp. Warrant,0.059,0.0,14979,Finance
+LPAAU,Launch One Acquisition Corp. Unit,10.9,0.0,100,Finance
+LPAA,Launch One Acquisition Corp. Class A Ordinary shares,10.98,0.0,811,Uncategorized
+LOVIW,Live Oak Acquisition Corp. VI Warrants,0.261,0.0,4265,Finance
+GUG,Guggenheim Active Allocation Fund Common Shares of Beneficial Interest,13.615,0.0,135702,Finance
+GUACW,Berto Acquisition Corp. II Warrants,0.3997,0.0,1000,Finance
+GUACU,Berto Acquisition Corp. II Unit,10.13,0.0,160,Finance
+GUAC,Berto Acquisition Corp. II Ordinary Shares,9.9,0.0,48598,Finance
+DTK,DTE Energy Company 2025 Series H 6.25% Junior Subordinated Debentures due 2085,20.565,0.0,405847,Utilities
+SORNU,Soren Acquisition Corp. Unit,10.13,0.0,1598,Finance
+SORN,Soren Acquisition Corp. Class A Ordinary Shares,10.1,0.0,235741,Finance
+BGT,BlackRock Floating Rate Income Trust,9.67,0.0,292683,Finance
+NMPAU,NMP Acquisition Corp. Units,10.62,0.0,626,Finance
+DTSQR,DT Cloud Star Acquisition Corporation Right,0.1007,0.0,501,Finance
+DTSQ,DT Cloud Star Acquisition Corporation Ordinary Shares,12.5,0.0,454,Uncategorized
+LOVIU,Live Oak Acquisition Corp. VI Units,9.98,0.0,1808,Finance
+LOVI,Live Oak Acquisition Corp. VI Class A Ordinary Shares,9.8,0.0,53058,Finance
+ALPXW,Alpex Acquisition Corporation Warrants,0.02,0.0,100500,Finance
+ALPXU,Alpex Acquisition Corporation Unit,10.22,0.0,1136,Finance
+ALPXR,Alpex Acquisition Corporation Rights,0.1547,0.0,369,Finance
+ALPX,Alpex Acquisition Corporation Class A Ordinary Shares,10.04,0.0,25304,Finance
+BHAVR,BHAV Acquisition Corp Rights,0.1251,0.0,300,Finance
+BHAV,BHAV Acquisition Corp Class A Ordinary Shares,10.16,0.0,8219,Finance
+BHAIU,BHAV Acquisition Corp II Unit,10.11,0.0,8760,Uncategorized
+SPEGU,Silver Pegasus Acquisition Corp Unit,10.75,0.0,1305,Finance
+SPEGR,Silver Pegasus Acquisition Corp Rights.,0.06,0.0,100,Finance
+SPEG,Silver Pegasus Acquisition Corp Class A Ordinary Shares,10.52,0.0,146831,Finance
+DTSQU,DT Cloud Star Acquisition Corporation Units,11.68,0.0,926,Finance
+MRCO,Mercator Acquisition Corp. Class A Ordinary Shares,9.92,0.0,1506,Finance
+NIM,Nuveen Select Maturities Municipal Fund Common Stock,8.585,0.0,154595,Finance
+NHS,Neuberger High Yield Strategies Fund Inc. Common Stock,5.3,0.0,184789,Finance
+NHIVW,NewHold Investment Corp IV Warrants,0.38,0.0,1639,Finance
+NHIVU,NewHold Investment Corp IV Units,10.17,0.0,2203,Finance
+NHIV,NewHold Investment Corp IV Class A Ordinary Shares,9.94,0.0,1026,Finance
+SCQCW,SPACCircle Acquisition Corp. Warrants,0.0275,0.0,4208,Uncategorized
+SCQCU,SPACCircle Acquisition Corp. Units,10.0583,0.0,2520,Uncategorized
+SCQCR,SPACCircle Acquisition Corp. Rights,0.15,0.0,2890,Uncategorized
 SCQC,SPACCircle Acquisition Corp. Class A Ordinary Shares,9.91,0.0,101346,Uncategorized
 SCPQW,Social Commerce Partners Corporation Warrant,0.14,0.0,27400,Uncategorized
 SCPQU,Social Commerce Partners Corporation Unit,10.14,0.0,211,Uncategorized
 SCPQ,Social Commerce Partners Corporation Class A Ordinary Shares,10.15,0.0,388,Uncategorized
+DMAAR,Drugs Made In America Acquisition Corp. Rights,0.11,0.0,11848,Finance
+HEQ,John Hancock Diversified Income Fund Common Shares of Beneficial Interest,11.1,0.0,21985,Finance
+DAAQ,Digital Asset Acquisition Corp. Class A Ordinary shares,10.57,0.0,2352,Finance
+HCICU,Hennessy Capital Investment Corp. VIII Units,10.06,0.0,390,Uncategorized
+HCICR,Hennessy Capital Investment Corp. VIII Share Rights,0.0862,0.0,3953,Uncategorized
+HCIC,Hennessy Capital Investment Corp. VIII Class A Ordinary Shares,10.02,0.0,4459,Uncategorized
+LFACW,Leapfrog Acquisition Corporation Warrants,0.2,0.0,701,Finance
+LFACU,Leapfrog Acquisition Corporation Units,10.25,0.0,534,Uncategorized
+HCMAU,HCM III Acquisition Corp. Units,10.56,0.0,33,Uncategorized
 SCIIU,SC II Acquisition Corp. Units,10.3,0.0,649,Uncategorized
 SCIIR,SC II Acquisition Corp. Rights,0.142,0.0,4782,Uncategorized
 SCII,SC II Acquisition Corp. Class A ordinary share,10.27,0.0,25006,Uncategorized
-BTO,John Hancock Financial Opportunities Fund Common Stock,34.06,0.0,37230,Finance
-BRKHW,Burtech Acquisition Corp II Warrants,0.14,0.0,110066,Finance
-BRKHU,Burtech Acquisition Corp II Unit,10.25,0.0,4,Technology
-BRKH,Burtech Acquisition Corp II Class A Ordinary Shares,10.11,0.0,180512,Finance
-BREZR,Breeze Acquisition Corp. II Right,0.27,0.0,1396,Finance
-BREZ,Breeze Acquisition Corp. II Ordinary Shares,10.15,0.0,5975,Finance
-BPACU,Blueport Acquisition Ltd Units,10.41,0.0,825,Finance
-BPACR,Blueport Acquisition Ltd Rights,0.1351,0.0,238000,Finance
-BPAC,Blueport Acquisition Ltd Class A Ordinary Shares,10.33,0.0,2408,Uncategorized
 SCD,LMP Capital and Income Fund Inc. Common Stock,14.66,0.0,43446,Finance
+SCATW,Southern Cross Acquisition II Corp. Warrants,0.0204,0.0,31495,Finance
+LFAC,Leapfrog Acquisition Corporation Class A Ordinary Shares,10.12,0.0,11311,Finance
+LGI,Lazard Global Total Return and Income Fund Common Stock,15.79,0.0,58476,Uncategorized
+AACI,Armada Acquisition Corp. III Class A Ordinary Share,10.14,0.0,392868,Finance
+AACPR,Apogee Acquisition Corp Rights,0.1101,0.0,1000,Finance
+AACPU,Apogee Acquisition Corp Units,10.245,0.0,406,Finance
+AACPW,Apogee Acquisition Corp Warrant,0.0499,0.0,400,Finance
+YICC,Yorkville International Capital Corp. Class A Ordinary Shares,9.9,0.0,201257,Finance
+YICCU,Yorkville International Capital Corp. Units,10.0,0.0,1224,Finance
+YICCW,Yorkville International Capital Corp. Warrants,0.2,0.0,33333,Finance
+XTERW,Xterax Corporation II Warrants,0.14,0.0,89590,Finance
+ZKP,Lafayette Digital Acquisition Corp. I Class A Ordinary Shares,10.12,0.0,2010,Finance
+ZKPU,Lafayette Digital Acquisition Corp. I Unit,10.12,0.0,118,Finance
+BRKHW,Burtech Acquisition Corp II Warrants,0.14,0.0,110066,Finance
+MUZE,Muzero Acquisition Corp Class A Ordinary Shares,10.07,0.0,28771,Finance
+XIIIU,Churchill Capital Corp XIII Units,10.5,0.0,3900,Uncategorized
+LDP,Cohen & Steers Limited Duration Preferred and Income Fund Inc.,18.57,0.0,147514,Finance
+FMACU,Future Money Acquisition Corporation Units,10.21,0.0,957,Finance
+FMACR,Future Money Acquisition Corporation Rights,0.0604,0.0,177484,Finance
+FMAC,Future Money Acquisition Corporation Ordinary Shares,10.16,0.0,403,Finance
+AACO,Abony Acquisition Corp. I Class A Ordinary Share,10.2086,0.0,42,Uncategorized
+AACOU,Abony Acquisition Corp. I Units,10.1,0.0,514,Uncategorized
+AACIW,Armada Acquisition Corp. III Warrant,0.15,0.0,889,Finance
+ZKPW,Lafayette Digital Acquisition Corp. I Warrant,0.18,0.0,129265,Finance
+FJDIU,ARC Group Securities Acquisition I Units,10.03,0.0,407,Uncategorized
+FJDIR,ARC Group Securities Acquisition I Rights,0.12,0.0,23076,Uncategorized
 NVG,Nuveen AMT-Free Municipal Credit Income Fund ,10.315,0.0,1756246,Finance
 NUW,Nuveen AMT-Free Municipal Value Fund,13.215,0.0,167585,Finance
 NUV,Nuveen Municipal Value Fund Inc. Common Stock,8.045,0.0,2450881,Finance
 NTWOW,Newbury Street II Acquisition Corp Warrant,0.7,0.0,3646,Uncategorized
 NTWOU,Newbury Street II Acquisition Corp Unit,11.24,0.0,709,Uncategorized
-NTWO,Newbury Street II Acquisition Corp Class A Ordinary Shares,10.89,0.0,91852,Uncategorized
-OCCIM,OFS Credit Company Inc. 7.875% Series F Term Preferred Stock,24.9122,0.0,918,Uncategorized
-SCQCR,SPACCircle Acquisition Corp. Rights,0.15,0.0,2890,Uncategorized
-OACCU,Oaktree Acquisition Corp. III Life Sciences Unit,10.7598,0.0,2500,Finance
-OACC,Oaktree Acquisition Corp. III Life Sciences Class A Ordinary Share,10.74,0.0,816,Finance
-NZF,Nuveen Municipal Credit Income Fund ,10.34,0.0,1759354,Finance
-SDHIU,Siddhi Acquisition Corp Unit,10.85,0.0,575,Finance
-SDHIR,Siddhi Acquisition Corp Right,0.06,0.0,18310,Uncategorized
-SDHI,Siddhi Acquisition Corp Class A Common stock,10.7,0.0,25125,Finance
-SCQCW,SPACCircle Acquisition Corp. Warrants,0.0275,0.0,4208,Uncategorized
-SCQCU,SPACCircle Acquisition Corp. Units,10.0583,0.0,2520,Uncategorized
-OACCW,Oaktree Acquisition Corp. III Life Sciences Warrant,0.89,0.0,4568,Finance
-PYT,PPlus Tr GSC-2 Tr Ctf Fltg Rate,22.4801,0.0,339,Finance
-BCV,Bancroft Fund Ltd.,19.67,0.0,25146,Finance
-BDCI,BTC Development Corp. Class A Ordinary Shares,10.2,0.0,1751393,Finance
-BDCIU,BTC Development Corp. Unit,10.23,0.0,3735,Finance
-BDCIW,BTC Development Corp. Warrant,0.27,0.0,10566,Finance
-BEAG,Bold Eagle Acquisition Corp. Class A Ordinary Shares,10.67,0.0,11114,Finance
-BEAGR,Bold Eagle Acquisition Corp. Right,0.1701,0.0,10741,Finance
-RCS,PIMCO Strategic Income Fund Inc.,4.8,0.0,207721,Finance
-RDAG,Republic Digital Acquisition Company Class A Ordinary Shares,10.54,0.0,13455,Finance
-RDAGU,Republic Digital Acquisition Company Unit,10.6,0.0,1239,Finance
-RDAGW,Republic Digital Acquisition Company Warrants,0.14,0.0,400,Finance
-BBN,BlackRock Taxable Municipal Bond Trust Common Shares of Beneficial Interest,14.305,0.0,663450,Finance
-PTAC,Patriot Acquisition Corp. Class A Ordinary Shares,10.12,0.0,15028,Finance
-PTACU,Patriot Acquisition Corp. Units,10.11,0.0,604,Uncategorized
-PTACW,Patriot Acquisition Corp. Warrants,0.125,0.0,16700,Finance
-PAXGU,Pine Tree Acquisition Corp. Units,10.01,0.0,4100,Finance
-PML,Pimco Municipal Income Fund II Common Shares of Beneficial Interest,6.485,0.0,1377826,Finance
-BCCQW,Bleichroeder Acquisition Corp. III Warrant,0.5003,0.0,100,Finance
-BCCQU,Bleichroeder Acquisition Corp. III Units,10.19,0.0,225,Finance
-BCCQ,Bleichroeder Acquisition Corp. III Class A Ordinary Shares,10.06,0.0,132297,Finance
-POLEW,Andretti Acquisition Corp. II Warrant,0.13,0.0,61360,Uncategorized
-BHAVU,BHAV Acquisition Corp Units,10.25,0.0,22,Finance
-BHAVR,BHAV Acquisition Corp Rights,0.1251,0.0,300,Finance
-PTOR,Praetorian Acquisition Corp. Class A Ordinary Shares,10.0301,0.0,2635,Finance
-BHAIU,BHAV Acquisition Corp II Unit,10.11,0.0,8760,Uncategorized
-BHAIR,BHAV Acquisition Corp II Rights,0.1003,0.0,290,Uncategorized
-BHAI,BHAV Acquisition Corp II Class A Ordinary Shares,9.98,0.0,92884,Uncategorized
-BGY,Blackrock Enhanced International Dividend Trust,5.115,0.0,284389,Finance
-BGT,BlackRock Floating Rate Income Trust,9.67,0.0,292683,Finance
-PTY,Pimco Corporate & Income Opportunity Fund,10.255,0.0,1457663,Finance
-PTORW,Praetorian Acquisition Corp. Warrant,0.19,0.0,193674,Finance
-PTORU,Praetorian Acquisition Corp. Units,10.0683,0.0,1230,Uncategorized
-BHAV,BHAV Acquisition Corp Class A Ordinary Shares,10.16,0.0,8219,Finance
-AACPW,Apogee Acquisition Corp Warrant,0.0499,0.0,400,Finance
-YICC,Yorkville International Capital Corp. Class A Ordinary Shares,9.9,0.0,201257,Finance
-YICCU,Yorkville International Capital Corp. Units,10.0,0.0,1224,Finance
-YICCW,Yorkville International Capital Corp. Warrants,0.2,0.0,33333,Finance
-ZKP,Lafayette Digital Acquisition Corp. I Class A Ordinary Shares,10.12,0.0,2010,Finance
-ZKPU,Lafayette Digital Acquisition Corp. I Unit,10.12,0.0,118,Finance
-ZKPW,Lafayette Digital Acquisition Corp. I Warrant,0.18,0.0,129265,Finance
-ACP,abrdn Income Credit Strategies Fund Common Shares,16.32,0.0,913220,Finance
-XRPN,Evernorth Holdings Inc. Class A Ordinary Shares,7.15,0.0,284511,Finance
-XRPNW,Evernorth Holdings Inc. Warrants,1.41,0.0,17896,Finance
-XSLL,Xsolla SPAC 1 Class A Ordinary Shares,10.1,0.0,451,Finance
-XSLLU,Xsolla SPAC 1 Units,10.15,0.0,181,Finance
-ERC,Allspring Multi-Sector Income Fund Common Stock,8.08,0.0,109804,Finance
-EURKU,Eureka Acquisition Corp Unit,11.81,0.0,50,Consumer Discretionary
-EVG,Eaton Vance Short Diversified Income Fund Eaton Vance Short Duration Diversified Income Fund Common Shares of Beneficial Interest,9.855,0.0,71115,Finance
-PWRL,Powerlaw Corp. Common Stock,9.825,0.0,122424,Uncategorized
-EDF,Virtus Stone Harbor Emerging Markets Income Fund Common Shares of Beneficial Interest,4.07,0.0,164498,Finance
-EDD,Morgan Stanley Emerging Markets Domestic Debt Fund Inc. Common Stock,4.9301,0.0,302013,Finance
-ECF,Ellsworth Growth and Income Fund Ltd.,10.22,0.0,36518,Finance
-ECCU,Eagle Point Credit Company 7.75% Notes due 2030,25.455,0.0,2273,Uncategorized
-EOD,Allspring Global Dividend Opportunity Fund Common Shares of Beneficial Interest,5.88,0.0,49312,Finance
-EMO,ClearBridge Energy Midstream Opportunity Fund Inc. Common Stock,48.995,0.0,37158,Finance
-EMISR,Emmis Acquisition Corp. Rights,0.0789,0.0,47885,Uncategorized
-DUKU,Duke Energy Corporation Corporate Units,51.58,0.0,2987279,Utilities
-EMF,Templeton Emerging Markets Fund Common Stock,19.11,0.0,17264,Finance
-XELLL,Xcel Energy Inc. 6.25% Junior Subordinated Notes Series due 2085,20.22,0.0,455606,Utilities
-XCBEW,X3 Acquisition Corp. Ltd. Warrant,0.16,0.0,1016,Finance
-XCBEU,X3 Acquisition Corp. Ltd. Unit,10.12,0.0,1366,Finance
-XCBE,X3 Acquisition Corp. Ltd. Class A Ordinary Shares,10.1,0.0,350448,Uncategorized
-AACPR,Apogee Acquisition Corp Rights,0.1101,0.0,1000,Finance
-EOI,Eaton Vance Enhance Equity Income Fund Eaton Vance Enhanced Equity Income Fund Shares of Beneficial Interest,17.65,0.0,187362,Finance
-EFR,Eaton Vance Senior Floating-Rate Fund Common Shares of Beneficial Interest,10.22,0.0,191045,Finance
-EMIS,Emmis Acquisition Corp. Class A Ordinary Shares,10.37,0.0,354,Health Care
-PECER,Peace Acquisition Corp Right,0.3602,0.0,43583,Finance
-PECEU,Peace Acquisition Corp Units,10.5001,0.0,887,Finance
-PECEW,Peace Acquisition Corp Warrant,0.0354,0.0,1984,Finance
-PEO,Adams Natural Resources Fund Inc. Common Stock,26.525,0.0,38683,Finance
-PFD,Flaherty & Crumrine Preferred and Income Fund Incorporated,10.189,0.0,50267,Finance
-PFL,PIMCO Income Strategy Fund Shares of Beneficial Interest,6.595,0.0,125037,Finance
-PFLA,PennantPark Floating Rate Capital Ltd. 7.375% Notes Due 2031,25.03,0.0,8005,Finance
-PFN,PIMCO Income Strategy Fund II,5.975,0.0,468758,Finance
-PFO,Flaherty & Crumrine Preferred and Income Opportunity Fund Incorporated,8.3277,0.0,24008,Finance
-BACCU,Blue Acquisition Corp. Unit,10.69,0.0,157,Finance
-RNAQ,Rainier Acquisition Corporation Class A Ordinary Shares,10.05,0.0,407045,Finance
-RNAQU,Rainier Acquisition Corporation Units,10.25,0.0,804,Finance
-RNAQW,Rainier Acquisition Corporation Warrants,0.81,0.0,154937,Finance
-RNGT,Range Capital Acquisition Corp II Class A Ordinary Shares,10.265,0.0,888,Finance
-RNGTU,Range Capital Acquisition Corp II Units,10.3,0.0,1293,Finance
-PMTR,Perimeter Acquisition Corp. I Class A Ordinary Shares,10.51,0.0,282,Finance
-PAXGR,Pine Tree Acquisition Corp. Rights,0.15,0.0,48396,Finance
-PAXG,Pine Tree Acquisition Corp. Class A Ordinary Shares,9.89,0.0,100321,Finance
-PALOW,Paloma Acquisition Corp I Warrants,0.21,0.0,1520,Finance
-PALOU,Paloma Acquisition Corp I Units,10.11,0.0,203,Finance
-PALO,Paloma Acquisition Corp I Class A Ordinary Shares,10.0699,0.0,978,Finance
-PCQ,PIMCO California Municipal Income Fund Common Stock,7.7685,0.0,274418,Finance
-PCN,Pimco Corporate & Income Strategy Fund Common Stock,10.03,0.0,534427,Finance
-RNGTW,Range Capital Acquisition Corp II Warrants,0.2104,0.0,752,Finance
-PCF,High Income Securities Fund Common Stock,5.05,0.0,32186,Finance
-PCAPW,ProCap Acquisition Corp Warrant,0.16,0.0,1000,Finance
-PCAPU,ProCap Acquisition Corp Unit,10.52,0.0,176,Uncategorized
-PCAP,ProCap Acquisition Corp Class A Ordinary Shares,10.495,0.0,200211,Finance
-BLZRW,Trailblazer Acquisition Corp. Warrant,0.17,0.0,92249,Finance
-BLZRU,Trailblazer Acquisition Corp. Unit,10.37,0.0,200,Uncategorized
-BLZR,Trailblazer Acquisition Corp. Class A Ordinary Shares,10.32,0.0,1645,Finance
-BLUWU,Blue Water Acquisition Corp. III Unit.,10.45,0.0,35,Health Care
-PCM,PCM Fund Inc. Common Stock,4.755,0.0,185946,Finance
-PLMK,Plum Acquisition Corp. IV Class A Ordinary Shares,10.71,0.0,116,Uncategorized
-PLCIU,Pelican Acquisition II Corporation Unit,10.3,0.0,12,Finance
-PLCIR,Pelican Acquisition II Corporation Right,0.06,0.0,99800,Finance
-PLCI,Pelican Acquisition II Corporation Ordinary Shares,9.97,0.0,106,Finance
-BIXIW,Bitcoin Infrastructure Acquisition Corp Ltd. Warrant,0.12,0.0,4833,Uncategorized
+XIII,Churchill Capital Corp XIII Class A Ordinary Shares,10.27,0.0,233,Uncategorized
+DHY,UBS Asset Management High Yield Credit Fund Common Stock,16.18,0.0,29575,Finance
+BIDWU,Tribeca Strategic Acquisition Corp. Unit,9.98,0.0,3842,Finance
+SIMAW,SIM Acquisition Corp. I Warrant,0.0951,0.0,5533,Finance
+SIMA,SIM Acquisition Corp. I Class A Ordinary Shares,10.9,0.0,450,Miscellaneous
+GCGRU,General Catalyst Global Resilience Merger Corp. Units,10.1,0.0,1707,Uncategorized
+GCGR,General Catalyst Global Resilience Merger Corp. Class A Ordinary Shares,10.0,0.0,250,Uncategorized
+MSD,Morgan Stanley Emerging Markets Debt Fund Inc. Common Stock,6.52,0.0,267884,Finance
+GDO,Western Asset Global Corporate Opportunity Fund Inc. Common Stock,8.8,0.0,44208,Finance
+GDL,GDL Fund The Common Shares of Beneficial Interest,8.24,0.0,2786,Finance
+BIDWR,Tribeca Strategic Acquisition Corp. Rights,0.06,0.0,280127,Finance
+RWTS,Redwood Trust Inc. 9.75% Senior Notes Due 2031,19.3,0.0,44446,Real Estate
+RWTQ,Redwood Trust Inc. 9.500% Senior Notes Due 2030,19.75,0.0,44137,Real Estate
+RWTP,Redwood Trust Inc. 9.125% Senior Notes Due 2030,21.64,0.0,12247,Real Estate
+LEDRW,Leader's Advantage Acquisition Corp. Warrants,0.14,0.0,98113,Finance
+RWAYI,Runway Growth Finance Corp. 7.25% Notes due 2031,24.81,0.0,874,Finance
+DMO,Western Asset Mortgage Opportunity Fund Inc. Common Stock,9.14,0.0,78938,Finance
+DMIIU,Drugs Made In America Acquisition II Corp. Unit,10.29,0.0,56,Uncategorized
+LCCCU,Lakeshore Acquisition III Corp. Unit,11.22,0.0,324,Finance
+LCCCR,Lakeshore Acquisition III Corp. Rights,0.1184,0.0,204,Finance
 BIXIU,Bitcoin Infrastructure Acquisition Corp Ltd. Unit ,10.22,0.0,2906,Finance
 BIXI,Bitcoin Infrastructure Acquisition Corp Ltd. Class A Ordinary Shares,10.62,0.0,40,Uncategorized
-PECE,Peace Acquisition Corp Ordinary Shares,10.09,0.0,1307,Finance
-BGB,Blackstone Strategic Credit 2027 Term Fund Common Shares of Beneficial Interest,10.95,0.0,166963,Finance
-POLEU,Andretti Acquisition Corp. II Unit,10.84,0.0,531,Uncategorized
-POLE,Andretti Acquisition Corp. II Class A Ordinary Shares,10.82,0.0,12268,Uncategorized
-PNI,Pimco New York Municipal Income Fund II Common Shares of Beneficial Interest,6.22,0.0,159826,Finance
-PMTW,PennyMac Mortgage Investment Trust 9.00% Senior Notes due 2030,24.0101,0.0,11078,Real Estate
-PMTV,PennyMac Mortgage Investment Trust 9.00% Senior Notes due 2030,24.205,0.0,24568,Real Estate
-PMTRW,Perimeter Acquisition Corp. I Warrant,0.2203,0.0,3454,Finance
-PMTRU,Perimeter Acquisition Corp. I Unit,10.6,0.0,2057,Finance
-BGH,Barings Global Short Duration High Yield Fund Common Shares of Beneficial Interests,11.9,0.0,110575,Finance
-PDT,John Hancock Premium Dividend Fund,11.71,0.0,201579,Finance
 BIT,BlackRock Multi-Sector Income Trust Common Shares of Beneficial Interest,10.76,0.0,338199,Finance
-BIDWU,Tribeca Strategic Acquisition Corp. Unit,9.98,0.0,3842,Finance
-BIDWR,Tribeca Strategic Acquisition Corp. Rights,0.06,0.0,280127,Finance
+NEWTH,NewtekOne Inc. 8.625% Fixed Rate Senior Notes due 2029,24.41,0.0,6730,Finance
+MTAK,Market Technology Acquisition Corp Class A Ordinary Shares,9.92,0.0,3906,Uncategorized
+MSDL,Morgan Stanley Direct Lending Fund Common Stock,12.225,0.0,924974,Uncategorized
+DMIIR,Drugs Made In America Acquisition II Corp. Right,0.05,0.0,38726,Finance
+DMII,Drugs Made In America Acquisition II Corp. Ordinary Shares,10.3,0.0,54238,Finance
+DMAAU,Drugs Made In America Acquisition Corp. Units,10.95,0.0,360,Finance
+RWAYM,Runway Growth Finance Corp. 7.75% Notes Due 2031,24.97,0.0,653,Finance
+LEDRU,Leader's Advantage Acquisition Corp. Units,9.95,0.0,1640,Finance
+LEDR,Leader's Advantage Acquisition Corp. Class A Ordinary Shares,9.9,0.0,50809,Uncategorized
+SHOTU,RMG ML Sports Holdings Unit,9.97,0.0,1145,Uncategorized
+SHOTR,RMG ML Sports Holdings Rights,0.0725,0.0,100000,Uncategorized
+SHOT,RMG ML Sports Holdings Class A Ordinary Shares,9.95,0.0,115,Uncategorized
+CXIIW,Churchill Capital Corp XII Warrants,1.02,0.0,16105,Finance
+CXIIU,Churchill Capital Corp XII Units,10.62,0.0,200,Finance
+CXII,Churchill Capital Corp XII Class A Ordinary Shares,10.32,0.0,50277,Finance
+SCATU,Southern Cross Acquisition II Corp. Units,10.0991,0.0,3526,Finance
+SCATR,Southern Cross Acquisition II Corp. Rights,0.09,0.0,54130,Finance
+SCAT,Southern Cross Acquisition II Corp. Ordinary Shares,9.98,0.0,737,Finance
+SBI,Western Asset Intermediate Muni Fund Inc Common Stock,6.88,0.0,181090,Finance
+SAX,Saratoga Investment Corp 8.00% Notes due 2031,24.39,0.0,14130,Finance
+SAAQ,Space Asset Acquisition Corp. Class A Ordinary Shares,10.08,0.0,236014,Finance
 BID,Tribeca Strategic Acquisition Corp. Class A Ordinary Shares,9.96,0.0,195,Finance
+DAAQW,Digital Asset Acquisition Corp. Warrant,0.08,0.0,6346,Finance
+DAAQU,Digital Asset Acquisition Corp. Units,10.54,0.0,103,Finance
+LCCC,Lakeshore Acquisition III Corp. Ordinary Shares,10.75,0.0,4306,Finance
+LATAW,Galata Acquisition Corp. II Warrant,0.17,0.0,1500,Finance
+LATAU,Galata Acquisition Corp. II Units,10.405,0.0,595,Uncategorized
+HIO,Western Asset High Income Opportunity Fund Inc. Common Stock,3.11,0.0,2557875,Finance
+HFRO,Highland Opportunities and Income Fund Common Shares of Beneficial Interest,5.2,0.0,122196,Finance
 BHV,BlackRock Virginia Municipal Bond Trust,12.4831,0.0,1444,Finance
 BHK,Blackrock Core Bond Trust,8.14,0.0,506095,Finance
-PLMKU,Plum Acquisition Corp. IV Unit,10.78,0.0,1156,Uncategorized
-PGP,Pimco Global StocksPlus & Income Fund Common Shares of Beneficial Interest,7.4994,0.0,51595,Finance
-PGACU,Pantages Capital Acquisition Corporation Unit,11.0,0.0,220,Uncategorized
-PGACR,Pantages Capital Acquisition Corporation Right,0.1897,0.0,1007,Uncategorized
-PGAC,Pantages Capital Acquisition Corporation Class A Ordinary Shares,10.94,0.0,920,Uncategorized
-BACCR,Blue Acquisition Corp. Right ,0.05,0.0,94468,Finance
-BACC,Blue Acquisition Corp. Class A Ordinary Shares,10.51,0.0,12945,Finance
-RIV,RiverNorth Opportunities Fund Inc. Common Stock,9.985,0.0,159506,Finance
-PLMKW,Plum Acquisition Corp. IV Warrants,0.25,0.0,3503,Uncategorized
-PHK,Pimco High Income Fund,3.89,0.0,1163930,Finance
-CEPV,Cantor Equity Partners V Inc. Class A Ordinary Shares,10.24,0.0,139,Finance
-CGCF,Cartesian Growth Corporation IV Class A Ordinary Shares,9.815,0.0,516,Finance
-CGCFU,Cartesian Growth Corporation IV Unit,9.9299,0.0,2001,Finance
-CGCFW,Cartesian Growth Corporation IV Warrants,0.31,0.0,62008,Finance
-CGO,Calamos Global Total Return Fund Common Stock,10.975,0.0,30210,Finance
-SVCC,Stellar V Capital Corp. Class A Ordinary Shares,10.64,0.0,964,Uncategorized
-SVCCU,Stellar V Capital Corp. Unit,10.81,0.0,104,Finance
-SVCCW,Stellar V Capital Corp. Warrant,0.2394,0.0,18419,Finance
-SVIV,Spring Valley Acquisition Corp. IV Class A Ordinary Shares,10.12,0.0,2977,Finance
-SVIVU,Spring Valley Acquisition Corp. IV Units,10.25,0.0,645,Finance
-SVIVW,Spring Valley Acquisition Corp. IV Warrants,0.3295,0.0,24569,Finance
-SWZ,Total Return Securities Fund Common Stock,5.655,0.0,11701,Finance
-SZZL,Sizzle Acquisition Corp. II Class A ordinary shares,10.59,0.0,56289,Finance
-SZZLR,Sizzle Acquisition Corp. II Right,0.115,0.0,222150,Finance
-SZZLU,Sizzle Acquisition Corp. II Unit,10.93,0.0,152,Finance
-NNY,Nuveen New York Municipal Income Fund Common Stock,7.52,0.0,65217,Finance
-LPCVW,Launchpad Cadenza Acquisition Corp I Warrant,0.23,0.0,6938,Uncategorized
-LPCVU,Launchpad Cadenza Acquisition Corp I Unit,10.47,0.0,27,Finance
-LPCV,Launchpad Cadenza Acquisition Corp I Class A Ordinary Share,10.16,0.0,2249,Uncategorized
-AACPU,Apogee Acquisition Corp Units,10.245,0.0,406,Finance
-LPBBU,Launch Two Acquisition Corp. Unit,10.9,0.0,149,Finance
-LPBB,Launch Two Acquisition Corp. Class A Ordinary Shares,10.86,0.0,73,Uncategorized
-LPAAW,Launch One Acquisition Corp. Warrant,0.059,0.0,14979,Finance
-TACH,Titan Acquisition Corp. Class A Ordinary Shares,10.63,0.0,6564,Finance
-LPAA,Launch One Acquisition Corp. Class A Ordinary shares,10.98,0.0,811,Uncategorized
-LOVIW,Live Oak Acquisition Corp. VI Warrants,0.261,0.0,4265,Finance
-LOVIU,Live Oak Acquisition Corp. VI Units,9.98,0.0,1808,Finance
-LOVI,Live Oak Acquisition Corp. VI Class A Ordinary Shares,9.8,0.0,53058,Finance
-TACOW,Berto Acquisition Corp. Warrant,0.245,0.0,47272,Finance
-TACOU,Berto Acquisition Corp. Unit,10.65,0.0,11436,Finance
-TACHW,Titan Acquisition Corp. Warrants,0.2,0.0,7100,Finance
-TACHU,Titan Acquisition Corp. Units,10.79,0.0,100,Finance
-LPAAU,Launch One Acquisition Corp. Unit,10.9,0.0,100,Finance
-MCGAU,Yorkville Acquisition Corp. Unit,10.45,0.0,2035,Finance
-MCGAW,Yorkville Acquisition Corp. Warrant,0.0655,0.0,6000,Uncategorized
-MCN,XAI Madison Equity Premium Income Fund Common Shares,5.19,0.0,59011,Uncategorized
-SSACW,SPACSphere Acquisition Corp. Warrant,0.0442,0.0,4197,Finance
-SSEA,Starry Sea Acquisition Corp	Ordinary Shares,10.54,0.0,125,Finance
-SSEAR,Starry Sea Acquisition Corp Rights,0.0714,0.0,1817,Finance
-SSEAU,Starry Sea Acquisition Corp Unit,10.55,0.0,478,Finance
-STEW,SRH Total Return Fund Inc. Common Stock,18.08,0.0,36962,Finance
-APMC,AmperCap Acquisition Company Ordinary Shares,10.04,0.0,225338,Finance
-APMCR,AmperCap Acquisition Company Right,0.1,0.0,2795,Finance
-APMCU,AmperCap Acquisition Company Unit,10.1,0.0,1530,Finance
-APUR,Aperture AC Class A Ordinary Shares,10.14,0.0,18708,Finance
-APURR,Aperture AC Rights,0.21,0.0,500,Finance
-APXT,Apex Treasury Corporation Class A Ordinary Share,10.24,0.0,18156,Finance
-MBVI,M3-Brigade Acquisition VI Corp. Class A Ordinary Shares,10.33,0.0,723,Uncategorized
-CEPS,Cantor Equity Partners VI Inc. Class A Ordinary Shares,10.11,0.0,4543,Finance
-CEPO,Cantor Equity Partners I Inc. Class A Ordinary Shares,10.865,0.0,36963,Finance
-LTGRW,Long Table Growth Corp. Warrants,0.2,0.0,128196,Uncategorized
-LTGRU,Long Table Growth Corp. Units,10.1,0.0,206,Finance
-LTGR,Long Table Growth Corp. Class A Ordinary Shares,10.0,0.0,6411,Finance
-SVAQW,Silicon Valley Acquisition Corp. Warrants,0.55,0.0,18794,Finance
-SVAQU,Silicon Valley Acquisition Corp. Units,10.55,0.0,3339,Finance
-SVAQ,Silicon Valley Acquisition Corp. Class A Ordinary Shares,10.3,0.0,599390,Finance
-MBVIU,M3-Brigade Acquisition VI Corp. Units,10.44,0.0,6,Finance
-APXTW,Apex Treasury Corporation Warrants,0.14,0.0,110819,Finance
-APXTU,Apex Treasury Corporation Units,10.3299,0.0,905,Finance
-LWACW,LightWave Acquisition Corp. Warrants,0.12,0.0,6,Finance
-LWACU,LightWave Acquisition Corp. Units,10.45,0.0,518,Finance
-LWAC,LightWave Acquisition Corp. Class A Ordinary Shares,10.44,0.0,200606,Finance
-CHARU,Charlton Aria Acquisition Corporation Units,11.0,0.0,1763,Uncategorized
-CHARR,Charlton Aria Acquisition Corporation Rights,0.2071,0.0,10016,Finance
-CHAR,Charlton Aria Acquisition Corporation Class A Ordinary Shares,11.01,0.0,100979,Uncategorized
-STK,Columbia Seligman Premium Technology Growth Fund Inc,47.6,0.0,47968,Finance
-APACR,StoneBridge Acquisition II Corporation Rights,0.1,0.0,1616,Uncategorized
-APACU,StoneBridge Acquisition II Corporation Units,10.48,0.0,653,Finance
-TCGX,TCGX Acquisition Corp. Class A Ordinary Shares,10.05,0.0,241,Finance
-TCXB,TCGX Acquisition Corp. II Class A Ordinary Shares,10.2,0.0,6951,Uncategorized
-TDAC,Translational Development Acquisition Corp. Ordinary Shares,10.935,0.0,13709,Uncategorized
-TDACU,Translational Development Acquisition Corp. Units,11.45,0.0,1236,Uncategorized
-TDACW,Translational Development Acquisition Corp. Warrants,0.3989,0.0,1892,Uncategorized
-TDF,Templeton Dragon Fund Inc. Common Stock,8.66,0.0,28385,Finance
-TDWD,Tailwind 2.0 Acquisition Corp. Class A Ordinary Shares,10.2,0.0,51116,Finance
-TDWDR,Tailwind 2.0 Acquisition Corp. Rights,0.075,0.0,7501,Finance
-TDWDU,Tailwind 2.0 Acquisition Corp. Unit,10.7,0.0,127,Finance
+DHF,BNY Mellon High Yield Strategies Fund Common Stock,2.21,0.0,1358362,Finance
+SABA,Saba Capital Income & Opportunities Fund II Shares of Beneficial Interest,7.42,0.0,115053,Uncategorized
+SAAQW,Space Asset Acquisition Corp. Warrants,0.299,0.0,119,Finance
+SAAQU,Space Asset Acquisition Corp. Units,10.14,0.0,642,Finance
+SAV,Saratoga Investment Corp 7.50% Notes due 2031,23.65,0.0,3606,Finance
+KFII,K&F Growth Acquisition Corp. II Class A Ordinary shares,10.64,0.0,185,Finance
+BLRKW,Bluerock Acquisition Corp. Warrants,0.18,0.0,19750,Uncategorized
+BLRKU,Bluerock Acquisition Corp. Unit,10.25,0.0,1061,Uncategorized
+BLRK,Bluerock Acquisition Corp. Class A Ordinary Shares,10.21,0.0,2660,Uncategorized
+EMO,ClearBridge Energy Midstream Opportunity Fund Inc. Common Stock,48.995,0.0,37158,Finance
+EMISR,Emmis Acquisition Corp. Rights,0.0789,0.0,47885,Uncategorized
+EMIS,Emmis Acquisition Corp. Class A Ordinary Shares,10.37,0.0,354,Health Care
+EMF,Templeton Emerging Markets Fund Common Stock,19.11,0.0,17264,Finance
+EMD,Western Asset Emerging Markets Debt Fund Inc Common Stock,8.7,0.0,520945,Finance
+BGH,Barings Global Short Duration High Yield Fund Common Shares of Beneficial Interests,11.9,0.0,110575,Finance
+BGB,Blackstone Strategic Credit 2027 Term Fund Common Shares of Beneficial Interest,10.95,0.0,166963,Finance
+GPACU,General Purpose Acquisition Corp. Units,10.25,0.0,1,Uncategorized
+THEO,BOA Acquisition Corp. II Class A Ordinary Shares,9.98,0.0,216,Finance
+NMS,Nuveen Minnesota Quality Municipal Income Fund ,9.465,0.0,32062,Finance
+BLUWU,Blue Water Acquisition Corp. III Unit.,10.45,0.0,35,Health Care
+POLEU,Andretti Acquisition Corp. II Unit,10.84,0.0,531,Uncategorized
+POLE,Andretti Acquisition Corp. II Class A Ordinary Shares,10.82,0.0,12268,Uncategorized
+GPAC,General Purpose Acquisition Corp. Class A Ordinary Shares,10.2,0.0,133,Uncategorized
+ASGI,abrdn Global Infrastructure Income Fund Common Shares of Beneficial Interest,19.5,0.0,148515,Finance
+ASG,Liberty All-Star Growth Fund Inc.,4.535,0.0,421144,Finance
+POLEW,Andretti Acquisition Corp. II Warrant,0.13,0.0,61360,Uncategorized
+EOI,Eaton Vance Enhance Equity Income Fund Eaton Vance Enhanced Equity Income Fund Shares of Beneficial Interest,17.65,0.0,187362,Finance
+EOD,Allspring Global Dividend Opportunity Fund Common Shares of Beneficial Interest,5.88,0.0,49312,Finance
+KIO,KKR Income Opportunities Fund Common Shares,9.72,0.0,440343,Finance
+KFIIU,K&F Growth Acquisition Corp. II Unit,10.72,0.0,8,Finance
+TLNC,Talon Capital Corp. Class A Ordinary Shares,10.33,0.0,3117,Finance
+KF,Korea Fund Inc. (The) New Common Stock,52.98,0.0,4224,Finance
+KEYYW,Keystone Acquisition Corp. Warrants,0.2503,0.0,10013,Finance
+BLZR,Trailblazer Acquisition Corp. Class A Ordinary Shares,10.32,0.0,1645,Finance
+PTORU,Praetorian Acquisition Corp. Units,10.0683,0.0,1230,Uncategorized
+PTOR,Praetorian Acquisition Corp. Class A Ordinary Shares,10.0301,0.0,2635,Finance
+ELLA,Ellington Credit Company 8.50% Notes due 2031,25.15,0.0,51079,Real Estate
+EIM,Eaton Vance Municipal Bond Fund Common Shares of Beneficial Interest $.01 par value,8.67,0.0,629882,Finance
+EHI,Western Asset Global High Income Fund Inc Common Stock,5.02,0.0,183384,Finance
+EGHAU,EGH Acquisition Corp. Unit,10.66,0.0,2234,Finance
+PTACW,Patriot Acquisition Corp. Warrants,0.125,0.0,16700,Finance
+PTACU,Patriot Acquisition Corp. Units,10.11,0.0,604,Uncategorized
+PTAC,Patriot Acquisition Corp. Class A Ordinary Shares,10.12,0.0,15028,Finance
 TEI,Templeton Emerging Markets Income Fund Inc. Common Stock,5.79,0.0,318585,Finance
-KTH,Structures Products Cp 8% CorTS Issued by Peco Energy Cap Tr II Preferred Stock,27.88,0.0,650,Finance
-KTN,Structured Products Corp 8.205% CorTS 8.205% Corporate Backed Trust Securities (CorTS),25.9001,0.0,1834,Finance
-CICC,CION Investment Corporation 7.50% Notes due 2031,24.0999,0.0,3276,Finance
-CHW,Calamos Global Dynamic Income Fund Common Stock,6.91,0.0,117891,Finance
+TDWDU,Tailwind 2.0 Acquisition Corp. Unit,10.7,0.0,127,Finance
+TDWDR,Tailwind 2.0 Acquisition Corp. Rights,0.075,0.0,7501,Finance
+TDWD,Tailwind 2.0 Acquisition Corp. Class A Ordinary Shares,10.2,0.0,51116,Finance
+KFIIR,K&F Growth Acquisition Corp. II Rights,0.1001,0.0,94095,Uncategorized
+TDF,Templeton Dragon Fund Inc. Common Stock,8.66,0.0,28385,Finance
+TDACW,Translational Development Acquisition Corp. Warrants,0.3989,0.0,1892,Uncategorized
+TDACU,Translational Development Acquisition Corp. Units,11.45,0.0,1236,Uncategorized
+TDAC,Translational Development Acquisition Corp. Ordinary Shares,10.935,0.0,13709,Uncategorized
+TCXB,TCGX Acquisition Corp. II Class A Ordinary Shares,10.2,0.0,6951,Uncategorized
+BLZRW,Trailblazer Acquisition Corp. Warrant,0.17,0.0,92249,Finance
+BLZRU,Trailblazer Acquisition Corp. Unit,10.37,0.0,200,Uncategorized
+TCGX,TCGX Acquisition Corp. Class A Ordinary Shares,10.05,0.0,241,Finance
+NCOOW,Southern Cross Acquisition I Corp. Warrants,0.0201,0.0,5600,Uncategorized
+NCOOU,Southern Cross Acquisition I Corp. Units,10.17,0.0,1180,Finance
+NCOOR,Southern Cross Acquisition I Corp. Rights,0.1601,0.0,50,Finance
+HTD,John Hancock Tax Advantaged Dividend Income Fund Common Shares of Beneficial Interest,22.31,0.0,84745,Finance
+AWP,abrdn Global Premier Properties Fund Common Shares of Beneficial Interest,10.05,0.0,76525,Finance
+AWF,Alliancebernstein Global High Income Fund,9.28,0.0,1026878,Finance
+AGD,abrdn Global Dynamic Dividend Fund Common Shares of Beneficial Interest,10.46,0.0,124109,Finance
+PMTRU,Perimeter Acquisition Corp. I Unit,10.6,0.0,2057,Finance
+PMTR,Perimeter Acquisition Corp. I Class A Ordinary Shares,10.51,0.0,282,Finance
+PML,Pimco Municipal Income Fund II Common Shares of Beneficial Interest,6.485,0.0,1377826,Finance
+AESPU,Aeon Acquisition I Corp. Units,10.29,0.0,100,Uncategorized
+AESPR,Aeon Acquisition I Corp. Rights,0.1601,0.0,1427,Finance
+AESP,Aeon Acquisition I Corp. Class A Ordinary Shares,10.09,0.0,3924,Finance
+TMUSZ,T-Mobile US Inc. 5.500% Senior Notes due March 2070,17.81,0.0,97728,Telecommunications
+TMUSL,T-Mobile US Inc. 6.250% Senior Notes due 2069,20.59,0.0,64618,Telecommunications
+TMUSI,T-Mobile US Inc. 5.500% Senior Notes due June 2070,17.81,0.0,95377,Telecommunications
+TMTSW,Spartacus Acquisition Corp. II Warrants,0.2801,0.0,2364,Uncategorized
+TMTSU,Spartacus Acquisition Corp. II Unit,10.16,0.0,4654,Finance
+CLM,Cornerstone Strategic Investment Fund Inc. Common Shares,5.21,0.0,1874419,Finance
+TMTS,Spartacus Acquisition Corp. II Class A Ordinary Shares,10.0553,0.0,1331,Uncategorized
+KEYYU,Keystone Acquisition Corp. Unit,10.12,0.0,142,Finance
+EURKR,Eureka Acquisition Corp Right,0.2747,0.0,913,Consumer Discretionary
+EURK,Eureka Acquisition Corp Class A Ordinary Share,11.58,0.0,2981,Uncategorized
+ETY,Eaton Vance Tax-Managed Diversified Equity Income Fund Common Shares of Beneficial Interest,12.8,0.0,514521,Finance
+JTTT,JATT III Acquisition Corp Ordinary Shares,10.4,0.0,1426,Finance
+CIMP,Chimera Investment Corporation 8.875% Senior Notes due 2030,23.07,0.0,10696,Real Estate
+CIMO,Chimera Investment Corporation 9.250% Senior Notes due 2029,23.88,0.0,8748,Real Estate
+CIK,UBS Asset Management Income Fund Inc. Common Stock,2.265,0.0,131437,Finance
+AFB,AllianceBernstein National Municipal Income Fund Inc,9.39,0.0,447673,Finance
+AESPW,Aeon Acquisition I Corp. Warrants,0.055,0.0,395,Finance
+MUZEW,Muzero Acquisition Corp Warrant,0.1875,0.0,91011,Finance
+GECCH,Great Elm Capital Corp. 8.125% Notes Due 2029,24.8301,0.0,3322,Uncategorized
+FPF,First Trust Intermediate Duration Preferred & Income Fund Common Shares of Beneficial Interest,15.2001,0.0,483605,Finance
+GPACW,General Purpose Acquisition Corp. Warrant,0.199,0.0,79100,Industrials
+PNI,Pimco New York Municipal Income Fund II Common Shares of Beneficial Interest,6.22,0.0,159826,Finance
+TLNCW,Talon Capital Corp. Warrants,0.25,0.0,3000,Uncategorized
+KEYY,Keystone Acquisition Corp. Class A Ordinary Shares,9.97,0.0,1697,Finance
+KCHVU,Kochav Defense Acquisition Corp. Units,10.8,0.0,180,Uncategorized
+HVMCW,Highview Merger Corp. Warrants,0.16,0.0,25305,Uncategorized
+HVMCU,Highview Merger Corp. Units,10.4,0.0,105,Finance
+HVMC,Highview Merger Corp. Class A Ordinary Share,10.37,0.0,76013,Uncategorized
 TLACW,Three Lions Acquisition Corp. Warrants,0.151,0.0,16286,Uncategorized
 TLACU,Three Lions Acquisition Corp. Units,10.97,0.0,1920,Uncategorized
 TLAC,Three Lions Acquisition Corp. Ordinary Shares,9.88,0.0,1140,Uncategorized
@@ -4950,183 +4990,140 @@ THW,abrdn World Healthcare Fund Shares of Beneficial Interest,12.34,0.0,142557,F
 THQ,abrdn Healthcare Opportunities Fund Shares of Beneficial Interest,17.66,0.0,111182,Finance
 THEOU,BOA Acquisition Corp. II Units,10.22,0.0,155,Finance
 THEOR,BOA Acquisition Corp. II Rights,0.25,0.0,103,Finance
-CIK,UBS Asset Management Income Fund Inc. Common Stock,2.265,0.0,131437,Finance
-KRAQW,KRAKacquisition Corp Warrants,0.28,0.0,2500,Uncategorized
-KRAQU,KRAKacquisition Corp Unit,10.25,0.0,513,Uncategorized
-KRAQ,KRAKacquisition Corp Class A Ordinary Shares,10.06,0.0,427,Uncategorized
-KKRT,KKR & Co. Inc. 6.875% Subordinated Notes due 2065,20.67,0.0,143366,Finance
-KIO,KKR Income Opportunities Fund Common Shares,9.72,0.0,440343,Finance
-CLM,Cornerstone Strategic Investment Fund Inc. Common Shares,5.21,0.0,1874419,Finance
-CIMP,Chimera Investment Corporation 8.875% Senior Notes due 2030,23.07,0.0,10696,Real Estate
-CIMO,Chimera Investment Corporation 9.250% Senior Notes due 2029,23.88,0.0,8748,Real Estate
-THEO,BOA Acquisition Corp. II Class A Ordinary Shares,9.98,0.0,216,Finance
-LDP,Cohen & Steers Limited Duration Preferred and Income Fund Inc.,18.57,0.0,147514,Finance
-AOMN,Angel Oak Mortgage REIT Inc. 9.500% Senior Notes due 2029,23.23,0.0,2336,Finance
-AOMD,Angel Oak Mortgage REIT Inc. 9.750% Senior Notes due 2030,21.89,0.0,10469,Finance
-AOMC,American Ocean Minerals Corporation Common Stock,12.4001,0.0,34988,Uncategorized
-AOD,abrdn Total Dynamic Dividend Fund Common Shares of Beneficial Interest,9.31,0.0,466048,Finance
-TBCVW,Thunder Bridge Capital Partners V Ltd. Warrants,0.2,0.0,5000,Finance
-TBCVU,Thunder Bridge Capital Partners V Ltd. Units,9.79,0.0,1,Finance
-APAC,StoneBridge Acquisition II Corporation Class A Ordinary Shares,10.34,0.0,238,Finance
-TAVIU,Tavia Acquisition Corp. Unit,11.7,0.0,1,Finance
-TAVIR,Tavia Acquisition Corp. Right,0.08,0.0,78072,Finance
-TAVI,Tavia Acquisition Corp. Ordinary Shares,10.89,0.0,1239,Finance
-LKSPU,Lake Superior Acquisition Corp. Units,10.51,0.0,397,Uncategorized
-LKSPR,Lake Superior Acquisition Corp. Rights,1.1,0.0,16300,Uncategorized
-LKSP,Lake Superior Acquisition Corp. Class A Ordinary Shares,10.36,0.0,237097,Uncategorized
-CICB,CION Investment Corporation 7.50% Notes due 2029,24.85,0.0,4538,Finance
-CHY,Calamos Convertible and High Income Fund Common Stock,10.235,0.0,325418,Finance
-TBCV,Thunder Bridge Capital Partners V Ltd. Class A Ordinary Shares,9.81,0.0,9272,Finance
-LCCCU,Lakeshore Acquisition III Corp. Unit,11.22,0.0,324,Finance
-LCCCR,Lakeshore Acquisition III Corp. Rights,0.1184,0.0,204,Finance
-LCCC,Lakeshore Acquisition III Corp. Ordinary Shares,10.75,0.0,4306,Finance
-LATAW,Galata Acquisition Corp. II Warrant,0.17,0.0,1500,Finance
-LATAU,Galata Acquisition Corp. II Units,10.405,0.0,595,Uncategorized
-LATA,Galata Acquisition Corp. II Class A Ordinary Shares,10.28,0.0,3814,Finance
-CHPGU,ChampionsGate Acquisition Corporation Unit,10.66,0.0,173,Uncategorized
-LEDR,Leader's Advantage Acquisition Corp. Class A Ordinary Shares,9.9,0.0,50809,Uncategorized
-CHPG,ChampionsGate Acquisition Corporation Class A Ordinary Share,10.6,0.0,4328,Uncategorized
-CHI,Calamos Convertible Opportunities and Income Fund Common Stock,9.65,0.0,400945,Finance
-LGI,Lazard Global Total Return and Income Fund Common Stock,15.79,0.0,58476,Uncategorized
-LFACW,Leapfrog Acquisition Corporation Warrants,0.2,0.0,701,Finance
-LFACU,Leapfrog Acquisition Corporation Units,10.25,0.0,534,Uncategorized
-LFAC,Leapfrog Acquisition Corporation Class A Ordinary Shares,10.12,0.0,11311,Finance
-LEDRW,Leader's Advantage Acquisition Corp. Warrants,0.14,0.0,98113,Finance
-LEDRU,Leader's Advantage Acquisition Corp. Units,9.95,0.0,1640,Finance
-CHPGR,ChampionsGate Acquisition Corporation Rights,0.1001,0.0,120720,Uncategorized
-BUI,BlackRock Utility Infrastructure & Power Opportunities Trust,23.595,0.0,98682,Finance
-MUZE,Muzero Acquisition Corp Class A Ordinary Shares,10.07,0.0,28771,Finance
-MUZEU,Muzero Acquisition Corp Unit,10.11,0.0,2690,Finance
-MUZEW,Muzero Acquisition Corp Warrant,0.1875,0.0,91011,Finance
-MXE,Mexico Equity and Income Fund Inc. (The) Common Stock,12.39,0.0,49230,Finance
-MXF,Mexico Fund Inc. (The) Common Stock,19.87,0.0,32867,Finance
-MYN,Blackrock MuniYield New York Quality Fund Inc.Common Stock,8.55,0.0,911946,Finance
-MYX,Maywood Acquisition Corp. 2 Class A Ordinary Share,10.1,0.0,4033,Finance
-MYXXR,Maywood Acquisition Corp. 2 Rights,0.18,0.0,100,Finance
-MYXXU,Maywood Acquisition Corp. 2 Units,10.28,0.0,973,Finance
-MYXXW,Maywood Acquisition Corp. 2 Warrants,0.055,0.0,7482,Finance
-CAES,Cantor Equity Partners VII Inc. Class A Ordinary Shares,10.05,0.0,31399,Finance
-CAF,Morgan Stanley China A Share Fund Inc. Common Stock,16.0322,0.0,10301,Finance
-CAII,Collective Acquisition Corp. II Class A Ordinary Shares,10.085,0.0,10531,Finance
-CAIIU,Collective Acquisition Corp. II Units,10.26,0.0,2402,Finance
-MCGA,Yorkville Acquisition Corp. Class A Ordinary Share,10.46,0.0,157811,Utilities
+TLNCU,Talon Capital Corp. Units,10.39,0.0,360,Finance
+PMTRW,Perimeter Acquisition Corp. I Warrant,0.2203,0.0,3454,Finance
+BACCR,Blue Acquisition Corp. Right ,0.05,0.0,94468,Finance
+BACC,Blue Acquisition Corp. Class A Ordinary Shares,10.51,0.0,12945,Finance
+GPATU,GP-Act III Acquisition Corp. Units,11.55,0.0,686,Uncategorized
+GPAT,GP-Act III Acquisition Corp. Class A Ordinary Share,11.4499,0.0,161,Uncategorized
+NOEMR,CO2 Energy Transition Corp. Right,0.08,0.0,100,Uncategorized
+NOEM,CO2 Energy Transition Corp. Common Stock,10.5804,0.0,2819,Uncategorized
+NNY,Nuveen New York Municipal Income Fund Common Stock,7.52,0.0,65217,Finance
+ARCLW,ARC Group Acquisition I Corp Warrants,0.0553,0.0,1576,Finance
+ARCLU,ARC Group Acquisition I Corp Unit,10.3,0.0,18,Finance
+ARCLR,ARC Group Acquisition I Corp Right,0.135,0.0,25212,Finance
 ARCL,ARC Group Acquisition I Corp Class A Ordinary Shares,10.07,0.0,973,Finance
 ARCIW,Archimedes Tech SPAC Partners III Co. Warrant,0.33,0.0,34360,Uncategorized
 ARCIU,Archimedes Tech SPAC Partners III Co. Units,10.16,0.0,20204,Finance
 ARCI,Archimedes Tech SPAC Partners III Co. Ordinary Share,10.1,0.0,347,Uncategorized
-SOCA,Solarius Capital Acquisition Corp. Class A Ordinary Share,10.47,0.0,523,Uncategorized
-MRCOW,Mercator Acquisition Corp. Warrant,0.17,0.0,25000,Finance
-MRCOU,Mercator Acquisition Corp. Units,10.11,0.0,1635,Finance
-CAIIW,Collective Acquisition Corp. II Warrants,0.1604,0.0,100,Finance
-MPA,Blackrock MuniYield Pennsylvania Quality Fund Common Stock,9.72,0.0,392110,Finance
-MTAKW,Market Technology Acquisition Corp Warrants,0.16,0.0,38270,Uncategorized
-MTAKU,Market Technology Acquisition Corp Unit,9.96,0.0,504,Finance
-MTAK,Market Technology Acquisition Corp Class A Ordinary Shares,9.92,0.0,3906,Uncategorized
-MSDL,Morgan Stanley Direct Lending Fund Common Stock,12.225,0.0,924974,Uncategorized
-MSD,Morgan Stanley Emerging Markets Debt Fund Inc. Common Stock,6.52,0.0,267884,Finance
-CAPNR,Cayson Acquisition Corp Right,0.084,0.0,11509,Finance
-CAPN,Cayson Acquisition Corp Ordinary shares,11.4,0.0,20747,Uncategorized
-MRCO,Mercator Acquisition Corp. Class A Ordinary Shares,9.92,0.0,1506,Finance
-NOEM,CO2 Energy Transition Corp. Common Stock,10.5804,0.0,2819,Uncategorized
-NOEMR,CO2 Energy Transition Corp. Right,0.08,0.0,100,Uncategorized
-NOEMU,CO2 Energy Transition Corp. Unit,10.71,0.0,902,Uncategorized
-NOEMW,CO2 Energy Transition Corp. Warrant,0.0399,0.0,100,Uncategorized
-SHOT,RMG ML Sports Holdings Class A Ordinary Shares,9.95,0.0,115,Uncategorized
-SHOTR,RMG ML Sports Holdings Rights,0.0725,0.0,100000,Uncategorized
-SHOTU,RMG ML Sports Holdings Unit,9.97,0.0,1145,Uncategorized
-NEWTH,NewtekOne Inc. 8.625% Fixed Rate Senior Notes due 2029,24.41,0.0,6730,Finance
-NEWTO,NewtekOne Inc. 8.50% Fixed Rate Senior Notes due 2031,24.43,0.0,504,Finance
-NFJ,Virtus Dividend Interest & Premium Strategy Fund Common Shares of Beneficial Interest,13.25,0.0,192768,Finance
-NHIV,NewHold Investment Corp IV Class A Ordinary Shares,9.94,0.0,1026,Finance
-NHIVU,NewHold Investment Corp IV Units,10.17,0.0,2203,Finance
-NHIVW,NewHold Investment Corp IV Warrants,0.38,0.0,1639,Finance
-NHS,Neuberger High Yield Strategies Fund Inc. Common Stock,5.3,0.0,184789,Finance
-NIM,Nuveen Select Maturities Municipal Fund Common Stock,8.585,0.0,154595,Finance
-BTT,BlackRock Municipal 2030 Target Term Trust,21.85,0.0,248552,Finance
+BACCU,Blue Acquisition Corp. Unit,10.69,0.0,157,Finance
+CRANU,Crane Harbor Acquisition Corp. II Units,10.49,0.0,654,Uncategorized
+CRANR,Crane Harbor Acquisition Corp. II Rights,0.11,0.0,1162,Finance
+CRAN,Crane Harbor Acquisition Corp. II Class A Ordinary Shares,10.17,0.0,77061,Finance
+KRAQU,KRAKacquisition Corp Unit,10.25,0.0,513,Uncategorized
+GSHRW,Gesher Acquisition Corp. II Warrants,0.14,0.0,172500,Finance
+GSHRU,Gesher Acquisition Corp. II Units,10.7,0.0,438,Finance
+RACV,Research Alliance Corporation V Ordinary Shares,10.35,0.0,6122,Uncategorized
+RACD,Research Alliance Corporation IV Class A Ordinary Shares,10.64,0.0,4383,Uncategorized
+RACC,Research Alliance Corporation III Class A Ordinary Shares,9.56,0.0,11825,Finance
+RA,Brookfield Real Assets Income Fund Inc. Common Stock,11.5,0.0,446233,Finance
+QUMSU,Quantumsphere Acquisition Corp. Units,10.5,0.0,10,Uncategorized
+QUMSR,Quantumsphere Acquisition Corp. Rights,0.1,0.0,49394,Uncategorized
+QUMS,Quantumsphere Acquisition Corp. Ordinary Shares,10.46,0.0,3641,Uncategorized
+PTORW,Praetorian Acquisition Corp. Warrant,0.19,0.0,193674,Finance
+BCCQW,Bleichroeder Acquisition Corp. III Warrant,0.5003,0.0,100,Finance
+BCCQU,Bleichroeder Acquisition Corp. III Units,10.19,0.0,225,Finance
+BCCQ,Bleichroeder Acquisition Corp. III Class A Ordinary Shares,10.06,0.0,132297,Finance
+NEA,Nuveen AMT-Free Municipal Income Fund Common Shares of Beneficial Interest,9.4801,0.0,3556759,Finance
+RCG,RENN Fund Inc Common Stock,2.5587,0.0,225,Finance
+SVAQW,Silicon Valley Acquisition Corp. Warrants,0.55,0.0,18794,Finance
+SVAQU,Silicon Valley Acquisition Corp. Units,10.55,0.0,3339,Finance
+SVAQ,Silicon Valley Acquisition Corp. Class A Ordinary Shares,10.3,0.0,599390,Finance
+HPS,John Hancock Preferred Income Fund III Preferred Income Fund III,11.13,0.0,94726,Finance
+HPI,John Hancock Preferred Income Fund Common Shares of Beneficial Interest,12.28,0.0,171203,Finance
+HPF,John Hancock Pfd Income Fund II Pfd Income Fund II,12.36,0.0,108944,Finance
+EDF,Virtus Stone Harbor Emerging Markets Income Fund Common Shares of Beneficial Interest,4.07,0.0,164498,Finance
+EDD,Morgan Stanley Emerging Markets Domestic Debt Fund Inc. Common Stock,4.9301,0.0,302013,Finance
+ECF,Ellsworth Growth and Income Fund Ltd.,10.22,0.0,36518,Finance
+KRAQ,KRAKacquisition Corp Class A Ordinary Shares,10.06,0.0,427,Uncategorized
+SSEAU,Starry Sea Acquisition Corp Unit,10.55,0.0,478,Finance
+SSEAR,Starry Sea Acquisition Corp Rights,0.0714,0.0,1817,Finance
+SSEA,Starry Sea Acquisition Corp	Ordinary Shares,10.54,0.0,125,Finance
+NML,Neuberger Energy Infrastructure and Income Fund Inc. Common Stock,9.81,0.0,62848,Finance
+NMI,Nuveen Municipal High Income Fund Inc. Common Stock,8.56,0.0,99289,Finance
+NMAI,Nuveen Multi-Asset Income Fund Common Shares of Beneficial Interest,12.22,0.0,89063,Finance
+LPBBU,Launch Two Acquisition Corp. Unit,10.9,0.0,149,Finance
+LPBB,Launch Two Acquisition Corp. Class A Ordinary Shares,10.86,0.0,73,Uncategorized
+RDAGW,Republic Digital Acquisition Company Warrants,0.14,0.0,400,Finance
+RDAGU,Republic Digital Acquisition Company Unit,10.6,0.0,1239,Finance
+RDAG,Republic Digital Acquisition Company Class A Ordinary Shares,10.54,0.0,13455,Finance
+RCS,PIMCO Strategic Income Fund Inc.,4.8,0.0,207721,Finance
+EAD,Allspring Income Opportunities Fund Common Shares,5.845,0.0,712034,Finance
+CRAQ,Cal Redwood Acquisition Corp. Class A Ordinary Shares,10.51,0.0,254,Finance
+DYORU,Insight Digital Partners II Units,10.21,0.0,20189,Finance
+DYOR,Insight Digital Partners II Class A Ordinary Shares,10.23,0.0,3718,Finance
+RCD,Ready Capital Corporation 9.00% Senior Notes due 2029,16.76,0.0,53270,Real Estate
+RANGU,Range Capital Acquisition Corp. Units,11.0,0.0,450,Finance
+RANGR,Range Capital Acquisition Corp. Rights,0.16,0.0,310,Finance
+RANG,Range Capital Acquisition Corp. Ordinary Shares,10.98,0.0,325,Finance
+GSRVU,GSR V Acquisition Corp. Units,10.12,0.0,501,Finance
+GSRVR,GSR V Acquisition Corp. Rights,1.25,0.0,50072,Finance
+GSRV,GSR V Acquisition Corp. Class A ordinary shares,9.97,0.0,6209,Finance
+GSRFU,GSR IV Acquisition Corp. Units,10.5,0.0,339,Uncategorized
+GSRFR,GSR IV Acquisition Corp. Rights,1.19,0.0,1040,Uncategorized
+GSRF,GSR IV Acquisition Corp. Class A ordinary share,10.35,0.0,1026,Uncategorized
+STEW,SRH Total Return Fund Inc. Common Stock,18.08,0.0,36962,Finance
+CRAQR,Cal Redwood Acquisition Corp. Right,0.06,0.0,33837,Finance
+DYORW,Insight Digital Partners II Warrants,0.16,0.0,1500,Finance
+GTEN,Gores Holdings X Inc. Class A ordinary shares,10.51,0.0,3204,Uncategorized
+PTY,Pimco Corporate & Income Opportunity Fund,10.255,0.0,1457663,Finance
+SZZLU,Sizzle Acquisition Corp. II Unit,10.93,0.0,152,Finance
+SZZLR,Sizzle Acquisition Corp. II Right,0.115,0.0,222150,Finance
+SZZL,Sizzle Acquisition Corp. II Class A ordinary shares,10.59,0.0,56289,Finance
+SWZ,Total Return Securities Fund Common Stock,5.655,0.0,11701,Finance
 NBH,Neuberger Municipal Fund Inc. Common Stock,8.86,0.0,198393,Finance
 NBB,Nuveen Taxable Municipal Income Fund Common Shares of Beneficial Interest,13.94,0.0,248453,Finance
 NAZ,Nuveen Arizona Quality Municipal Income Fund Common Stock,10.1101,0.0,53121,Finance
-NAD,Nuveen Municipal Income Fund Shares of Beneficial Interest,9.85,0.0,2234638,Finance
-NAC,Nuveen California Quality Municipal Income Fund,9.36,0.0,2002458,Finance
-ASGI,abrdn Global Infrastructure Income Fund Common Shares of Beneficial Interest,19.5,0.0,148515,Finance
-ASG,Liberty All-Star Growth Fund Inc.,4.535,0.0,421144,Finance
-BWG,BrandywineGLOBAL Global Income Opportunities Fund Inc.,6.42,0.0,158288,Finance
-SIMA,SIM Acquisition Corp. I Class A Ordinary Shares,10.9,0.0,450,Miscellaneous
-NEA,Nuveen AMT-Free Municipal Income Fund Common Shares of Beneficial Interest,9.4801,0.0,3556759,Finance
-NCOOW,Southern Cross Acquisition I Corp. Warrants,0.0201,0.0,5600,Uncategorized
-NCOOU,Southern Cross Acquisition I Corp. Units,10.17,0.0,1180,Finance
-NCOOR,Southern Cross Acquisition I Corp. Rights,0.1601,0.0,50,Finance
+TBCVW,Thunder Bridge Capital Partners V Ltd. Warrants,0.2,0.0,5000,Finance
+TBCVU,Thunder Bridge Capital Partners V Ltd. Units,9.79,0.0,1,Finance
+TBCV,Thunder Bridge Capital Partners V Ltd. Class A Ordinary Shares,9.81,0.0,9272,Finance
+ATLQW,JAB Acquisition Corp I Warrants,0.0239,0.0,105193,Finance
+ECCU,Eagle Point Credit Company 7.75% Notes due 2030,25.455,0.0,2273,Uncategorized
+ATLQR,JAB Acquisition Corp I Rights,0.13,0.0,34,Finance
+ATLQ,JAB Acquisition Corp I Class A Ordinary Shares,10.1,0.0,111,Finance
+KKRT,KKR & Co. Inc. 6.875% Subordinated Notes due 2065,20.67,0.0,143366,Finance
+TAVIU,Tavia Acquisition Corp. Unit,11.7,0.0,1,Finance
+TAVIR,Tavia Acquisition Corp. Right,0.08,0.0,78072,Finance
+TAVI,Tavia Acquisition Corp. Ordinary Shares,10.89,0.0,1239,Finance
+TACOW,Berto Acquisition Corp. Warrant,0.245,0.0,47272,Finance
+TACOU,Berto Acquisition Corp. Unit,10.65,0.0,11436,Finance
 NCO,Southern Cross Acquisition I Corp. Ordinary Shares,10.02,0.0,234,Uncategorized
 NCA,Nuveen California Municipal Income Fund Common Stock,7.88,0.0,377863,Finance
 NBXG,Neuberger Next Generation Connectivity Fund Inc. Common Stock,13.52,0.0,152189,Finance
-SIMAW,SIM Acquisition Corp. I Warrant,0.0951,0.0,5533,Finance
-CCD,Calamos Dynamic Convertible & Income Fund Common Stock,19.6,0.0,71097,Finance
-CCII,Cohen Circle Acquisition Corp. II Class A Ordinary Shares,10.38,0.0,19554,Uncategorized
-CCIIU,Cohen Circle Acquisition Corp. II Unit,10.5,0.0,100,Uncategorized
-CCIIW,Cohen Circle Acquisition Corp. II Warrant,0.36,0.0,30544,Uncategorized
-MHF,Western Asset Municipal High Income Fund Inc. Common Stock,5.91,0.0,241042,Finance
-MIAC,Meridian3 Industrials Acquisition Corp Class A Ordinary Shares,9.84,0.0,433,Uncategorized
-MIACU,Meridian3 Industrials Acquisition Corp Units,9.93,0.0,3,Uncategorized
-MIACW,Meridian3 Industrials Acquisition Corp Warrant,0.21,0.0,37500,Uncategorized
-SPXX,Nuveen S&P 500 Dynamic Overwrite Fund,17.1,0.0,336798,Finance
-SRJN,Spire Inc. 6.375% Junior Subordinated Notes due 2086,19.3901,0.0,62866,Utilities
-SRV,NXG Cushing Midstream Energy Fund Common Shares of Beneficial Interest,33.3,0.0,59371,Finance
-SSAC,SPACSphere Acquisition Corp. Class A Ordinary Shares,10.22,0.0,8008,Finance
-SSACR,SPACSphere Acquisition Corp. Rights,0.15,0.0,1212,Finance
-SSACU,SPACSphere Acquisition Corp. Unit,10.35,0.0,432,Finance
-MEGI,NYLIM CBRE Global Infrastructure Megatrends Term Fund Common Shares,14.01,0.0,122362,Finance
-ARCLR,ARC Group Acquisition I Corp Right,0.135,0.0,25212,Finance
-MCAHU,Mountain Crest Acquisition 6 Corp. Units,10.25,0.0,4,Finance
-MCAHR,Mountain Crest Acquisition 6 Corp. Rights,0.19,0.0,300,Finance
-MCAH,Mountain Crest Acquisition 6 Corp. Ordinary Shares,10.16,0.0,107,Finance
-MBVIW,M3-Brigade Acquisition VI Corp. Warrant,0.1306,0.0,23668,Uncategorized
-CEPF,Cantor Equity Partners IV Inc. Class A Ordinary Shares,10.36,0.0,58228,Finance
-CEE,The Central and Eastern Europe Fund Inc. (The) Common Stock,17.57,0.0,28151,Finance
-CCAQW,Collective Acquisition Corp. Warrants,0.13,0.0,10001,Finance
-MESH,Meshflow Acquisition Corp. Class A Ordinary Shares,10.19,0.0,65374,Uncategorized
-CCAQ,Collective Acquisition Corp. Class A Ordinary Shares,10.68,0.0,28407,Finance
-MEVOW,M Evo Global Acquisition Corp II Warrants,0.17,0.0,13743,Finance
-MEVOU,M Evo Global Acquisition Corp II Units,10.155,0.0,2310,Finance
-MEVO,M Evo Global Acquisition Corp II Class A Ordinary Shares,10.08,0.0,5317,Finance
-METCZ,Ramaco Resources Inc. 8.375% Senior Notes due 2029,24.7,0.0,2145,Energy
-METCI,Ramaco Resources Inc. 8.250% Senior Notes due 2030,24.79,0.0,2516,Energy
-MESHW,Meshflow Acquisition Corp. Warrants,0.06,0.0,166666,Uncategorized
-MESHU,Meshflow Acquisition Corp. Units,10.35,0.0,1,Uncategorized
-CCAQU,Collective Acquisition Corp. Units,10.59,0.0,100,Finance
-MLCIL,Mount Logan Capital Inc. 8.00% Notes Due 2031,21.501,0.0,806,Finance
-MLAAW,Mountain Lake Acquisition Corp. II Warrants,0.14,0.0,2841,Finance
-MLAAU,Mountain Lake Acquisition Corp. II Units,10.13,0.0,515,Finance
-MLAA,Mountain Lake Acquisition Corp. II Class A Ordinary Shares,10.1,0.0,95062,Finance
-MKLYU,McKinley Acquisition Corporation Units,10.55,0.0,200,Finance
-MKLYR,McKinley Acquisition Corporation Rights,0.2,0.0,17188,Finance
-MKLY,McKinley Acquisition Corporation Class A Ordinary Shares,10.35,0.0,3434,Finance
-CCCTW,Columbus Circle Capital Corp III Warrants,0.3,0.0,2482,Uncategorized
-CATLR,Catalyst Acquisition Corp. Rights,0.08,0.0,67870,Finance
-CATL, Catalyst Acquisition Corp. Class A Ordinary Share,9.82,0.0,1174,Finance
-CAQUW,Cambridge Acquisition Corp. Warrants,0.22,0.0,300,Uncategorized
-CAQUU,Cambridge Acquisition Corp. Unit,10.8,0.0,710,Uncategorized
-CAQ,Cambridge Acquisition Corp. Class A Ordinary Shares,10.1,0.0,217,Uncategorized
-CAPNU,Cayson Acquisition Corp Unit,11.46,0.0,300,Uncategorized
-ARCLW,ARC Group Acquisition I Corp Warrants,0.0553,0.0,1576,Finance
-ARCLU,ARC Group Acquisition I Corp Unit,10.3,0.0,18,Finance
-CATLU,Catalyst Acquisition Corp. Units,9.91,0.0,42,Finance
-CCCTU,Columbus Circle Capital Corp III Units,9.96,0.0,358,Uncategorized
-CCCT,Columbus Circle Capital Corp III Class A Ordinary Shares,9.86,0.0,4211,Uncategorized
-SPEGU,Silver Pegasus Acquisition Corp Unit,10.75,0.0,1305,Finance
-SPEGR,Silver Pegasus Acquisition Corp Rights.,0.06,0.0,100,Finance
-SPEG,Silver Pegasus Acquisition Corp Class A Ordinary Shares,10.52,0.0,146831,Finance
-SPE,Special Opportunities Fund Inc Common Stock,11.605,0.0,17067,Finance
-SORNW,Soren Acquisition Corp. Warrant,0.1853,0.0,1964,Finance
-MMD,NYLIM MacKay DefinedTerm Muni Opportunities Fund Common Shares,13.52,0.0,325044,Finance
-SORN,Soren Acquisition Corp. Class A Ordinary Shares,10.1,0.0,235741,Finance
-SOJF,Southern Company (The) Series 2025A 6.50% Junior Subordinated Notes due March 15 2085,22.41,0.0,170518,Utilities
-SOCAW,Solarius Capital Acquisition Corp. Warrant,0.0211,0.0,210,Uncategorized
-SOCAU,Solarius Capital Acquisition Corp. Units,10.5,0.0,512,Finance
-ARTCW,Art Technology Acquisition Corp. Warrants,0.2502,0.0,10000,Uncategorized
-ARTCU,Art Technology Acquisition Corp. Units,10.125,0.0,48,Uncategorized
-ARTC,Art Technology Acquisition Corp. Class A Ordinary Shares,10.03,0.0,1758,Finance
-MMU,Western Asset Managed Municipals Fund Inc. Common Stock,8.73,0.0,1505070,Finance
-SORNU,Soren Acquisition Corp. Unit,10.13,0.0,1598,Finance
+FVAV,Fortress Value Acquisition Corp. V Class A Ordinary Shares,10.09,0.0,7929,Uncategorized
+GPATW,GP-Act III Acquisition Corp. Warrants,0.0981,0.0,5694,Uncategorized
+GSHR,Gesher Acquisition Corp. II Class A Ordinary Shares,10.67,0.0,79464,Uncategorized
+ATLQU,JAB Acquisition Corp I Unit,10.23,0.0,1246,Finance
+QSEAU,Quartzsea Acquisition Corporation Units,11.5,0.0,500,Finance
+QSEAR,Quartzsea Acquisition Corporation Rights,0.2451,0.0,8500,Finance
+QSEA,Quartzsea Acquisition Corporation Ordinary Shares,10.81,0.0,2662,Finance
+STK,Columbia Seligman Premium Technology Growth Fund Inc,47.6,0.0,47968,Finance
+KRAQW,KRAKacquisition Corp Warrants,0.28,0.0,2500,Uncategorized
+SVIVW,Spring Valley Acquisition Corp. IV Warrants,0.3295,0.0,24569,Finance
+SVIVU,Spring Valley Acquisition Corp. IV Units,10.25,0.0,645,Finance
+SVIV,Spring Valley Acquisition Corp. IV Class A Ordinary Shares,10.12,0.0,2977,Finance
+SVCCW,Stellar V Capital Corp. Warrant,0.2394,0.0,18419,Finance
+QADRW,QDRO Acquisition Corp. Warrant,0.15,0.0,2248,Finance
+QADRU,QDRO Acquisition Corp. Units,10.13,0.0,3510,Finance
+QADR,QDRO Acquisition Corp. Class A Ordinary Shares,10.12,0.0,740,Finance
+EGHAR,EGH Acquisition Corp. Rights,0.1399,0.0,90117,Finance
+EGHA,EGH Acquisition Corp. Class A Ordinary Shares,10.52,0.0,1742,Finance
+GTENU,Gores Holdings X Inc. Units,10.5995,0.0,2390,Uncategorized
+EEA,The European Equity Fund Inc. Common Stock,9.7323,0.0,5556,Finance
+AMAN,Amanat Acquisition Corp Class A Ordinary Shares,10.1,0.0,13349,Finance
+PYT,PPlus Tr GSC-2 Tr Ctf Fltg Rate,22.4801,0.0,339,Finance
+PWRL,Powerlaw Corp. Common Stock,9.825,0.0,122424,Uncategorized
+SVCCU,Stellar V Capital Corp. Unit,10.81,0.0,104,Finance
+SVCC,Stellar V Capital Corp. Class A Ordinary Shares,10.64,0.0,964,Uncategorized
+TACHW,Titan Acquisition Corp. Warrants,0.2,0.0,7100,Finance
+TACHU,Titan Acquisition Corp. Units,10.79,0.0,100,Finance
+TACH,Titan Acquisition Corp. Class A Ordinary Shares,10.63,0.0,6564,Finance
+GRF,Eagle Capital Growth Fund Inc. Common Stock,9.85,0.0,9696,Finance
+LWACW,LightWave Acquisition Corp. Warrants,0.12,0.0,6,Finance
+LWACU,LightWave Acquisition Corp. Units,10.45,0.0,518,Finance
+LWAC,LightWave Acquisition Corp. Class A Ordinary Shares,10.44,0.0,200606,Finance
+GTENW,Gores Holdings X Inc. Warrants,0.4,0.0,104590,Uncategorized
+EFR,Eaton Vance Senior Floating-Rate Fund Common Shares of Beneficial Interest,10.22,0.0,191045,Finance
 ABR^D,Arbor Realty Trust 6.375% Series D Cumulative Redeemable Preferred Stock Liquidation Preference $25.00 per Share,5.1,,28740,Uncategorized
 ABR^E,Arbor Realty Trust 6.25% Series E Cumulative Redeemable Preferred Stock,4.96,,63615,Uncategorized
 ABR^F,Arbor Realty Trust 6.25% Series F Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock Liquidation Preference $25.00 per share,6.6,,52963,Uncategorized
@@ -5276,7 +5273,6 @@ HEI/A,Heico Corporation,257.67,,293902,Uncategorized
 HFRO^A,Highland Opportunities and Income Fund 5.375% Series A Cumulative Preferred Shares,13.85,,40098,Uncategorized
 HFRO^B,Highland Opportunities and Income Fund 5.375% Series B Cumulative Preferred Shares,13.76,,31166,Uncategorized
 HIG^G,The Hartford Insurance Group Inc. Depositary Shares each representing a 1/1000th interest in a share of 6.000% Non-Cumulative Preferred Stock Series G,20.83,,133385,Uncategorized
-HL^B,Hecla Mining Company Preferred Stock,50.622,,416,Uncategorized
 HPE^C,Hewlett Packard Enterprise Company 7.625% Series C Mandatory Convertible Preferred Stock,112.36,,93083,Uncategorized
 HPP^C,Hudson Pacific Properties Inc. 4.750% Series C Cumulative Redeemable Preferred Stock,13.1,,9014,Uncategorized
 HVT/A,Haverty Furniture Companies Inc.,24.0,,3359,Uncategorized

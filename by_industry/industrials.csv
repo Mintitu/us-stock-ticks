@@ -62,7 +62,7 @@ ATI,ATI Inc. Common Stock,199.28,27066747058.0,2817483,Industrials
 DOV,Dover Corporation Common Stock,195.76,26037584807.0,1170687,Industrials
 EXPD,Expeditors International of Washington Inc. Common Stock,200.62,25902182415.0,890184,Industrials
 RL,Ralph Lauren Corporation Common Stock,382.02,22578034872.0,990040,Industrials
-ARXS,Arxis Inc. Class A Common Stock,52.17,22470760636.0,2063242,Industrials
+ARXS,Arxis Inc. Class A Common Stock,52.17,22270106834.0,2063242,Industrials
 RGLD,Royal Gold Inc. Common Stock,261.72,22126962462.0,589277,Industrials
 XYL,Xylem Inc. Common Stock New,96.11,22041347637.0,1874418,Industrials
 SYM,Symbotic Inc. Class A Common Stock,31.9639,21260513899.0,6964350,Industrials
@@ -81,8 +81,8 @@ CF,CF Industries Holdings Inc. Common Stock,115.53,16900295768.0,2316912,Industr
 BALL,Ball Corporation Common Stock,63.975,16652151399.0,2604677,Industrials
 RVTY,Revvity Inc. Common Stock,147.46,16462251107.0,836927,Industrials
 IEX,IDEX Corporation Common Stock,223.535,16419271872.0,644098,Industrials
+RIVN,Rivian Automotive Inc. Class A Common Stock,11.015,16297947329.0,41813034,Industrials
 CHRW,C.H. Robinson Worldwide Inc. Common Stock,139.92,16229246363.0,2606408,Industrials
-RIVN,Rivian Automotive Inc. Class A Common Stock,11.015,16077589148.0,41813034,Industrials
 MAS,Masco Corporation Common Stock,82.63,15928510981.0,2083701,Industrials
 CSL,Carlisle Companies Incorporated Common Stock,401.27,15508145726.0,370240,Industrials
 RBC,RBC Bearings Incorporated Common Stock,484.72,15347151321.0,165454,Industrials
@@ -133,7 +133,7 @@ TKR,Timken Company (The) Common Stock,105.35,7231258660.0,1213774,Industrials
 WLK,Westlake Corporation Common Stock,56.43,7216660306.0,984754,Industrials
 ESI,Element Solutions Inc. Common Stock,29.6491,7192960548.0,3022987,Industrials
 IESC,IES Holdings Inc. Common Stock,178.04,7105920195.0,326286,Industrials
-AVAV,AeroVironment Inc. Common Stock,139.7,7099652069.0,2694980,Industrials
+AVAV,AeroVironment Inc. Common Stock,139.7,7099231153.0,2694980,Industrials
 VFC,V.F. Corporation Common Stock,17.96,7069757554.0,8178094,Industrials
 FSS,Federal Signal Corporation Common Stock,115.06,7020553773.0,472497,Industrials
 SPXC,SPX Technologies Inc. Common Stock,139.54,6991235452.0,527764,Industrials
@@ -377,7 +377,7 @@ ESOA,Energy Services of America Corporation Common Stock,8.205,153098580.0,96580
 INTT,inTest Corporation Common Stock,11.11,142609815.0,80356,Industrials
 SHIM,Shimmick Corporation Common Stock,3.15,134699553.0,37788,Industrials
 RR,Richtech Robotics Inc. Class B Common Stock,0.5747,129366087.0,3672314,Industrials
-SIF,SIFCO Industries Inc. Common Stock,20.12,125833055.0,173074,Industrials
+SIF,SIFCO Industries Inc. Common Stock,20.12,125792815.0,173074,Industrials
 ARQ,Arq Inc. Common Stock,2.8375,125387309.0,296054,Industrials
 ABAT,American Battery Technology Company Common Stock,0.8664,124441518.0,2499916,Industrials
 AP,Ampco-Pittsburgh Corporation Common Stock,6.02,124365392.0,165349,Industrials
@@ -423,8 +423,8 @@ SLND,Southland Holdings Inc. Common Stock,0.6277,34219157.0,42118,Industrials
 CIRC,Circle8 Group Inc. Common Stock,0.2857,33600791.0,2261295,Industrials
 DAIO,Data I/O Corporation Common Stock,2.62,32189857.0,43065,Industrials
 GEOS,Geospace Technologies Corporation Common Stock (Texas),2.405,31111063.0,81498,Industrials
-MIND,MIND Technology Inc. Common Stock (DE),3.22,29266757.0,63369,Industrials
 EYPT,EyePoint Inc. Common Stock,0.247,28104301.0,1781848,Industrials
+MIND,MIND Technology Inc. Common Stock (DE),3.22,27925630.0,63369,Industrials
 WKHS,Workhorse Group Inc. Common Stock,2.5,27321463.0,51795,Industrials
 LNZA,LanzaTech Global Inc. Common Stock,1.9,24869474.0,160670,Industrials
 AIRJW,AirJoule Technologies Corporation Warrant,0.3159,24142938.0,7219,Industrials

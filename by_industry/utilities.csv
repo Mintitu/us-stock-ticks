@@ -70,7 +70,7 @@ SWX,Southwest Gas Holdings Inc. Common Stock (DE),85.62,6207583139.0,1006566,Uti
 CWST,Casella Waste Systems Inc. Class A Common Stock,97.52,6206576825.0,559213,Utilities
 CMSC,CMS Energy Corporation 5.875% Junior Subordinated Notes due 2078,18.895,5655943536.0,45719,Utilities
 CMSD,CMS Energy Corporation 5.875% Junior Subordinated Notes due 2079,18.75,5612539894.0,168627,Utilities
-NJR,NewJersey Resources Corporation Common Stock,54.77,5572221096.0,424960,Utilities
+NJR,NewJersey Resources Corporation Common Stock,54.77,5572771644.0,424960,Utilities
 NFEGP,New Fortress Energy Inc. Series A Mandatorily Convertible Preferred Stock,339.5,5541167923.0,4245,Utilities
 POR,Portland General Electric Co Common Stock,45.27,5391751886.0,1144268,Utilities
 CMSA,CMS Energy Corporation 5.625% Junior Subordinated Notes due 2078,17.995,5386541621.0,53629,Utilities
@@ -138,14 +138,15 @@ CETY,Clean Energy Technologies Inc. Common Stock,0.94,11436140.0,74156,Utilities
 AWX,Avalon Holdings Corporation Common Stock,2.74,10684441.0,7491,Utilities
 RENX,RenX Enterprises Corp. Common Stock,0.8945,3106158.0,158829,Utilities
 SONM,DNA X Inc. Common Stock,1.69,2575034.0,3198,Utilities
+OPTT,Ocean Power Technologies Inc. Common Stock,0.0855,1957950.0,3198022,Utilities
 VIVK,Vivakor Inc. Common Stock,0.8604,1117383.0,320559,Utilities
 HDRNW,Hadron Energy Inc. Warrant,0.0144,1022026.0,324687,Utilities
-OPTT,Ocean Power Technologies Inc. Common Stock,0.0855,925272.0,3198022,Utilities
+MCGA,Yorkville Acquisition Corp. Class A Ordinary Share,10.46,0.0,157811,Utilities
 TVC,Tennessee Valley Authority Common Stock,23.71,0.0,11058,Utilities
 TVE,Tennessee Valley Authority,23.07,0.0,10324,Utilities
-DTK,DTE Energy Company 2025 Series H 6.25% Junior Subordinated Debentures due 2085,20.565,0.0,405847,Utilities
-DUKU,Duke Energy Corporation Corporate Units,51.58,0.0,2987279,Utilities
 XELLL,Xcel Energy Inc. 6.25% Junior Subordinated Notes Series due 2085,20.22,0.0,455606,Utilities
-MCGA,Yorkville Acquisition Corp. Class A Ordinary Share,10.46,0.0,157811,Utilities
-SRJN,Spire Inc. 6.375% Junior Subordinated Notes due 2086,19.3901,0.0,62866,Utilities
+SONN,Southern Company (The) 2026 Series A Corporate Units,51.19,0.0,148598,Utilities
 SOJF,Southern Company (The) Series 2025A 6.50% Junior Subordinated Notes due March 15 2085,22.41,0.0,170518,Utilities
+DUKU,Duke Energy Corporation Corporate Units,51.58,0.0,2987279,Utilities
+SRJN,Spire Inc. 6.375% Junior Subordinated Notes due 2086,19.3901,0.0,62866,Utilities
+DTK,DTE Energy Company 2025 Series H 6.25% Junior Subordinated Debentures due 2085,20.565,0.0,405847,Utilities
