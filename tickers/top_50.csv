@@ -1,51 +1,51 @@
 symbol,name,price,marketCap,volume,industry
-AAPL,Apple Inc. Common Stock,341.39,4961141612980.0,40289251,Technology
-GOOGL,Alphabet Inc. Class A Common Stock,271.9,3342738600000.0,35049938,Technology
-GOOG,Alphabet Inc. Class C Capital Stock,268.34,3298971960000.0,24636899,Technology
-MSFT,Microsoft Corporation Common Stock,441.28,3277031131907.0,25869301,Technology
-NVDA,NVIDIA Corporation Common Stock,125.51,3012240000000.0,269217180,Technology
-AMZN,Amazon.com Inc. Common Stock,249.9,2702203262669.0,35441883,Consumer Discretionary
-SPCX,Space Exploration Technologies Corp. Class A Common Stock,139.17,1890076636382.0,94417565,Technology
-META,Meta Platforms Inc. Class A Common Stock,649.37,1659946382461.0,14897144,Technology
-AVGO,Broadcom Inc. Common Stock,322.24,1538254487698.0,57158658,Technology
-ANT,Anthropic PBC Class A Common Stock,116.06,1534271682553.0,83772696,Technology
-TSLA,Tesla Inc. Common Stock,347.8,1374769213619.0,32809229,Industrials
-LLY,Eli Lilly and Company Common Stock,1369.78,1288613728563.0,2902402,Health Care
-BRK/B,Berkshire Hathaway Inc.,563.59,1243455025582.0,4913139,Uncategorized
-BRK/A,Berkshire Hathaway Inc.,845154.0899,1243115176828.0,144,Uncategorized
-WMT,Walmart Inc. Common Stock,124.63,986878903388.0,19197936,Consumer Discretionary
-JPM,JP Morgan Chase & Co. Common Stock,303.16,805074578748.0,9051628,Finance
-MU,Micron Technology Inc. Common Stock,708.95,803062373774.0,46845293,Technology
-V,Visa Inc.,430.24,775736970840.0,4684621,Consumer Discretionary
-AMD,Advanced Micro Devices Inc. Common Stock,407.02,674154352513.0,26802006,Technology
-XOM,ExxonMobil Holdings Corporation Common Stock,161.01,656795605708.0,11117501,Energy
-JNJ,Johnson & Johnson Common Stock,257.145,619027798351.0,8030740,Health Care
-MA,Mastercard Incorporated Common Stock,663.45,577981792833.0,1934208,Consumer Discretionary
-ABBV,AbbVie Inc. Common Stock,292.94,517805520680.0,6571747,Health Care
-GOOGM,Alphabet Inc. Depositary Shares representing a 1/20th Interest in a Share of Series A Mandatory Convertible Preferred Stock,40.67,499996980000.0,1392531,Technology
-GOOGN,Alphabet Inc. Depositary Shares representing a 1/20th Interest in a Share of Series B Mandatory Convertible Preferred Stock,40.4,496677600000.0,3140030,Technology
-COST,Costco Wholesale Corporation Common Stock,1067.2,473636171736.0,2682968,Consumer Discretionary
-CSCO,Cisco Systems Inc. Common Stock (DE),116.09,457678809681.0,27845057,Telecommunications
-PLTR,Palantir Technologies Inc. Class A Common Stock,180.72,435444383501.0,17905873,Technology
-CVX,Chevron Corporation Common Stock,210.05,412836825144.0,7909744,Energy
-KO,Coca-Cola Company (The) Common Stock,95.17,409412045222.0,18451056,Consumer Staples
-PG,Procter & Gamble Company (The) Common Stock,173.72,402645287602.0,8470289,Consumer Discretionary
-PANW,Palo Alto Networks Inc. Common Stock,438.95,360377950000.0,6663254,Technology
-GE,GE Aerospace Common Stock,335.05,346224561131.0,3771153,Technology
-HD,Home Depot Inc. (The) Common Stock,345.2,344458595664.0,3776400,Consumer Discretionary
-MRK,Merck & Company Inc. Common Stock (new),139.47,343827816105.0,9686698,Health Care
-BAC,Bank of America Corporation Common Stock,45.295,312544966927.0,50358923,Finance
-UNH,UnitedHealth Group Incorporated Common Stock (DE),345.965,309992462615.0,7554874,Health Care
-ORCL,Oracle Corporation Common Stock,96.87,292909306320.0,35298742,Technology
-PM,Philip Morris International Inc Common Stock,181.87,283472699246.0,5892681,Health Care
-INTC,Intel Corporation Common Stock,53.27,283130050000.0,91293898,Technology
-RTX,RTX Corporation Common Stock,204.7,276230480176.0,3818837,Industrials
-IBM,International Business Machines Corporation Common Stock,278.375,263098004092.0,9060808,Technology
-AMGN,Amgen Inc. Common Stock,471.68,255137131603.0,2310275,Health Care
-MS,Morgan Stanley Common Stock,162.35,254077750000.0,6836267,Finance
-TMO,Thermo Fisher Scientific Inc Common Stock,673.79,249649886700.0,2157089,Industrials
-TXN,Texas Instruments Incorporated Common Stock,269.66,246407303413.0,6892645,Technology
-NFLX,Netflix Inc. Common Stock,60.0,246379554180.0,35622623,Consumer Discretionary
-CAT,Caterpillar Inc. Common Stock,529.905,242481440773.0,4944915,Industrials
-CRWD,CrowdStrike Holdings Inc. Class A Common Stock,234.72,241901615409.0,9325043,Technology
-ANET,Arista Networks Inc. Common Stock,188.0,237519638980.0,6455611,Telecommunications
+AAPL,Apple Inc. Common Stock,332.63,4833839698660.0,46800344,Technology
+GOOGL,Alphabet Inc. Class A Common Stock,266.6,3277580400000.0,33533637,Technology
+GOOG,Alphabet Inc. Class C Capital Stock,263.0,3233322000000.0,19706384,Technology
+MSFT,Microsoft Corporation Common Stock,428.1769,3179724962072.0,27139950,Technology
+NVDA,NVIDIA Corporation Common Stock,123.55,2965200000000.0,213387708,Technology
+AMZN,Amazon.com Inc. Common Stock,253.27,2738643538761.0,38399695,Consumer Discretionary
+SPCX,Space Exploration Technologies Corp. Class A Common Stock,146.86,1994515016304.0,109517628,Technology
+META,Meta Platforms Inc. Class A Common Stock,659.07,1684741922615.0,16390645,Technology
+AVGO,Broadcom Inc. Common Stock,348.11,1661748292305.0,36493374,Technology
+ANT,Anthropic PBC Class A Common Stock,123.1,1627337964176.0,153819189,Technology
+TSLA,Tesla Inc. Common Stock,362.43,1432598062369.0,44133589,Industrials
+LLY,Eli Lilly and Company Common Stock,1362.58,1281840364340.0,3212554,Health Care
+BRK/A,Berkshire Hathaway Inc.,842420.35,1239094189886.0,206,Uncategorized
+BRK/B,Berkshire Hathaway Inc.,561.335,1238479793440.0,4085338,Uncategorized
+WMT,Walmart Inc. Common Stock,122.61,970883594194.0,20190190,Consumer Discretionary
+MU,Micron Technology Inc. Common Stock,738.97,837067497493.0,42083412,Technology
+JPM,JP Morgan Chase & Co. Common Stock,294.09,780988200502.0,13994469,Finance
+V,Visa Inc.,428.785,773113557646.0,8191129,Consumer Discretionary
+AMD,Advanced Micro Devices Inc. Common Stock,408.435,676498041788.0,22604142,Technology
+JNJ,Johnson & Johnson Common Stock,259.55,624817379540.0,8806107,Health Care
+XOM,ExxonMobil Holdings Corporation Common Stock,151.21,616819225757.0,12627718,Energy
+MA,Mastercard Incorporated Common Stock,656.47,571900983558.0,2615624,Consumer Discretionary
+ABBV,AbbVie Inc. Common Stock,286.55,506510452484.0,7548613,Health Care
+GOOGM,Alphabet Inc. Depositary Shares representing a 1/20th Interest in a Share of Series A Mandatory Convertible Preferred Stock,40.14,493481160000.0,1256962,Technology
+GOOGN,Alphabet Inc. Depositary Shares representing a 1/20th Interest in a Share of Series B Mandatory Convertible Preferred Stock,39.9,490530600000.0,553163,Technology
+CSCO,Cisco Systems Inc. Common Stock (DE),119.015,469210470619.0,31154355,Telecommunications
+COST,Costco Wholesale Corporation Common Stock,1036.56,460037771903.0,2877712,Consumer Discretionary
+PLTR,Palantir Technologies Inc. Class A Common Stock,175.9,423830605677.0,16934166,Technology
+KO,Coca-Cola Company (The) Common Stock,93.42,401883716136.0,20363739,Consumer Staples
+PG,Procter & Gamble Company (The) Common Stock,172.7,400281148796.0,7420282,Consumer Discretionary
+CVX,Chevron Corporation Common Stock,196.865,386922740214.0,8435073,Energy
+PANW,Palo Alto Networks Inc. Common Stock,430.14,353144940000.0,6007046,Technology
+GE,GE Aerospace Common Stock,338.51,349799958778.0,5557550,Technology
+MRK,Merck & Company Inc. Common Stock (new),139.02,342718455546.0,10741835,Health Care
+HD,Home Depot Inc. (The) Common Stock,339.59,338860644559.0,3684506,Consumer Discretionary
+BAC,Bank of America Corporation Common Stock,44.255,305368749561.0,59568888,Finance
+UNH,UnitedHealth Group Incorporated Common Stock (DE),339.86,304522244574.0,5845205,Health Care
+ORCL,Oracle Corporation Common Stock,98.625,298215963000.0,69105148,Technology
+PM,Philip Morris International Inc Common Stock,182.04,283737670703.0,9244013,Health Care
+RTX,RTX Corporation Common Stock,205.125,276803992409.0,4451472,Industrials
+INTC,Intel Corporation Common Stock,51.82,275423300000.0,88454240,Technology
+AMGN,Amgen Inc. Common Stock,474.91,256884275716.0,2787747,Health Care
+IBM,International Business Machines Corporation Common Stock,270.675,255820573893.0,4969065,Technology
+MS,Morgan Stanley Common Stock,160.4,251026000000.0,6361488,Finance
+TMO,Thermo Fisher Scientific Inc Common Stock,672.36,249120049008.0,1614996,Industrials
+NFLX,Netflix Inc. Common Stock,59.38,243833632120.0,47032477,Consumer Discretionary
+CAT,Caterpillar Inc. Common Stock,532.33,243591106645.0,2821293,Industrials
+TXN,Texas Instruments Incorporated Common Stock,261.8,239225068729.0,6763988,Technology
+ANET,Arista Networks Inc. Common Stock,189.17,238997819712.0,6477223,Telecommunications
+CRWD,CrowdStrike Holdings Inc. Class A Common Stock,227.24,234192753432.0,7594058,Technology

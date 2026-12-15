@@ -1,243 +1,243 @@
 symbol,name,price,marketCap,volume,industry
-WELL,Welltower Inc. Common Stock,250.86,184033370232.0,2421663,Real Estate
-PLD,Prologis Inc. Common Stock,124.53,118367383890.0,3373012,Real Estate
-EQIX,Equinix Inc. Common Stock REIT,978.38,96848190565.0,364012,Real Estate
-AMT,American Tower Corporation (REIT) Common Stock,188.075,87222330607.0,1987954,Real Estate
-SPG,Simon Property Group Inc. Common Stock,226.16,72929862920.0,1420935,Real Estate
-PSA,Public Storage Common Stock,330.49,61749891460.0,689938,Real Estate
-DLR,Digital Realty Trust Inc. Common Stock,161.845,61230141367.0,2738844,Real Estate
-O,Realty Income Corporation Common Stock,58.59,55718917042.0,4661541,Real Estate
-VMRK,Vivmark Residential Common Shares of Beneficial Interest,65.77,50958500305.0,5796613,Real Estate
-VTR,Ventas Inc. Common Stock,88.15,46615483000.0,2650148,Real Estate
-CCI,Crown Castle Inc. Common Stock,86.18,36667968868.0,2413634,Real Estate
-EXR,Extra Space Storage Inc Common Stock,157.63,32900506961.0,731292,Real Estate
-AGNCN,AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 7.00% Series C Fixed-To-Floating Rate Cumulative Redeemable Preferred Stock,25.06,31921569389.0,31075,Real Estate
-AGNCO,AGNC Investment Corp. Depositary Shares each representing a 1/1000th interest in a share of 6.50% Series E Fixed-to-Floating Cumulative Redeemable Preferred Stock,24.79,31577641865.0,41759,Real Estate
-AGNCP,AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 6.125% Series F Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock,24.05,30635025690.0,68484,Real Estate
-IRM,Iron Mountain Incorporated (Delaware)Common Stock REIT,102.15,30423721240.0,1990301,Real Estate
-AGNCZ,AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 8.75% Series H Fixed-Rate Cumulative Redeemable Preferred Stock,23.56,30010860926.0,113558,Real Estate
-AGNCM,AGNC Investment Corp. Depositary Shares rep 6.875% Series D Fixed-to-Floating Cumulative Redeemable Preferred Stock,23.55,29998122869.0,16701,Real Estate
-AGNCL,AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 7.75% Series G Fixed-Rate Reset Cumulative Redeemable Preferred Stock,23.39,29794313966.0,12056,Real Estate
-VICI,VICI Properties Inc. Common Stock,23.905,26321450886.0,7016368,Real Estate
-SBAC,SBA Communications Corporation Class A Common Stock,180.08,18805392259.0,601989,Real Estate
-HST,Host Hotels & Resorts Inc. Common Stock,25.27,17313893712.0,10817402,Real Estate
-ESS,Essex Property Trust Inc. Common Stock,268.816,17294953163.0,572435,Real Estate
-KIM,Kimco Realty Corporation (HC) Common Stock,24.995,16608936723.0,8398716,Real Estate
-LAMR,Lamar Advertising Company Class A Common Stock,155.61,15806933202.0,557704,Real Estate
-WPC,W. P. Carey Inc. REIT,65.22,15008328048.0,1643099,Real Estate
-OHI,Omega Healthcare Investors Inc. Common Stock,47.68,14510311360.0,1364763,Real Estate
-WY,Weyerhaeuser Company Common Stock,19.94,14363659360.0,14680156,Real Estate
-AHR,American Healthcare REIT Inc. Common Stock,61.31,14228115566.0,3154215,Real Estate
-SUI,Sun Communities Inc. Common Stock,118.22,14111422984.0,894873,Real Estate
-NLY,Annaly Capital Management Inc. Common Stock,17.55,13826995159.0,14055132,Real Estate
-REG,Regency Centers Corporation Common Stock,74.49,13640987060.0,1918601,Real Estate
-DOC,Healthpeak Properties Inc. Common Stock,19.725,13601250508.0,9198815,Real Estate
-MAA,Mid-America Apartment Communities Inc. Common Stock,115.03,13342699061.0,1309094,Real Estate
-AMH,American Homes 4 Rent Common Shares of Beneficial Interest,32.91,12195011124.0,2641971,Real Estate
-ELS,Equity Lifestyle Properties Inc. Common Stock,61.87,12051386062.0,1215875,Real Estate
-JAN,Janus Living Inc. Class A-1 Common Stock,34.42,11719262260.0,2974339,Real Estate
-UDR,UDR Inc. Common Stock,36.39,11531582340.0,3506721,Real Estate
-GLPI,Gaming and Leisure Properties Inc. Common Stock,36.47,10609971329.0,3134577,Real Estate
-EGP,EastGroup Properties Inc. Common Stock,192.58,10355921134.0,585772,Real Estate
-AGNC,AGNC Investment Corp. Common Stock,7.92,10088540685.0,42520451,Real Estate
-BXP,BXP Inc. Common Stock,62.24,9940553551.0,1104684,Real Estate
-CTRE,CareTrust REIT Inc. Common Stock,38.41,9896641667.0,3038867,Real Estate
-CUBE,CubeSmart Common Shares,43.7,9762697422.0,1686236,Real Estate
-CPT,Camden Property Trust Common Stock,96.67,9673736062.0,1362459,Real Estate
-RHP,Ryman Hospitality Properties Inc. (REIT),138.25,9537840956.0,374220,Real Estate
-FRT,Federal Realty Investment Trust Common Stock,110.26,9484737095.0,594689,Real Estate
-ADC,Agree Realty Corporation Common Stock,72.04,9372478273.0,1640484,Real Estate
-BRX,Brixmor Property Group Inc. Common Stock,29.87,9166276079.0,3207137,Real Estate
-NNN,NNN REIT Inc. Common Stock,40.285,7813273212.0,3493952,Real Estate
-REXR,Rexford Industrial Realty Inc. Common Stock,34.8,7382342266.0,3559629,Real Estate
-FR,First Industrial Realty Trust Inc. Common Stock,53.67,7115448487.0,1088275,Real Estate
-STAG,Stag Industrial Inc. Common Stock,35.905,6923273730.0,1074475,Real Estate
-HR,Healthcare Realty Trust Incorporated Common Stock,20.42,6912984901.0,4597903,Real Estate
-LINE,Lineage Inc. Common Stock,29.98,6827957652.0,4318336,Real Estate
-VNO,Vornado Realty Trust Common Stock,35.79,6692971547.0,5716504,Real Estate
-MAC,Macerich Company (The) Common Stock,23.47,6655138531.0,2250242,Real Estate
-ARE,Alexandria Real Estate Equities Inc. Common Stock,37.465,6524928565.0,3302684,Real Estate
-EPRT,Essential Properties Realty Trust Inc. Common Stock,28.09,6187529497.0,2484562,Real Estate
-OUT,OUTFRONT Media Inc. Common Stock,33.98,5986164038.0,1602165,Real Estate
-RYN,Rayonier Inc. REIT Common Stock,19.955,5888549725.0,2835601,Real Estate
-SBRA,Sabra Health Care REIT Inc. Common Stock,21.8,5710759850.0,1673023,Real Estate
-PECO,Phillips Edison & Company Inc. Common Stock,39.66,5116140000.0,723887,Real Estate
-GHC,Graham Holdings Company Common Stock,1183.65,4934383549.0,20171,Real Estate
-KRG,Kite Realty Group Trust Common Stock,24.61,4871960758.0,2598685,Real Estate
-CUZ,Cousins Properties Incorporated Common Stock,29.115,4792347692.0,1293085,Real Estate
-DHCNL,Diversified Healthcare Trust 6.25% Senior Notes Due 2046,19.51,4709994105.0,22876,Real Estate
-APLE,Apple Hospitality REIT Inc. Common Shares,19.815,4678373415.0,1835358,Real Estate
-RITM,Rithm Capital Corp. Common Stock,8.21,4584521725.0,7632595,Real Estate
-EPR,EPR Properties Common Stock,59.745,4579282304.0,839556,Real Estate
-LAUR,Laureate Education Inc. Common Stock,32.94,4471469748.0,742364,Real Estate
-COLD,Americold Realty Trust Inc. Common Stock,15.42,4402904165.0,3356878,Real Estate
-HHH,Howard Hughes Holdings Inc. Common Stock,73.67,4399278236.0,617065,Real Estate
-SKT,Tanger Inc. Common Stock,37.77,4338842612.0,624793,Real Estate
-DHCNI,Diversified Healthcare Trust 5.625% Senior Notes due 2042,17.8,4297175555.0,12297,Real Estate
-REGCP,Regency Centers Corporation 6.25% Series A Cumulative Redeemable Preferred Stock,21.53,3942682929.0,5972,Real Estate
-STWD,STARWOOD PROPERTY TRUST INC. Starwood Property Trust Inc.,10.785,3925793688.0,7140235,Real Estate
-KRC,Kilroy Realty Corporation Common Stock,33.61,3909145087.0,1058255,Real Estate
-REGCO,Regency Centers Corporation 5.875% Series B Cumulative Redeemable Preferred Stock,20.35,3726595337.0,8035,Real Estate
-CVSA,Covista Inc. Common Shares,111.65,3712947658.0,251266,Real Estate
-JOE,St. Joe Company (The) Common Stock,63.68,3599502512.0,130161,Real Estate
-CDP,COPT Defense Properties Common Shares of Beneficial Interest,31.12,3529592216.0,762338,Real Estate
-BNL,Broadstone Net Lease Inc. Common Stock,18.06,3467233550.0,2524503,Real Estate
-IRT,Independence Realty Trust Inc. Common Stock,14.665,3459029576.0,2730745,Real Estate
-SLG,SL Green Realty Corp Common Stock,48.725,3456557591.0,833274,Real Estate
-LRN,Stride Inc. Common Stock,81.64,3432868359.0,441245,Real Estate
-HIW,Highwoods Properties Inc. Common Stock,28.65,3160533975.0,1231714,Real Estate
-DRH,Diamondrock Hospitality Company Common Stock,14.775,3023802565.0,1997981,Real Estate
-NHI,National Health Investors Inc. Common Stock,61.49,3019800587.0,343476,Real Estate
-RWTN,Redwood Trust Inc. 9.125% Senior Notes Due 2029,22.8,2946294979.0,2097,Real Estate
-RWTO,Redwood Trust Inc. 9.00% Senior Notes Due 2029,21.67,2800272465.0,12091,Real Estate
-CXW,CoreCivic Inc. Common Stock,31.96,2764478509.0,824652,Real Estate
-AKR,Acadia Realty Trust Common Stock,19.88,2746257632.0,1432909,Real Estate
-LOPE,Grand Canyon Education Inc. Common Stock,106.44,2715339429.0,468948,Real Estate
-DX,Dynex Capital Inc. Common Stock,10.045,2607954300.0,6694008,Real Estate
-MFAO,MFA Financial Inc. 9.000% Senior Notes due 2029,24.27,2491769398.0,6119,Real Estate
-MFAN,MFA Financial Inc. 8.875% Senior Notes due 2029,24.25,2489716024.0,13896,Real Estate
-FCPT,Four Corners Property Trust Inc. Common Stock,22.435,2462384969.0,566313,Real Estate
-PEB,Pebblebrook Hotel Trust Common Shares of Beneficial Interest,21.705,2424319985.0,1556813,Real Estate
-LTC,LTC Properties Inc. Common Stock,43.02,2417365600.0,677945,Real Estate
-IVT,InvenTrust Properties Corp. Common Stock,30.8,2401735675.0,551535,Real Estate
-NTST,NetSTREIT Corp. Common Stock,18.57,2333004216.0,1590419,Real Estate
-ADAMI,Adamas Trust Inc. 9.125% Senior Notes Due 2029,24.64,2231877623.0,2919,Real Estate
-PMTU,PennyMac Mortgage Investment Trust 8.50% Senior Notes due 2028,25.4499,2219291393.0,1651,Real Estate
-SMA,SmartStop Self Storage REIT Inc. Common Stock,39.325,2177339522.0,619641,Real Estate
-RLJ,RLJ Lodging Trust Common Shares of Beneficial Interest $0.01 par value,12.78,1946862553.0,2436535,Real Estate
-ADAMM,Adamas Trust Inc. 7.875% Series E Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock,21.27,1920781947.0,6310,Real Estate
-CIMN,Chimera Investment Corporation 9.000% Senior Notes due 2029,23.82,1918241179.0,10334,Real Estate
-DHC,Diversified Healthcare Trust Common Shares of Beneficial Interest,7.53,1826244552.0,1721648,Real Estate
-ARR,ARMOUR Residential REIT Inc.,12.01,1782469194.0,3868215,Real Estate
-ADAML,Adamas Trust Inc. 6.875% Series F Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock $0.01 par value per share,18.75,1693213988.0,10792,Real Estate
-PRDO,Perdoceo Education Corporation Common Stock,27.23,1687726891.0,467333,Real Estate
-BXMT,Blackstone Mortgage Trust Inc. Common Stock,10.11,1678137902.0,3566269,Real Estate
-ADAMN,Adamas Trust Inc. 8.00% Series D Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock,17.96,1621873238.0,3348,Real Estate
-DEI,Douglas Emmett Inc. Common Stock,9.595,1607310512.0,3628543,Real Estate
-CBL,CBL & Associates Properties Inc. Common Stock,48.8,1509910503.0,191206,Real Estate
-FRMI,Fermi Inc. Common Stock,2.105,1361836991.0,12255964,Real Estate
-GNL,Global Net Lease Inc. Common Stock,5.9499,1325875240.0,2902289,Real Estate
-ADAMZ,Adamas Trust Inc. 7.000% Series G Cumulative Redeemable Preferred Stock $0.01 par value per share,14.3,1291357868.0,6238,Real Estate
-UMH,UMH Properties Inc. Common Stock,14.41,1235367744.0,617553,Real Estate
-ALX,Alexander's Inc. Common Stock,240.22,1226873204.0,21818,Real Estate
-SCCD,Sachem Capital Corp. 6.00% Notes due 2026,25.13,1189711697.0,2161,Real Estate
-AAT,American Assets Trust Inc. Common Stock,19.36,1188752690.0,436377,Real Estate
-UTI,Universal Technical Institute Inc Common Stock,21.17,1166441575.0,2137441,Real Estate
-PDM,Piedmont Realty Trust Inc. Class A Common Stock,9.36,1158998958.0,1917030,Real Estate
-SCCE,Sachem Capital Corp. 6.00% Notes due 2027,24.305,1150654310.0,8795,Real Estate
-SCCF,Sachem Capital Corp. 7.125% Notes due 2027,24.15,1143316255.0,3329,Real Estate
-SCCG,Sachem Capital Corp. 8.00% Notes due 2027,24.1,1140949141.0,7986,Real Estate
-NHP,National Healthcare Properties Inc. Common Stock,15.6,1138211318.0,1231130,Real Estate
-LADR,Ladder Capital Corp Class A Common Stock,8.59,1082271306.0,1090927,Real Estate
-STRA,Strategic Education Inc. Common Stock,49.16,1075725363.0,195944,Real Estate
-MPT,Medical Properties Trust Inc. common stock,1.76,1036464000.0,9821642,Real Estate
-DEA,Easterly Government Properties Inc. Common Stock,20.8,984289634.0,253121,Real Estate
-GOODN,Gladstone Commercial Corporation 6.625% Series E Cumulative Redeemable Preferred Stock,20.24,983257702.0,2387,Real Estate
-INN,Summit Hotel Properties Inc. Common Stock,7.21,977381551.0,5418289,Real Estate
-UNIT,Uniti Group Inc. Common Stock,4.0,971307268.0,3651133,Real Estate
-CSR,D/B/A Centerspace Common Stock,55.945,941215323.0,81240,Real Estate
-JBGS,JBG SMITH Properties Common Shares ,12.435,914783921.0,392242,Real Estate
-ORC,Orchid Island Capital Inc. Common Stock,5.185,912693566.0,8494012,Real Estate
-GOODO,Gladstone Commercial Corporation 6.00% Series G Cumulative Redeemable Preferred Stock par value $0.001 per share,18.23,885612051.0,78338,Real Estate
-APEI,American Public Education Inc. Common Stock,44.7,813686482.0,227760,Real Estate
-ESRT,Empire State Realty Trust Inc. Class A Common Stock,5.115,809989702.0,2383299,Real Estate
-LANDO,Gladstone Land Corporation 6.00% Series B Cumulative Redeemable Preferred Stock,18.31,792692010.0,8188,Real Estate
-LANDP,Gladstone Land Corporation 6.00% Series C Cumulative Redeemable Preferred Stock,18.25,790094440.0,24013,Real Estate
-CLDT,Chatham Lodging Trust (REIT) Common Shares of Beneficial Interest,15.89,740016892.0,335338,Real Estate
-CTO,CTO Realty Growth Inc. Common Stock,19.09,739932829.0,269485,Real Estate
-PSTL,Postal Realty Trust Inc. Class A Common Stock,22.06,738494039.0,331216,Real Estate
-PXED,Phoenix Education Partners Inc. Common Stock,20.1,737200544.0,178800,Real Estate
-LINC,Lincoln Educational Services Corporation Common Stock,23.205,714285752.0,419852,Real Estate
-MITN,TPG Mortgage Investment Trust Inc. 9.500% Senior Notes due 2029,24.1601,712553443.0,4573,Real Estate
-MITP,TPG Mortgage Investment Trust Inc. 9.500% Senior Notes due 2029,24.082,710250041.0,6134,Real Estate
-BFS,Saul Centers Inc. Common Stock,27.0,670519836.0,89473,Real Estate
-PMT,PennyMac Mortgage Investment Trust Common Shares of Beneficial Interest,7.63,665354022.0,2708882,Real Estate
-MFA,MFA Financial Inc.,6.405,647226531.0,3482526,Real Estate
-SAFE,Safehold Inc. New Common Stock ,8.79,615180931.0,1178805,Real Estate
-SVC,Service Properties Trust Common Shares of Beneficial Interest,4.675,606880011.0,1343763,Real Estate
-IVR,INVESCO MORTGAGE CAPITAL INC Common Stock,5.555,606070954.0,3453275,Real Estate
-CIM,Chimera Investment Corporation Common Stock,6.709,561627122.0,1421521,Real Estate
-UHT,Universal Health Realty Income Trust Common Stock,37.44,520404356.0,88355,Real Estate
-BDN,Brandywine Realty Trust Common Stock,2.96,503334929.0,2380407,Real Estate
-TRTX,TPG RE Finance Trust Inc. Common Stock,6.25,473918463.0,725016,Real Estate
-FVR,FrontView REIT Inc. Common Stock,17.46,472271123.0,139261,Real Estate
-OLP,One Liberty Properties Inc. Common Stock,21.0,460041582.0,123435,Real Estate
-FBRT,Franklin BSP Realty Trust Inc. Common Stock,5.82,440416249.0,1719472,Real Estate
-ADAM,Adamas Trust Inc. Common Stock,4.795,433011257.0,1330475,Real Estate
-XRN,Chiron Real Estate Inc. Common Stock,32.14,425748392.0,164650,Real Estate
-GOOD,Gladstone Commercial Corporation Real Estate Investment Trust,8.75,425074353.0,465678,Real Estate
-CHCT,Community Healthcare Trust Incorporated Common Stock,14.79,425055475.0,188364,Real Estate
-FPI,Farmland Partners Inc. Common Stock,10.08,423140377.0,1045407,Real Estate
-BRSP,BrightSpire Capital Inc. Class A Common Stock,3.23,402705848.0,1530127,Real Estate
-TCI,Transcontinental Realty Investors Inc. Common Stock,45.545,399610236.0,72539,Real Estate
-NXRT,NexPoint Residential Trust Inc. Common Stock,14.15,361529854.0,312987,Real Estate
-ILPT,Industrial Logistics Properties Trust Common Shares of Beneficial Interest,5.35,358358141.0,338286,Real Estate
-RWT,Redwood Trust Inc. Common Stock,2.82,328897034.0,7973217,Real Estate
-PINE,Alpine Income Property Trust Inc. Common Stock,16.16,289921179.0,178797,Real Estate
-KREF,KKR Real Estate Finance Trust Inc. Common Stock,4.77,273350789.0,440044,Real Estate
-LAND,Gladstone Land Corporation Common Stock,6.225,269497966.0,602538,Real Estate
-WHLRL,Wheeler Real Estate Investment Trust Inc. 7.00% Senior Subordinated Convertible Notes Due 2031,135.0,251492310.0,6398,Real Estate
-BRT,BRT Apartments Corp. (MD) Common Stock,12.46,229290303.0,80473,Real Estate
-REFI,Chicago Atlantic Real Estate Finance Inc. Common Stock,8.72,223422262.0,118063,Real Estate
-NREF,NexPoint Real Estate Finance Inc. Common Stock,10.8,203558713.0,92356,Real Estate
-ACRE,Ares Commercial Real Estate Corporation Common Stock,3.555,197268536.0,566306,Real Estate
-AIV,Apartment Investment and Management Company Common Stock,1.235,180150969.0,2788454,Real Estate
-STRW,Strawberry Fields REIT Inc. Common Stock,12.37,178922463.0,63108,Real Estate
-NXDT,NexPoint Diversified Real Estate Trust Common Stock,3.4,174283521.0,180332,Real Estate
-SUNS,Sunrise Realty Trust Inc. Common Stock,6.54,143754615.0,47216,Real Estate
-SEVN,Seven Hills Realty Trust Common Stock,6.25,142661038.0,91006,Real Estate
-ABR,Arbor Realty Trust Common Stock,0.7221,132993945.0,22017022,Real Estate
-ONL,Orion Properties Inc. Common Stock,2.295,130917619.0,499916,Real Estate
-MITT,TPG Mortgage Investment Trust Inc. Common Stock,4.07,129440143.0,733549,Real Estate
-BHR,Braemar Hotels & Resorts Inc. Common Stock,1.83,125683152.0,609791,Real Estate
-ACR,ACRES Commercial Realty Corp. Common Stock,8.95,120399777.0,33189,Real Estate
-AXR,AMREP Corporation Common Stock,19.89,105911247.0,4678,Real Estate
-NLOP,Net Lease Office Properties Common Shares of Beneficial Interest,6.9,102217118.0,354690,Real Estate
-NEN,New England Realty Associates Limited Partnership Class A Depositary Receipts Evidencing Units of Limited Partnership,36.38,101620181.0,4724,Real Estate
-STHO,Star Holdings Shares of Beneficial Interest,7.2,86985598.0,17875,Real Estate
-EARN,Ellington Credit Company Common Shares of Beneficial Interest,2.29,86010557.0,375127,Real Estate
-MAYS,J. W. Mays Inc. Common Stock,41.0,82646980.0,2723,Real Estate
-RPT,Rithm Property Trust Inc. Common stock,10.44,82579847.0,4901,Real Estate
-IOR,Income Opportunity Realty Investors Inc. Common Stock,18.5215,75311716.0,24356,Real Estate
-INTG,Intergroup Corporation (The) Common Stock,30.5,65538766.0,13319,Real Estate
-IH,iHuman Inc. American depositary shares each representing five Class A ordinary shares,1.26,64402206.0,62295,Real Estate
-RC,Ready Capital Corporation Common Stock,3.865,61494102.0,585042,Real Estate
-WHLRD,Wheeler Real Estate Investment Trust Inc. Series D Cumulative Preferred Stock,32.0,59612992.0,5568,Real Estate
-SELF,Global Self Storage Inc. Common Stock,4.7862,54666780.0,11226,Real Estate
-CHGG,Chegg Inc. Common Stock,0.4751,52816657.0,769372,Real Estate
-NRDY,Nerdy Inc. Class A Common Stock,3.91,50233788.0,11727,Real Estate
-CLPR,Clipper Realty Inc. Common Stock,2.72,43948580.0,45863,Real Estate
-LOAN,Manhattan Bridge Capital Inc,3.35,38014202.0,45756,Real Estate
-FSP,Franklin Street Properties Corp. Common Stock,0.3544,36861749.0,260029,Real Estate
-SACH,Sachem Capital Corp. Common Shares,0.6002,28782370.0,330562,Real Estate
-WHLRP,Wheeler Real Estate Investment Trust Inc. Class B Preferred Stock,11.155,20780716.0,437583,Real Estate
-MDRR,Medalist Diversified Inc. Common Stock,10.495,17091108.0,14877,Real Estate
-LFT,Lument Finance Trust Inc. Common Stock,3.14,16504983.0,30542,Real Estate
-CMCT,Creative Media & Community Trust Corporation Common stock,4.4399,15297822.0,37951,Real Estate
-IHT,InnSuites Hospitality Trust Shares of Beneficial Interest,0.8755,9827110.0,14897,Real Estate
-GYRO,Gyrodyne LLC Common Stock,4.45,9786921.0,1683,Real Estate
-SQFTP,Presidio Property Trust Inc. 9.375% Series D Cumulative Redeemable Perpetual Preferred Stock $0.01 par value per share,3.4,7671695.0,4389,Real Estate
-EEIQ,EpicQuest Education Group International Limited Common Stock,3.0653,5047393.0,701,Real Estate
-MKZR,MacKenzie Realty Capital Inc. Common Stock,0.7003,1943114.0,33194,Real Estate
-ZNB,Zeta Network Group Class A Ordinary Shares,0.229,1510927.0,460667,Real Estate
-GIPR,Generation Income Properties Inc. Common Stock,0.1849,1345089.0,927546,Real Estate
-PW,Power REIT (MD) Common Stock,2.7501,1009617.0,26023,Real Estate
-SQFT,Presidio Property Trust Inc. Class A Common Stock,0.443,999577.0,7769,Real Estate
-WHLR,Wheeler Real Estate Investment Trust Inc. Common Stock,0.4154,773851.0,20278014,Real Estate
-KIDZ,KIDZ AI Inc. Class B Common Stock,0.488,500327.0,32726,Real Estate
-BOXL,Boxlight Corporation Class A Common Stock,0.1598,134960.0,3664873,Real Estate
-SQFTW,Presidio Property Trust Inc. Series A Common Stock Purchase Warrants,0.0052,11733.0,20107,Real Estate
+WELL,Welltower Inc. Common Stock,253.87,186241535920.0,2934580,Real Estate
+PLD,Prologis Inc. Common Stock,127.13,120838717690.0,3956304,Real Estate
+EQIX,Equinix Inc. Common Stock REIT,978.71,96880856710.0,397464,Real Estate
+AMT,American Tower Corporation (REIT) Common Stock,189.54,87901744215.0,3326574,Real Estate
+SPG,Simon Property Group Inc. Common Stock,225.98,72871818282.0,1335793,Real Estate
+DLR,Digital Realty Trust Inc. Common Stock,160.895,60870731844.0,2119687,Real Estate
+PSA,Public Storage Common Stock,324.74,60675541628.0,643875,Real Estate
+O,Realty Income Corporation Common Stock,59.16,56260985360.0,5361566,Real Estate
+VMRK,Vivmark Residential Common Shares of Beneficial Interest,66.345,51404009468.0,4850037,Real Estate
+VTR,Ventas Inc. Common Stock,89.63,47398136600.0,2242804,Real Estate
+CCI,Crown Castle Inc. Common Stock,85.61,36425444590.0,2240923,Real Estate
+EXR,Extra Space Storage Inc Common Stock,155.585,32473674906.0,999886,Real Estate
+AGNCN,AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 7.00% Series C Fixed-To-Floating Rate Cumulative Redeemable Preferred Stock,25.04,31896093276.0,11449,Real Estate
+AGNCO,AGNC Investment Corp. Depositary Shares each representing a 1/1000th interest in a share of 6.50% Series E Fixed-to-Floating Cumulative Redeemable Preferred Stock,24.8,31590379922.0,42841,Real Estate
+AGNCP,AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 6.125% Series F Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock,24.1,30698715972.0,57920,Real Estate
+IRM,Iron Mountain Incorporated (Delaware)Common Stock REIT,101.96,30367132821.0,1295174,Real Estate
+AGNCM,AGNC Investment Corp. Depositary Shares rep 6.875% Series D Fixed-to-Floating Cumulative Redeemable Preferred Stock,23.68,30163717603.0,32843,Real Estate
+AGNCZ,AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 8.75% Series H Fixed-Rate Cumulative Redeemable Preferred Stock,23.68,30163717603.0,32574,Real Estate
+AGNCL,AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 7.75% Series G Fixed-Rate Reset Cumulative Redeemable Preferred Stock,23.28,29654195346.0,11429,Real Estate
+VICI,VICI Properties Inc. Common Stock,24.09,26525151719.0,7554267,Real Estate
+SBAC,SBA Communications Corporation Class A Common Stock,177.83,18570429284.0,721775,Real Estate
+ESS,Essex Property Trust Inc. Common Stock,273.74,17611751082.0,355222,Real Estate
+HST,Host Hotels & Resorts Inc. Common Stock,24.47,16765768862.0,8273733,Real Estate
+KIM,Kimco Realty Corporation (HC) Common Stock,24.865,16522552975.0,6271602,Real Estate
+LAMR,Lamar Advertising Company Class A Common Stock,151.665,15406198343.0,579964,Real Estate
+WPC,W. P. Carey Inc. REIT,66.06,15201627582.0,1005242,Real Estate
+OHI,Omega Healthcare Investors Inc. Common Stock,48.67,14811595090.0,1522207,Real Estate
+WY,Weyerhaeuser Company Common Stock,20.15,14514931600.0,7289634,Real Estate
+AHR,American Healthcare REIT Inc. Common Stock,62.39,14478749472.0,3250291,Real Estate
+SUI,Sun Communities Inc. Common Stock,119.46,14259436557.0,860057,Real Estate
+NLY,Annaly Capital Management Inc. Common Stock,17.855,14067293365.0,11700232,Real Estate
+DOC,Healthpeak Properties Inc. Common Stock,20.01,13797770478.0,4244444,Real Estate
+MAA,Mid-America Apartment Communities Inc. Common Stock,117.51,13630362225.0,1062130,Real Estate
+REG,Regency Centers Corporation Common Stock,74.185,13585133911.0,2055909,Real Estate
+AMH,American Homes 4 Rent Common Shares of Beneficial Interest,33.315,12345086466.0,3345792,Real Estate
+ELS,Equity Lifestyle Properties Inc. Common Stock,62.61,12195527418.0,1198530,Real Estate
+JAN,Janus Living Inc. Class A-1 Common Stock,35.13,11961001836.0,2177773,Real Estate
+UDR,UDR Inc. Common Stock,37.08,11750235592.0,3434651,Real Estate
+GLPI,Gaming and Leisure Properties Inc. Common Stock,37.37,10871802264.0,3482752,Real Estate
+EGP,EastGroup Properties Inc. Common Stock,196.46,10564566757.0,404052,Real Estate
+AGNC,AGNC Investment Corp. Common Stock,8.045,10247766390.0,23854446,Real Estate
+CTRE,CareTrust REIT Inc. Common Stock,39.41,10154299612.0,5937174,Real Estate
+BXP,BXP Inc. Common Stock,62.43,9970899072.0,1101879,Real Estate
+CPT,Camden Property Trust Common Stock,98.21,9827843371.0,1742304,Real Estate
+CUBE,CubeSmart Common Shares,42.88,9579507219.0,1982095,Real Estate
+ADC,Agree Realty Corporation Common Stock,73.46,9557221737.0,2085212,Real Estate
+FRT,Federal Realty Investment Trust Common Stock,110.09,9470113430.0,703031,Real Estate
+RHP,Ryman Hospitality Properties Inc. (REIT),135.64,9357777557.0,599018,Real Estate
+BRX,Brixmor Property Group Inc. Common Stock,29.97,9196963311.0,2342988,Real Estate
+NNN,NNN REIT Inc. Common Stock,40.76,7905399432.0,3040640,Real Estate
+REXR,Rexford Industrial Realty Inc. Common Stock,35.97,7630541704.0,1804818,Real Estate
+FR,First Industrial Realty Trust Inc. Common Stock,55.32,7334201794.0,1095520,Real Estate
+STAG,Stag Industrial Inc. Common Stock,36.61,7059213237.0,951665,Real Estate
+LINE,Lineage Inc. Common Stock,30.485,6942971615.0,1344919,Real Estate
+HR,Healthcare Realty Trust Incorporated Common Stock,20.305,6874052812.0,4014743,Real Estate
+VNO,Vornado Realty Trust Common Stock,36.38,6803305529.0,2276255,Real Estate
+ARE,Alexandria Real Estate Equities Inc. Common Stock,38.89,6773107484.0,3999599,Real Estate
+MAC,Macerich Company (The) Common Stock,22.6,6408441875.0,3283856,Real Estate
+EPRT,Essential Properties Realty Trust Inc. Common Stock,28.495,6276740941.0,3119252,Real Estate
+OUT,OUTFRONT Media Inc. Common Stock,33.02,5817043454.0,1797459,Real Estate
+SBRA,Sabra Health Care REIT Inc. Common Stock,22.205,5816854242.0,2383164,Real Estate
+RYN,Rayonier Inc. REIT Common Stock,19.49,5751332205.0,2962005,Real Estate
+PECO,Phillips Edison & Company Inc. Common Stock,40.14,5178060000.0,822518,Real Estate
+GHC,Graham Holdings Company Common Stock,1199.88,5002042946.0,24495,Real Estate
+KRG,Kite Realty Group Trust Common Stock,24.5,4850184420.0,1574447,Real Estate
+CUZ,Cousins Properties Incorporated Common Stock,29.4,4839258875.0,1614535,Real Estate
+DHCNL,Diversified Healthcare Trust 6.25% Senior Notes Due 2046,19.395,4682231454.0,29706,Real Estate
+RITM,Rithm Capital Corp. Common Stock,8.37,4673866849.0,6699186,Real Estate
+APLE,Apple Hospitality REIT Inc. Common Shares,19.24,4542614409.0,2317500,Real Estate
+EPR,EPR Properties Common Stock,59.06,4526779025.0,798757,Real Estate
+LAUR,Laureate Education Inc. Common Stock,33.3,4520338270.0,935511,Real Estate
+COLD,Americold Realty Trust Inc. Common Stock,15.34,4380061601.0,5485555,Real Estate
+SKT,Tanger Inc. Common Stock,37.79,4341140119.0,822261,Real Estate
+DHCNI,Diversified Healthcare Trust 5.625% Senior Notes due 2042,17.57,4241650252.0,12801,Real Estate
+HHH,Howard Hughes Holdings Inc. Common Stock,70.6,4215950094.0,462407,Real Estate
+STWD,STARWOOD PROPERTY TRUST INC. Starwood Property Trust Inc.,11.025,4013154882.0,7157645,Real Estate
+REGCP,Regency Centers Corporation 6.25% Series A Cumulative Redeemable Preferred Stock,21.6222,3959567062.0,3283,Real Estate
+KRC,Kilroy Realty Corporation Common Stock,33.855,3937640789.0,890383,Real Estate
+CVSA,Covista Inc. Common Shares,117.05,3892525959.0,255412,Real Estate
+REGCO,Regency Centers Corporation 5.875% Series B Cumulative Redeemable Preferred Stock,20.245,3707367204.0,23342,Real Estate
+IRT,Independence Realty Trust Inc. Common Stock,15.17,3578143789.0,5094561,Real Estate
+CDP,COPT Defense Properties Common Shares of Beneficial Interest,31.26,3545470844.0,1021111,Real Estate
+JOE,St. Joe Company (The) Common Stock,62.63,3540151418.0,153902,Real Estate
+BNL,Broadstone Net Lease Inc. Common Stock,18.215,3496991092.0,2605736,Real Estate
+SLG,SL Green Realty Corp Common Stock,48.515,3441660164.0,1140509,Real Estate
+LRN,Stride Inc. Common Stock,79.76,3353816515.0,808793,Real Estate
+HIW,Highwoods Properties Inc. Common Stock,28.55,3149502443.0,1589684,Real Estate
+NHI,National Health Investors Inc. Common Stock,63.43,3115074829.0,284997,Real Estate
+DRH,Diamondrock Hospitality Company Common Stock,14.665,3001290330.0,3657413,Real Estate
+RWTN,Redwood Trust Inc. 9.125% Senior Notes Due 2029,22.59,2919158052.0,11688,Real Estate
+RWTO,Redwood Trust Inc. 9.00% Senior Notes Due 2029,21.875,2826763275.0,1674,Real Estate
+LOPE,Grand Canyon Education Inc. Common Stock,108.52,2768401305.0,382319,Real Estate
+AKR,Acadia Realty Trust Common Stock,19.85,2742113380.0,1149553,Real Estate
+CXW,CoreCivic Inc. Common Stock,31.35,2711714683.0,1019319,Real Estate
+DX,Dynex Capital Inc. Common Stock,10.21,2650792773.0,5394540,Real Estate
+MFAN,MFA Financial Inc. 8.875% Senior Notes due 2029,24.235,2488175993.0,16982,Real Estate
+MFAO,MFA Financial Inc. 9.000% Senior Notes due 2029,24.1648,2480968650.0,8313,Real Estate
+FCPT,Four Corners Property Trust Inc. Common Stock,22.57,2477202083.0,650781,Real Estate
+LTC,LTC Properties Inc. Common Stock,43.6,2449956768.0,826687,Real Estate
+NTST,NetSTREIT Corp. Common Stock,19.095,2398961524.0,1803361,Real Estate
+IVT,InvenTrust Properties Corp. Common Stock,30.73,2396277185.0,639723,Real Estate
+PEB,Pebblebrook Hotel Trust Common Shares of Beneficial Interest,20.75,2317652139.0,1739043,Real Estate
+ADAMI,Adamas Trust Inc. 9.125% Senior Notes Due 2029,24.75,2241841363.0,5884,Real Estate
+PMTU,PennyMac Mortgage Investment Trust 8.50% Senior Notes due 2028,25.51,2224532255.0,4026,Real Estate
+SMA,SmartStop Self Storage REIT Inc. Common Stock,38.41,2126677966.0,473876,Real Estate
+ADAMM,Adamas Trust Inc. 7.875% Series E Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock,21.89,1976770890.0,11672,Real Estate
+DHC,Diversified Healthcare Trust Common Shares of Beneficial Interest,7.97,1932957381.0,1899341,Real Estate
+CIMN,Chimera Investment Corporation 9.000% Senior Notes due 2029,23.87,1922267714.0,10030,Real Estate
+RLJ,RLJ Lodging Trust Common Shares of Beneficial Interest $0.01 par value,12.45,1896591454.0,1256442,Real Estate
+ARR,ARMOUR Residential REIT Inc.,12.24,1816604741.0,4000953,Real Estate
+PRDO,Perdoceo Education Corporation Common Stock,27.64,1713138864.0,639086,Real Estate
+ADAML,Adamas Trust Inc. 6.875% Series F Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock $0.01 par value per share,18.955,1711726460.0,7190,Real Estate
+BXMT,Blackstone Mortgage Trust Inc. Common Stock,10.285,1707185788.0,3612711,Real Estate
+ADAMN,Adamas Trust Inc. 8.00% Series D Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock,18.27,1649867709.0,2734,Real Estate
+DEI,Douglas Emmett Inc. Common Stock,9.739,1631432734.0,2539821,Real Estate
+CBL,CBL & Associates Properties Inc. Common Stock,48.27,1493511885.0,221392,Real Estate
+UTI,Universal Technical Institute Inc Common Stock,24.87,1370307131.0,2206449,Real Estate
+GNL,Global Net Lease Inc. Common Stock,6.045,1347067316.0,4358554,Real Estate
+FRMI,Fermi Inc. Common Stock,2.025,1310080716.0,14023485,Real Estate
+ADAMZ,Adamas Trust Inc. 7.000% Series G Cumulative Redeemable Preferred Stock $0.01 par value per share,14.37,1297679200.0,6793,Real Estate
+ALX,Alexander's Inc. Common Stock,241.37,1232746587.0,29133,Real Estate
+UMH,UMH Properties Inc. Common Stock,14.285,1224651507.0,643933,Real Estate
+AAT,American Assets Trust Inc. Common Stock,19.595,1203182281.0,464406,Real Estate
+SCCD,Sachem Capital Corp. 6.00% Notes due 2026,25.15,1190658543.0,3893,Real Estate
+NHP,National Healthcare Properties Inc. Common Stock,16.11,1175422073.0,1375947,Real Estate
+PDM,Piedmont Realty Trust Inc. Class A Common Stock,9.455,1170762302.0,1592476,Real Estate
+SCCF,Sachem Capital Corp. 7.125% Notes due 2027,24.325,1151601156.0,1518,Real Estate
+SCCE,Sachem Capital Corp. 6.00% Notes due 2027,24.265,1148760618.0,16076,Real Estate
+SCCG,Sachem Capital Corp. 8.00% Notes due 2027,24.14,1142842832.0,3154,Real Estate
+STRA,Strategic Education Inc. Common Stock,51.54,1127804826.0,304909,Real Estate
+LADR,Ladder Capital Corp Class A Common Stock,8.835,1113139347.0,2039550,Real Estate
+MPT,Medical Properties Trust Inc. common stock,1.77,1042353000.0,15566208,Real Estate
+GOODN,Gladstone Commercial Corporation 6.625% Series E Cumulative Redeemable Preferred Stock,20.28,985200899.0,4431,Real Estate
+INN,Summit Hotel Properties Inc. Common Stock,7.24,981448326.0,2515098,Real Estate
+UNIT,Uniti Group Inc. Common Stock,4.03,978592073.0,2943654,Real Estate
+DEA,Easterly Government Properties Inc. Common Stock,20.58,973878878.0,313702,Real Estate
+CSR,D/B/A Centerspace Common Stock,57.61,969227183.0,135467,Real Estate
+ORC,Orchid Island Capital Inc. Common Stock,5.29,931176270.0,7846474,Real Estate
+JBGS,JBG SMITH Properties Common Shares ,12.255,901542176.0,482451,Real Estate
+GOODO,Gladstone Commercial Corporation 6.00% Series G Cumulative Redeemable Preferred Stock par value $0.001 per share,18.055,877110564.0,2595,Real Estate
+ESRT,Empire State Realty Trust Inc. Class A Common Stock,5.39,853537536.0,3641422,Real Estate
+APEI,American Public Education Inc. Common Stock,46.3,842811725.0,387015,Real Estate
+LANDP,Gladstone Land Corporation 6.00% Series C Cumulative Redeemable Preferred Stock,18.5325,802324668.0,13245,Real Estate
+LANDO,Gladstone Land Corporation 6.00% Series B Cumulative Redeemable Preferred Stock,18.45,798753009.0,16618,Real Estate
+LINC,Lincoln Educational Services Corporation Common Stock,25.87,796318569.0,881740,Real Estate
+CTO,CTO Realty Growth Inc. Common Stock,19.27,746909671.0,203593,Real Estate
+PXED,Phoenix Education Partners Inc. Common Stock,20.125,738117461.0,175688,Real Estate
+PSTL,Postal Realty Trust Inc. Class A Common Stock,22.0,736485442.0,281761,Real Estate
+MITN,TPG Mortgage Investment Trust Inc. 9.500% Senior Notes due 2029,24.23,714615002.0,898,Real Estate
+MITP,TPG Mortgage Investment Trust Inc. 9.500% Senior Notes due 2029,24.101,710810407.0,624,Real Estate
+CLDT,Chatham Lodging Trust (REIT) Common Shares of Beneficial Interest,15.21,708348454.0,501647,Real Estate
+SVC,Service Properties Trust Common Shares of Beneficial Interest,5.315,689960910.0,2134537,Real Estate
+BFS,Saul Centers Inc. Common Stock,27.33,678715078.0,164134,Real Estate
+PMT,PennyMac Mortgage Investment Trust Common Shares of Beneficial Interest,7.78,678434376.0,2501657,Real Estate
+MFA,MFA Financial Inc.,6.5,656826300.0,2569519,Real Estate
+IVR,INVESCO MORTGAGE CAPITAL INC Common Stock,5.725,624618579.0,3620903,Real Estate
+SAFE,Safehold Inc. New Common Stock ,8.67,606782556.0,1428722,Real Estate
+CIM,Chimera Investment Corporation Common Stock,6.965,583057521.0,2009030,Real Estate
+UHT,Universal Health Realty Income Trust Common Stock,38.005,528257680.0,94123,Real Estate
+TRTX,TPG RE Finance Trust Inc. Common Stock,6.725,509936266.0,2008914,Real Estate
+BDN,Brandywine Realty Trust Common Stock,2.955,502484701.0,2806639,Real Estate
+XRN,Chiron Real Estate Inc. Common Stock,37.34,494631143.0,467812,Real Estate
+FVR,FrontView REIT Inc. Common Stock,17.5,473353073.0,221123,Real Estate
+FBRT,Franklin BSP Realty Trust Inc. Common Stock,6.245,472577229.0,1950922,Real Estate
+OLP,One Liberty Properties Inc. Common Stock,21.03,460698784.0,157004,Real Estate
+CHCT,Community Healthcare Trust Incorporated Common Stock,15.36,441436923.0,531416,Real Estate
+ADAM,Adamas Trust Inc. Common Stock,4.885,441138684.0,2179087,Real Estate
+GOOD,Gladstone Commercial Corporation Real Estate Investment Trust,8.86,430418144.0,608930,Real Estate
+FPI,Farmland Partners Inc. Common Stock,10.18,427338198.0,836281,Real Estate
+ILPT,Industrial Logistics Properties Trust Common Shares of Beneficial Interest,6.14,411274576.0,807971,Real Estate
+BRSP,BrightSpire Capital Inc. Class A Common Stock,3.19,397718778.0,1361047,Real Estate
+TCI,Transcontinental Realty Investors Inc. Common Stock,45.27,397197396.0,52593,Real Estate
+NXRT,NexPoint Residential Trust Inc. Common Stock,15.38,392956124.0,681418,Real Estate
+RWT,Redwood Trust Inc. Common Stock,2.5,291575385.0,3230546,Real Estate
+PINE,Alpine Income Property Trust Inc. Common Stock,16.245,291446135.0,206765,Real Estate
+KREF,KKR Real Estate Finance Trust Inc. Common Stock,4.96,284238975.0,1157364,Real Estate
+WHLRL,Wheeler Real Estate Investment Trust Inc. 7.00% Senior Subordinated Convertible Notes Due 2031,149.49,278485818.0,1723,Real Estate
+LAND,Gladstone Land Corporation Common Stock,6.38,276208357.0,886778,Real Estate
+BRT,BRT Apartments Corp. (MD) Common Stock,12.485,229750356.0,72671,Real Estate
+REFI,Chicago Atlantic Real Estate Finance Inc. Common Stock,8.855,226881207.0,210749,Real Estate
+ACRE,Ares Commercial Real Estate Corporation Common Stock,3.66,203095032.0,457280,Real Estate
+NREF,NexPoint Real Estate Finance Inc. Common Stock,10.71,201862391.0,163101,Real Estate
+AIV,Apartment Investment and Management Company Common Stock,1.2379,180573996.0,1956479,Real Estate
+STRW,Strawberry Fields REIT Inc. Common Stock,12.275,177548362.0,55097,Real Estate
+NXDT,NexPoint Diversified Real Estate Trust Common Stock,3.42,175308718.0,203859,Real Estate
+SEVN,Seven Hills Realty Trust Common Stock,6.66,152019602.0,375534,Real Estate
+SUNS,Sunrise Realty Trust Inc. Common Stock,6.58,144633848.0,122688,Real Estate
+ONL,Orion Properties Inc. Common Stock,2.385,136051643.0,3455491,Real Estate
+MITT,TPG Mortgage Investment Trust Inc. Common Stock,4.215,134051647.0,858412,Real Estate
+ABR,Arbor Realty Trust Common Stock,0.6721,123785114.0,14783373,Real Estate
+BHR,Braemar Hotels & Resorts Inc. Common Stock,1.615,110917099.0,996041,Real Estate
+ACR,ACRES Commercial Realty Corp. Common Stock,7.97,107216337.0,83625,Real Estate
+NEN,New England Realty Associates Limited Partnership Class A Depositary Receipts Evidencing Units of Limited Partnership,37.1139,103670183.0,15653,Real Estate
+AXR,AMREP Corporation Common Stock,19.01,101215874.0,10450,Real Estate
+NLOP,Net Lease Office Properties Common Shares of Beneficial Interest,6.535,96809980.0,478556,Real Estate
+EARN,Ellington Credit Company Common Shares of Beneficial Interest,2.31,86761740.0,400467,Real Estate
+STHO,Star Holdings Shares of Beneficial Interest,6.81,82273878.0,23971,Real Estate
+RPT,Rithm Property Trust Inc. Common stock,10.34,81788852.0,40837,Real Estate
+MAYS,J. W. Mays Inc. Common Stock,39.91,80449780.0,41,Real Estate
+IOR,Income Opportunity Realty Investors Inc. Common Stock,18.0151,73252603.0,469,Real Estate
+IH,iHuman Inc. American depositary shares each representing five Class A ordinary shares,1.38,70535750.0,32761,Real Estate
+WHLRD,Wheeler Real Estate Investment Trust Inc. Series D Cumulative Preferred Stock,34.5,64270257.0,564,Real Estate
+RC,Ready Capital Corporation Common Stock,3.86,61414549.0,353382,Real Estate
+INTG,Intergroup Corporation (The) Common Stock,28.09,60360129.0,6817,Real Estate
+NRDY,Nerdy Inc. Class A Common Stock,4.275,54923131.0,32346,Real Estate
+SELF,Global Self Storage Inc. Common Stock,4.725,53967769.0,21938,Real Estate
+CHGG,Chegg Inc. Common Stock,0.4728,52560967.0,674078,Real Estate
+CLPR,Clipper Realty Inc. Common Stock,2.6606,42988820.0,76300,Real Estate
+FSP,Franklin Street Properties Corp. Common Stock,0.3767,39181210.0,3262977,Real Estate
+LOAN,Manhattan Bridge Capital Inc,3.38,38354628.0,31630,Real Estate
+SACH,Sachem Capital Corp. Common Shares,0.55,26375048.0,180119,Real Estate
+WHLRP,Wheeler Real Estate Investment Trust Inc. Class B Preferred Stock,10.85,20212530.0,1367,Real Estate
+CMCT,Creative Media & Community Trust Corporation Common stock,4.755,16383509.0,29842,Real Estate
+MDRR,Medalist Diversified Inc. Common Stock,10.06,16382710.0,1647,Real Estate
+LFT,Lument Finance Trust Inc. Common Stock,3.08,16189601.0,49806,Real Estate
+GYRO,Gyrodyne LLC Common Stock,4.65,10226782.0,1966,Real Estate
+IHT,InnSuites Hospitality Trust Shares of Beneficial Interest,0.8561,9609354.0,22183,Real Estate
+SQFTP,Presidio Property Trust Inc. 9.375% Series D Cumulative Redeemable Perpetual Preferred Stock $0.01 par value per share,3.64,8213227.0,531,Real Estate
+EEIQ,EpicQuest Education Group International Limited Common Stock,2.87,4725808.0,18,Real Estate
+MKZR,MacKenzie Realty Capital Inc. Common Stock,0.611,1695334.0,49458,Real Estate
+ZNB,Zeta Network Group Class A Ordinary Shares,0.1932,1274721.0,1004838,Real Estate
+PW,Power REIT (MD) Common Stock,3.185,1169277.0,2748,Real Estate
+GIPR,Generation Income Properties Inc. Common Stock,0.1601,1164677.0,359626,Real Estate
+SQFT,Presidio Property Trust Inc. Class A Common Stock,0.468,1055986.0,9994,Real Estate
+WHLR,Wheeler Real Estate Investment Trust Inc. Common Stock,0.309,575638.0,2550999,Real Estate
+KIDZ,KIDZ AI Inc. Class B Common Stock,0.5157,528727.0,32451,Real Estate
+BOXL,Boxlight Corporation Class A Common Stock,0.1453,122714.0,3620202,Real Estate
+SQFTW,Presidio Property Trust Inc. Series A Common Stock Purchase Warrants,0.0052,11733.0,2009,Real Estate
 KIDZW,KIDZ AI Inc. Warrants,0.008,8202.0,2148,Real Estate
-ADAMO,Adamas Trust Inc. 9.250% Senior Notes Due 2031,22.9873,0.0,15395,Real Estate
-ADAMK,Adamas Trust Inc. 9.600% Senior Notes Due 2031 ,23.13,0.0,25571,Real Estate
-PMTV,PennyMac Mortgage Investment Trust 9.00% Senior Notes due 2030,24.205,0.0,24568,Real Estate
-ADAMH,Adamas Trust Inc. 9.875% Senior Notes Due 2030,23.951,0.0,18102,Real Estate
-ADAMG,Adamas Trust Inc. 9.125% Senior Notes Due 2030,24.05,0.0,7483,Real Estate
-PMTW,PennyMac Mortgage Investment Trust 9.00% Senior Notes due 2030,24.0101,0.0,11078,Real Estate
-RWTS,Redwood Trust Inc. 9.75% Senior Notes Due 2031,19.3,0.0,44446,Real Estate
-RWTQ,Redwood Trust Inc. 9.500% Senior Notes Due 2030,19.75,0.0,44137,Real Estate
-RWTP,Redwood Trust Inc. 9.125% Senior Notes Due 2030,21.64,0.0,12247,Real Estate
-ELLA,Ellington Credit Company 8.50% Notes due 2031,25.15,0.0,51079,Real Estate
-CIMP,Chimera Investment Corporation 8.875% Senior Notes due 2030,23.07,0.0,10696,Real Estate
-CIMO,Chimera Investment Corporation 9.250% Senior Notes due 2029,23.88,0.0,8748,Real Estate
-RCD,Ready Capital Corporation 9.00% Senior Notes due 2029,16.76,0.0,53270,Real Estate
+CIMO,Chimera Investment Corporation 9.250% Senior Notes due 2029,23.86,0.0,3788,Real Estate
+CIMP,Chimera Investment Corporation 8.875% Senior Notes due 2030,23.035,0.0,11157,Real Estate
+PMTV,PennyMac Mortgage Investment Trust 9.00% Senior Notes due 2030,24.13,0.0,13888,Real Estate
+PMTW,PennyMac Mortgage Investment Trust 9.00% Senior Notes due 2030,23.8801,0.0,17997,Real Estate
+ADAMH,Adamas Trust Inc. 9.875% Senior Notes Due 2030,23.935,0.0,42415,Real Estate
+ADAMK,Adamas Trust Inc. 9.600% Senior Notes Due 2031 ,23.1,0.0,51726,Real Estate
+ADAMO,Adamas Trust Inc. 9.250% Senior Notes Due 2031,23.028,0.0,15850,Real Estate
+ADAMG,Adamas Trust Inc. 9.125% Senior Notes Due 2030,24.125,0.0,3163,Real Estate
+RWTS,Redwood Trust Inc. 9.75% Senior Notes Due 2031,19.11,0.0,63148,Real Estate
+RWTP,Redwood Trust Inc. 9.125% Senior Notes Due 2030,21.55,0.0,22651,Real Estate
+RWTQ,Redwood Trust Inc. 9.500% Senior Notes Due 2030,19.49,0.0,42000,Real Estate
+ELLA,Ellington Credit Company 8.50% Notes due 2031,25.17,0.0,2871,Real Estate
+RCD,Ready Capital Corporation 9.00% Senior Notes due 2029,17.0,0.0,28137,Real Estate
