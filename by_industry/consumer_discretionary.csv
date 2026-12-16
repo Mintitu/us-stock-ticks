@@ -22,7 +22,7 @@ ECL,Ecolab Inc. Common Stock,294.16,82502403636.0,1150702,Consumer Discretionary
 SHW,Sherwin-Williams Company (The) Common Stock,335.25,80992401138.0,1556374,Consumer Discretionary
 HLT,Hilton Worldwide Holdings Inc. Common Stock ,351.56,78223631044.0,2297172,Consumer Discretionary
 CL,Colgate-Palmolive Company Common Stock,94.74,75310769402.0,4529583,Consumer Discretionary
-DASH,DoorDash Inc. Class A Common Stock,167.77,73143749052.0,2840543,Consumer Discretionary
+DASH,DoorDash Inc. Class A Common Stock,167.77,73148114092.0,2840543,Consumer Discretionary
 TGT,Target Corporation Common Stock,158.63,71818485510.0,3350875,Consumer Discretionary
 ORLY,O'Reilly Automotive Inc. Common Stock,85.83,68839842753.0,6094523,Consumer Discretionary
 FDX,FedEx Corporation Common Stock,289.82,67875656486.0,1969506,Consumer Discretionary
@@ -528,7 +528,7 @@ MNRO,Monro Inc. Common Stock,7.01,219601758.0,2886909,Consumer Discretionary
 AOUT,American Outdoor Brands Inc. Common Stock ,17.3,219273798.0,227746,Consumer Discretionary
 RCMT,RCM Technologies Inc. Common Stock,30.41,216860187.0,36141,Consumer Discretionary
 SGC,Superior Group of Companies Inc. Common Stock,13.42,213326816.0,80468,Consumer Discretionary
-PLAY,Dave & Buster's Entertainment Inc. Common Stock,6.06,211073703.0,8261134,Consumer Discretionary
+PLAY,Dave & Buster's Entertainment Inc. Common Stock,6.06,211379430.0,8261134,Consumer Discretionary
 VRRM,Verra Mobility Corporation Class A Common Stock,1.375,209012847.0,2933337,Consumer Discretionary
 ANGI,Angi Inc. Class A Common Stock,5.07,207675155.0,613937,Consumer Discretionary
 MTRX,Matrix Service Company Common Stock,7.33,205771828.0,279294,Consumer Discretionary
@@ -687,9 +687,9 @@ NWTG,Newton Golf Company Inc. Common Stock,0.9008,9166062.0,3860,Consumer Discre
 BTBD,BT Brands Inc. Common Stock,1.445,8936926.0,7502,Consumer Discretionary
 CABR,Caring Brands Inc. Common Stock,0.7499,8626805.0,107147,Consumer Discretionary
 GNLN,Greenlane Holdings Inc. Class A Common Stock,1.82,8592316.0,2003075,Consumer Discretionary
+EVRL,Everli Global Holdings Inc. Class A Common Stock,0.31,8234821.0,2078647,Consumer Discretionary
 BBGI,Beasley Broadcast Group Inc. Class A Common Stock,3.83,7862036.0,24995,Consumer Discretionary
 AENTW,Alliance Entertainment Holding Corporation Warrant,0.1494,7616357.0,94238,Consumer Discretionary
-EVRL,Everli Global Holdings Inc. Class A Common Stock,0.31,7499026.0,2078647,Consumer Discretionary
 UONE,Urban One Inc. Class A Common Stock,1.61,7486713.0,2484,Consumer Discretionary
 BNKK,Bonk Inc. Common Stock,0.8449,7251847.0,19170,Consumer Discretionary
 SURG,SurgePays Inc. Common Stock,0.1001,6315253.0,1662107,Consumer Discretionary
@@ -721,7 +721,7 @@ DBGI,Digital Brands Group Inc. Common Stock,0.13,1540762.0,3432617,Consumer Disc
 WORX,SCWorx Corp. Common Stock,0.9649,1338412.0,45441,Consumer Discretionary
 JTAI,Jet.AI Inc. Common Stock,0.3544,1269359.0,928970,Consumer Discretionary
 IPW,iPower Inc. Common Stock,1.19,954767.0,340036,Consumer Discretionary
-EVRLW,Everli Global Holdings Inc.  Warrant,0.0205,495903.0,4568,Consumer Discretionary
+EVRLW,Everli Global Holdings Inc.  Warrant,0.0205,544561.0,4568,Consumer Discretionary
 TRUG,TruGolf Holdings Inc. Class A Common Stock,0.8623,483237.0,64543759,Consumer Discretionary
 DFNSW,T3 Defense Inc. Warrants,0.0591,334230.0,266058,Consumer Discretionary
 UK,Ucommune International Ltd Class A Ordinary Shares,0.262,177623.0,436098,Consumer Discretionary

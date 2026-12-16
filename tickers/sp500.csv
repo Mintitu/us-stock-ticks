@@ -160,7 +160,7 @@ ITW,Illinois Tool Works Inc. Common Stock,266.67,75787614000.0,1718749,Industria
 PNC,PNC Financial Services Group Inc. (The) Common Stock,190.44,75562404034.0,2327577,Finance
 CL,Colgate-Palmolive Company Common Stock,94.74,75310769402.0,4529583,Consumer Discretionary
 RSG,Republic Services Inc. Common Stock,240.78,73351135649.0,1180670,Utilities
-DASH,DoorDash Inc. Class A Common Stock,167.77,73143749052.0,2840543,Consumer Discretionary
+DASH,DoorDash Inc. Class A Common Stock,167.77,73148114092.0,2840543,Consumer Discretionary
 INTU,Intuit Inc. Common Stock,273.19,72126257850.0,4766627,Technology
 TGT,Target Corporation Common Stock,158.63,71818485510.0,3350875,Consumer Discretionary
 SPG,Simon Property Group Inc. Common Stock,220.12,70982142845.0,1799367,Real Estate
@@ -201,8 +201,8 @@ FAST,Fastenal Company Common Stock,51.32,58879512364.0,5495929,Consumer Discreti
 CMI,Cummins Inc. Common Stock,423.57,58062081867.0,1028612,Industrials
 TEL,TE Connectivity plc Ordinary Shares,201.24,57694521320.0,1699417,Technology
 HOOD,Robinhood Markets Inc. Class A Common Stock,63.93,57568407339.0,18172815,Finance
-HPE,Hewlett Packard Enterprise Company Common Stock,42.65,56616372824.0,17376199,Technology
 CRH,CRH PLC Ordinary Shares,84.535,56235281536.0,5897583,Industrials
+HPE,Hewlett Packard Enterprise Company Common Stock,42.65,56024052269.0,17376199,Technology
 O,Realty Income Corporation Common Stock,58.49,55623817338.0,5730620,Real Estate
 BDX,Becton Dickinson and Company Common Stock,204.06,55321246551.0,1653156,Health Care
 D,Dominion Energy Inc. Common Stock,62.83,55263136681.0,7952784,Utilities
@@ -317,7 +317,7 @@ STLD,Steel Dynamics Inc.,205.6,29239915327.0,1247408,Industrials
 CNC,Centene Corporation Common Stock,58.88,29149603840.0,5574705,Health Care
 VRSN,VeriSign Inc. Common Stock,324.3,29089710000.0,678506,Technology
 ADM,Archer-Daniels-Midland Company Common Stock,61.04,29050107480.0,3983212,Consumer Staples
-EQT,EQT Corporation Common Stock,46.38,29012962620.0,14252305,Energy
+EQT,EQT Corporation Common Stock,46.38,29012982471.0,14252305,Energy
 AEE,Ameren Corporation Common Stock,104.43,28920582185.0,3409003,Utilities
 DGX,Quest Diagnostics Incorporated Common Stock,262.8,28913012384.0,888776,Health Care
 DXCM,DexCom Inc. Common Stock,76.74,28620253754.0,5413076,Health Care
@@ -450,7 +450,7 @@ EG,Everest Group Ltd. Common Stock,387.05,14337491602.0,531028,Finance
 ZBRA,Zebra Technologies Corporation Class A Common Stock,301.94,14217585861.0,305038,Industrials
 WY,Weyerhaeuser Company Common Stock,19.7,14190776800.0,9761648,Real Estate
 SWK,Stanley Black & Decker Inc. Common Stock,95.36,14179672111.0,2189563,Consumer Discretionary
-SMCI,Super Micro Computer Inc. Common Stock,21.08,13896512896.0,22478536,Technology
+SMCI,Super Micro Computer Inc. Common Stock,21.08,13943748623.0,22478536,Technology
 NWSA,News Corporation Class A Common Stock,25.61,13757055182.0,3930245,Consumer Discretionary
 DOC,Healthpeak Properties Inc. Common Stock,19.905,13725368384.0,7243351,Real Estate
 MAA,Mid-America Apartment Communities Inc. Common Stock,116.695,13535827758.0,1143470,Real Estate

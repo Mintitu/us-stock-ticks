@@ -10,7 +10,6 @@ GEF,Greif Inc. Class A Common Stock,59.85,2688957199.0,398946,Uncategorized
 NMFCZ,New Mountain Finance Corporation 8.250% Notes due 2028,25.099,2669553760.0,8355,Uncategorized
 BELFA,Bel Fuse Inc. Class A Common Stock,162.82,2351137408.0,109297,Uncategorized
 BTX,BlackRock Technology and Private Equity Term Trust Common Shares of Beneficial Interest,6.925,1632888505.0,1223379,Uncategorized
-IBTG,iShares iBonds Dec 2026 Term Treasury ETF,22.86,1446064393.0,2311663,Uncategorized
 VSECU,VSE Corporation Tangible Equity Units,47.485,1332968435.0,63371,Uncategorized
 CNL,Collective Mining Ltd. Common Shares,10.22,951468786.0,462529,Uncategorized
 DEC,Diversified Energy Company Common Stock,12.11,856407090.0,1207545,Uncategorized
@@ -22,7 +21,6 @@ HYPG,Grayscale Hyperliquid Staking ETF ,22.5,146025000.0,98228,Uncategorized
 NXG,NXG NextGen Infrastructure Income Fund Common Shares of Beneficial Interest,40.93,106488154.0,104481,Uncategorized
 BLUW,Blue Water Acquisition Corp. III Class A Ordinary Shares,10.48,75927600.0,1026,Uncategorized
 CLYD,Clywedog Therapeutics Holdings Inc. Common Stock,5.505,57946368.0,1930,Uncategorized
-SLTE,Slate Medicines Inc. Common Stock,10.45,26606379.0,471356,Uncategorized
 IDXG,Interpace Biosciences Inc.,5.72,23197992.0,2462,Uncategorized
 SUIS,Canary Staked SUIS ETF Shares of Beneficial Interest,13.955,15769150.0,1610,Uncategorized
 YSAU,Texas Precious Metals Trust Y'all Street Physical Gold ETF,36.59,15733700.0,12807,Uncategorized
@@ -31,238 +29,234 @@ YSAG,Texas Precious Metals Trust Y'all Street Physical Silver ETF,43.27,2163500.
 SOLC,Canary Marinade Solana ETF Shares of Beneficial Interest,11.44,1944800.0,12154,Uncategorized
 TDOG,21Shares Dogecoin ETF Common Shares of Beneficial Interest,9.57,1148448.0,163,Uncategorized
 BLUWW,Blue Water Acquisition Corp. III Warrant.,0.0899,651326.0,11430,Uncategorized
-IPHXW,Inflection Point Acquisition Corp. VIII Warrant,0.285,0.0,28672,Uncategorized
-RACV,Research Alliance Corporation V Ordinary Shares,10.4,0.0,15871,Uncategorized
-IPHXU,Inflection Point Acquisition Corp. VIII Unit,9.89,0.0,1152,Uncategorized
-IPHX,Inflection Point Acquisition Corp. VIII Class A Ordinary Shares,9.82,0.0,20907,Uncategorized
-DTSQ,DT Cloud Star Acquisition Corporation Ordinary Shares,12.5,0.0,454,Uncategorized
-HLXC,Helix Acquisition Corp. III Class A Ordinary Shares,10.2899,0.0,399,Uncategorized
-QUMS,Quantumsphere Acquisition Corp. Ordinary Shares,10.48,0.0,553,Uncategorized
-QUMSR,Quantumsphere Acquisition Corp. Rights,0.1,0.0,49394,Uncategorized
-QUMSU,Quantumsphere Acquisition Corp. Units,10.5,0.0,327,Uncategorized
-RACD,Research Alliance Corporation IV Class A Ordinary Shares,10.61,0.0,1588,Uncategorized
-ECCU,Eagle Point Credit Company 7.75% Notes due 2030,24.94,0.0,2995,Uncategorized
-LPAA,Launch One Acquisition Corp. Class A Ordinary shares,11.05,0.0,11,Uncategorized
-LPBB,Launch Two Acquisition Corp. Class A Ordinary Shares,10.87,0.0,296,Uncategorized
-LPCV,Launchpad Cadenza Acquisition Corp I Class A Ordinary Share,10.17,0.0,202606,Uncategorized
 LPCVW,Launchpad Cadenza Acquisition Corp I Warrant,0.23,0.0,1030,Uncategorized
-PWRL,Powerlaw Corp. Common Stock,9.43,0.0,131835,Uncategorized
-PTORU,Praetorian Acquisition Corp. Units,10.0683,0.0,1230,Uncategorized
-DRDBW,Roman DBDR Acquisition Corp. II Warrants,0.06,0.0,700,Uncategorized
-DRDBU,Roman DBDR Acquisition Corp. II Unit,11.2,0.0,101,Uncategorized
-DRDB,Roman DBDR Acquisition Corp. II Ordinary shares,11.25,0.0,1584,Uncategorized
-BPAC,Blueport Acquisition Ltd Class A Ordinary Shares,10.36,0.0,3912,Uncategorized
-HCIC,Hennessy Capital Investment Corp. VIII Class A Ordinary Shares,10.03,0.0,1721,Uncategorized
-HCICR,Hennessy Capital Investment Corp. VIII Share Rights,0.0728,0.0,1014,Uncategorized
-HCMAU,HCM III Acquisition Corp. Units,10.56,0.0,490,Uncategorized
-ITHA,ITHAX Acquisition Corp III Class A Ordinary Shares,10.1601,0.0,1811,Uncategorized
-ITHAU,ITHAX Acquisition Corp III Units,10.18,0.0,100,Uncategorized
-ITHAW,ITHAX Acquisition Corp III Warrants,0.1251,0.0,10656,Uncategorized
-HCICU,Hennessy Capital Investment Corp. VIII Units,10.06,0.0,390,Uncategorized
-CHPG,ChampionsGate Acquisition Corporation Class A Ordinary Share,10.59,0.0,2840,Uncategorized
-CHPGR,ChampionsGate Acquisition Corporation Rights,0.1001,0.0,120720,Uncategorized
-CHPGU,ChampionsGate Acquisition Corporation Unit,10.66,0.0,173,Uncategorized
-TLAC,Three Lions Acquisition Corp. Ordinary Shares,9.88,0.0,2974,Uncategorized
-TLACU,Three Lions Acquisition Corp. Units,10.97,0.0,1920,Uncategorized
-TLACW,Three Lions Acquisition Corp. Warrants,0.1501,0.0,247,Uncategorized
+SABA,Saba Capital Income & Opportunities Fund II Shares of Beneficial Interest,7.37,0.0,104174,Uncategorized
+BIXIW,Bitcoin Infrastructure Acquisition Corp Ltd. Warrant,0.1099,0.0,14406,Uncategorized
+LPCV,Launchpad Cadenza Acquisition Corp I Class A Ordinary Share,10.17,0.0,202606,Uncategorized
+OCCIM,OFS Credit Company Inc. 7.875% Series F Term Preferred Stock,24.7301,0.0,1660,Uncategorized
+LEDR,Leader's Advantage Acquisition Corp. Class A Ordinary Shares,9.93,0.0,457,Uncategorized
+BIXI,Bitcoin Infrastructure Acquisition Corp Ltd. Class A Ordinary Shares,10.215,0.0,20350,Uncategorized
+UYSCU,UY Scuti Acquisition Corp. Units,11.03,0.0,211,Uncategorized
+VHCPW,Vine Hill Capital Investment Corp. II Warrants,0.2201,0.0,7653,Uncategorized
+BLZRU,Trailblazer Acquisition Corp. Unit,10.37,0.0,200,Uncategorized
 LGI,Lazard Global Total Return and Income Fund Common Stock,15.25,0.0,66582,Uncategorized
-LKSPR,Lake Superior Acquisition Corp. Rights,1.1,0.0,14391,Uncategorized
+LFACU,Leapfrog Acquisition Corporation Units,10.25,0.0,209,Uncategorized
+LPAA,Launch One Acquisition Corp. Class A Ordinary shares,11.05,0.0,11,Uncategorized
 LKSPU,Lake Superior Acquisition Corp. Units,10.51,0.0,5180,Uncategorized
-TLNCW,Talon Capital Corp. Warrants,0.21,0.0,27023,Uncategorized
-TMTS,Spartacus Acquisition Corp. II Class A Ordinary Shares,10.06,0.0,60261,Uncategorized
-ALF,Centurion Acquisition Corp. Class A Ordinary Shares,10.81,0.0,341,Uncategorized
+BHAI,BHAV Acquisition Corp II Class A Ordinary Shares,10.03,0.0,4038,Uncategorized
+BHAIR,BHAV Acquisition Corp II Rights,0.1251,0.0,79040,Uncategorized
+BHAIU,BHAV Acquisition Corp II Unit,10.12,0.0,5980,Uncategorized
+GHXI,Gores Holdings XI Inc. Class A Ordinary Shares,9.92,0.0,791,Uncategorized
+GHXIU,Gores Holdings XI Inc. Units,9.99,0.0,4185,Uncategorized
+GHXIW,Gores Holdings XI Inc. Warrant,0.3548,0.0,3333,Uncategorized
+LKSPR,Lake Superior Acquisition Corp. Rights,1.1,0.0,14391,Uncategorized
 LKSP,Lake Superior Acquisition Corp. Class A Ordinary Shares,10.37,0.0,5748,Uncategorized
-NCO,Southern Cross Acquisition I Corp. Ordinary Shares,10.03,0.0,2447,Uncategorized
-NCOOW,Southern Cross Acquisition I Corp. Warrants,0.015,0.0,111200,Uncategorized
-TVIV,Texas Ventures Acquisition IV Corp Class A Ordinary Shares,10.02,0.0,12679,Uncategorized
-TVIVU,Texas Ventures Acquisition IV Corp Units,10.06,0.0,182,Uncategorized
-TVIVW,Texas Ventures Acquisition IV Corp Warrant,0.1052,0.0,30860,Uncategorized
-ALOV,Aldabra 4 Liquidity Opportunity Vehicle Inc. Class A Ordinary Shares,10.1,0.0,18859,Uncategorized
-ALOVW,Aldabra 4 Liquidity Opportunity Vehicle Inc. Warrants,0.2673,0.0,341,Uncategorized
-TMTSW,Spartacus Acquisition Corp. II Warrants,0.26,0.0,49842,Uncategorized
-EMISR,Emmis Acquisition Corp. Rights,0.07,0.0,4981,Uncategorized
-TRGSU,TRG Latin America Acquisitions Corp. Units,10.07,0.0,2395,Uncategorized
-TRLN,Treeline Biosciences Inc. Common Stock,31.0,0.0,166420,Uncategorized
+KCHV,Kochav Defense Acquisition Corp. Class A Ordinary Shares,10.58,0.0,464,Uncategorized
+KCHVU,Kochav Defense Acquisition Corp. Units,10.8,0.0,180,Uncategorized
+KFIIR,K&F Growth Acquisition Corp. II Rights,0.0875,0.0,51960,Uncategorized
 TVA,Texas Ventures Acquisition III Corp Class A Ordinary Share,10.69,0.0,3404,Uncategorized
+FJDIU,ARC Group Securities Acquisition I Units,10.03,0.0,407,Uncategorized
 TVACW,Texas Ventures Acquisition III Corp Warrants,0.1095,0.0,119706,Uncategorized
 TVAI,Thayer Ventures Acquisition Corporation II Class A Ordinary Shares,10.57,0.0,19106,Uncategorized
 TVAIR,Thayer Ventures Acquisition Corporation II Rights,0.06,0.0,20722,Uncategorized
-DBL,DoubleLine Opportunistic Credit Fund Common Shares of Beneficial Interest,13.18,0.0,110537,Uncategorized
-WENN,Wen Acquisition Corp Class A Ordinary Shares,10.53,0.0,14941,Uncategorized
-UYSCU,UY Scuti Acquisition Corp. Units,11.03,0.0,211,Uncategorized
-BIXI,Bitcoin Infrastructure Acquisition Corp Ltd. Class A Ordinary Shares,10.215,0.0,20350,Uncategorized
-BIXIW,Bitcoin Infrastructure Acquisition Corp Ltd. Warrant,0.1099,0.0,14406,Uncategorized
-IDACU,Iron Dome Acquisition I Corp. Units,10.15,0.0,101,Uncategorized
-IDACW,Iron Dome Acquisition I Corp. Warrant,0.1649,0.0,31398,Uncategorized
-INAC,Indigo Acquisition Corp. Ordinary Shares,10.4901,0.0,63219,Uncategorized
-INACR,Indigo Acquisition Corp. Right,0.0551,0.0,224,Uncategorized
-INACU,Indigo Acquisition Corp. Unit,10.46,0.0,878,Uncategorized
-IDAC,Iron Dome Acquisition I Corp. Class A Ordinary Shares,10.08,0.0,1047,Uncategorized
-XIII,Churchill Capital Corp XIII Class A Ordinary Shares,10.3,0.0,2796,Uncategorized
-XTERU,Xterax Corporation II Units,9.95,0.0,8466,Uncategorized
-MESH,Meshflow Acquisition Corp. Class A Ordinary Shares,10.2,0.0,76270,Uncategorized
-MESHU,Meshflow Acquisition Corp. Units,10.35,0.0,1,Uncategorized
-MESHW,Meshflow Acquisition Corp. Warrants,0.0604,0.0,666,Uncategorized
-AACO,Abony Acquisition Corp. I Class A Ordinary Share,10.07,0.0,69305,Uncategorized
-ILLUW,Illumination Acquisition Corp I Warrant,0.26,0.0,128333,Uncategorized
-WLIIU,Willow Lane Acquisition Corp. II Unit,10.21,0.0,1690,Uncategorized
-PLMK,Plum Acquisition Corp. IV Class A Ordinary Shares,10.71,0.0,116,Uncategorized
-PLMKU,Plum Acquisition Corp. IV Unit,10.78,0.0,1156,Uncategorized
-PLMKW,Plum Acquisition Corp. IV Warrants,0.202,0.0,47058,Uncategorized
-MBVIW,M3-Brigade Acquisition VI Corp. Warrant,0.1401,0.0,6600,Uncategorized
-PGAC,Pantages Capital Acquisition Corporation Class A Ordinary Shares,10.94,0.0,920,Uncategorized
-PGACR,Pantages Capital Acquisition Corporation Right,0.1897,0.0,1007,Uncategorized
-PGACU,Pantages Capital Acquisition Corporation Unit,11.0,0.0,220,Uncategorized
-PTACU,Patriot Acquisition Corp. Units,10.11,0.0,604,Uncategorized
-MSDL,Morgan Stanley Direct Lending Fund Common Stock,12.135,0.0,918882,Uncategorized
-MTAK,Market Technology Acquisition Corp Class A Ordinary Shares,9.95,0.0,2353,Uncategorized
-MTAKW,Market Technology Acquisition Corp Warrants,0.1602,0.0,1700,Uncategorized
-BHAI,BHAV Acquisition Corp II Class A Ordinary Shares,10.03,0.0,4038,Uncategorized
-LTGRW,Long Table Growth Corp. Warrants,0.1703,0.0,900,Uncategorized
-BHAIR,BHAV Acquisition Corp II Rights,0.1251,0.0,79040,Uncategorized
-BHAIU,BHAV Acquisition Corp II Unit,10.12,0.0,5980,Uncategorized
-VHCP,Vine Hill Capital Investment Corp. II Class A Ordinary Shares,10.16,0.0,96224,Uncategorized
-MBVI,M3-Brigade Acquisition VI Corp. Class A Ordinary Shares,10.35,0.0,3483,Uncategorized
-MCGAW,Yorkville Acquisition Corp. Warrant,0.1099,0.0,2000,Uncategorized
-MCN,XAI Madison Equity Premium Income Fund Common Shares,5.02,0.0,28654,Uncategorized
-POLE,Andretti Acquisition Corp. II Class A Ordinary Shares,10.82,0.0,331,Uncategorized
-POLEU,Andretti Acquisition Corp. II Unit,10.84,0.0,531,Uncategorized
-POLEW,Andretti Acquisition Corp. II Warrant,0.15,0.0,10700,Uncategorized
+BRRK,Bluerock Acquisition Corp. II Class A Ordinary Shares,9.85,0.0,9676,Uncategorized
+BRRKU,Bluerock Acquisition Corp. II Units,9.95,0.0,140,Uncategorized
+BRRKW,Bluerock Acquisition Corp. II Warrants,0.16,0.0,11755,Uncategorized
+BPAC,Blueport Acquisition Ltd Class A Ordinary Shares,10.36,0.0,3912,Uncategorized
+BRTMU,B&R Technology Merger Corp. Units,9.82,0.0,452,Uncategorized
+CAQUW,Cambridge Acquisition Corp. Warrants,0.22,0.0,300,Uncategorized
+CCII,Cohen Circle Acquisition Corp. II Class A Ordinary Shares,10.4,0.0,11699,Uncategorized
+CCIIU,Cohen Circle Acquisition Corp. II Unit,10.43,0.0,769,Uncategorized
 CAPN,Cayson Acquisition Corp Ordinary shares,11.41,0.0,1558,Uncategorized
 CAPNU,Cayson Acquisition Corp Unit,11.36,0.0,337,Uncategorized
-CAQ,Cambridge Acquisition Corp. Class A Ordinary Shares,10.085,0.0,18371,Uncategorized
-HVMC,Highview Merger Corp. Class A Ordinary Share,10.37,0.0,100010,Uncategorized
-BLRK,Bluerock Acquisition Corp. Class A Ordinary Shares,10.22,0.0,3140,Uncategorized
-BLRKU,Bluerock Acquisition Corp. Unit,10.3,0.0,2125,Uncategorized
-BLRKW,Bluerock Acquisition Corp. Warrants,0.1803,0.0,1315,Uncategorized
-HVMCW,Highview Merger Corp. Warrants,0.16,0.0,1312,Uncategorized
-DMAA,Drugs Made In America Acquisition Corp. Ordinary Shares,10.93,0.0,1268,Uncategorized
-DMIIU,Drugs Made In America Acquisition II Corp. Unit,10.6,0.0,5502,Uncategorized
-VLOS,Velos Acquisition I Corp. Class A Ordinary shares,10.8,0.0,326,Uncategorized
-AEFC,Aegon Funding Company LLC 5.10% Subordinated Notes due 2049,17.58,0.0,277066,Uncategorized
-AESPU,Aeon Acquisition I Corp. Units,10.7,0.0,2841,Uncategorized
-VHCPW,Vine Hill Capital Investment Corp. II Warrants,0.2201,0.0,7653,Uncategorized
-GIWWR,GigCapital8 Corp. Rights,0.1806,0.0,39138,Uncategorized
-FSHP,Flag Ship Acquisition Corp. Ordinary Shares,11.45,0.0,370,Uncategorized
-FSHPR,Flag Ship Acquisition Corp. Right,0.07,0.0,200394,Uncategorized
-OCCIM,OFS Credit Company Inc. 7.875% Series F Term Preferred Stock,24.7301,0.0,1660,Uncategorized
+TRGSU,TRG Latin America Acquisitions Corp. Units,10.07,0.0,2395,Uncategorized
+NTWO,Newbury Street II Acquisition Corp Class A Ordinary Shares,10.9,0.0,234245,Uncategorized
+FJDIW,ARC Group Securities Acquisition I Warrants,0.03,0.0,100,Uncategorized
+LATAU,Galata Acquisition Corp. II Units,10.29,0.0,8777,Uncategorized
 OFSSO,OFS Capital Corporation 7.50% Notes due 2028,25.65,0.0,502,Uncategorized
 OHAC,Oceanhawk Acquisition Corp. Class A Ordinary Shares,10.09,0.0,3042,Uncategorized
 OHACR,Oceanhawk Acquisition Corp. Rights,0.195,0.0,60000,Uncategorized
 OHACU,Oceanhawk Acquisition Corp. Units,10.24,0.0,1,Uncategorized
-KCHV,Kochav Defense Acquisition Corp. Class A Ordinary Shares,10.58,0.0,464,Uncategorized
-FSHPU,Flag Ship Acquisition Corp. Unit,11.45,0.0,1004,Uncategorized
+OIM,OneIM Acquisition Corp. Class A Ordinary Shares,10.12,0.0,1409107,Uncategorized
+ONCH,1RT Acquisition Corp. Class A Ordinary Share,10.45,0.0,62155,Uncategorized
+ONCHU,1RT Acquisition Corp. Units,10.4,0.0,1126,Uncategorized
+OIMAW,OneIM Acquisition Corp. Warrant,0.39,0.0,55264,Uncategorized
+TVIV,Texas Ventures Acquisition IV Corp Class A Ordinary Shares,10.02,0.0,12679,Uncategorized
+TVIVU,Texas Ventures Acquisition IV Corp Units,10.06,0.0,182,Uncategorized
+TVIVW,Texas Ventures Acquisition IV Corp Warrant,0.1052,0.0,30860,Uncategorized
+FIGXW,FIGX Capital Acquisition Corp. Warrant,0.0825,0.0,1088,Uncategorized
+BLRK,Bluerock Acquisition Corp. Class A Ordinary Shares,10.22,0.0,3140,Uncategorized
+BLRKU,Bluerock Acquisition Corp. Unit,10.3,0.0,2125,Uncategorized
+BLRKW,Bluerock Acquisition Corp. Warrants,0.1803,0.0,1315,Uncategorized
+NCO,Southern Cross Acquisition I Corp. Ordinary Shares,10.03,0.0,2447,Uncategorized
+NCOOW,Southern Cross Acquisition I Corp. Warrants,0.015,0.0,111200,Uncategorized
+ALF,Centurion Acquisition Corp. Class A Ordinary Shares,10.81,0.0,341,Uncategorized
+AACO,Abony Acquisition Corp. I Class A Ordinary Share,10.07,0.0,69305,Uncategorized
+XTERU,Xterax Corporation II Units,9.95,0.0,8466,Uncategorized
+ALOVW,Aldabra 4 Liquidity Opportunity Vehicle Inc. Warrants,0.2673,0.0,341,Uncategorized
+APACR,StoneBridge Acquisition II Corporation Rights,0.1,0.0,1616,Uncategorized
+WENN,Wen Acquisition Corp Class A Ordinary Shares,10.53,0.0,14941,Uncategorized
+WLIIU,Willow Lane Acquisition Corp. II Unit,10.21,0.0,1690,Uncategorized
+ALOV,Aldabra 4 Liquidity Opportunity Vehicle Inc. Class A Ordinary Shares,10.1,0.0,18859,Uncategorized
+MIAC,Meridian3 Industrials Acquisition Corp Class A Ordinary Shares,9.87,0.0,25710,Uncategorized
+MIACU,Meridian3 Industrials Acquisition Corp Units,9.95,0.0,1448,Uncategorized
+MIACW,Meridian3 Industrials Acquisition Corp Warrant,0.22,0.0,27700,Uncategorized
+FJDIR,ARC Group Securities Acquisition I Rights,0.12,0.0,23076,Uncategorized
+FSHP,Flag Ship Acquisition Corp. Ordinary Shares,11.45,0.0,370,Uncategorized
+AACOU,Abony Acquisition Corp. I Units,10.1,0.0,57819,Uncategorized
+MSDL,Morgan Stanley Direct Lending Fund Common Stock,12.135,0.0,918882,Uncategorized
+FACT,FACT II Acquisition Corp. Class A Ordinary Shares,10.775,0.0,127,Uncategorized
+XCBE,X3 Acquisition Corp. Ltd. Class A Ordinary Shares,10.1,0.0,350448,Uncategorized
+AESPU,Aeon Acquisition I Corp. Units,10.7,0.0,2841,Uncategorized
+XIII,Churchill Capital Corp XIII Class A Ordinary Shares,10.3,0.0,2796,Uncategorized
+XIIIU,Churchill Capital Corp XIII Units,10.26,0.0,101,Uncategorized
+XIIIW,Churchill Capital Corp XIII Warrants,0.775,0.0,7451,Uncategorized
+AEFC,Aegon Funding Company LLC 5.10% Subordinated Notes due 2049,17.58,0.0,277066,Uncategorized
+NOEMR,CO2 Energy Transition Corp. Right,0.08,0.0,100,Uncategorized
+NOEMU,CO2 Energy Transition Corp. Unit,10.69,0.0,300,Uncategorized
+MBVI,M3-Brigade Acquisition VI Corp. Class A Ordinary Shares,10.35,0.0,3483,Uncategorized
+MBVIW,M3-Brigade Acquisition VI Corp. Warrant,0.1401,0.0,6600,Uncategorized
+NTWOU,Newbury Street II Acquisition Corp Unit,11.24,0.0,709,Uncategorized
+NTWOW,Newbury Street II Acquisition Corp Warrant,0.75,0.0,46494,Uncategorized
+NSAIU,NorthStrive Acquisition Corp I. Units,10.1,0.0,216,Uncategorized
+LTGRW,Long Table Growth Corp. Warrants,0.1703,0.0,900,Uncategorized
+CAQUU,Cambridge Acquisition Corp. Unit,10.08,0.0,1422,Uncategorized
+LPBB,Launch Two Acquisition Corp. Class A Ordinary Shares,10.87,0.0,296,Uncategorized
+VHCP,Vine Hill Capital Investment Corp. II Class A Ordinary Shares,10.16,0.0,96224,Uncategorized
+VLOS,Velos Acquisition I Corp. Class A Ordinary shares,10.8,0.0,326,Uncategorized
+FJDI,ARC Group Securities Acquisition I Class A Ordinary Shares,9.94,0.0,419,Uncategorized
+MESH,Meshflow Acquisition Corp. Class A Ordinary Shares,10.2,0.0,76270,Uncategorized
+MESHU,Meshflow Acquisition Corp. Units,10.35,0.0,1,Uncategorized
+MESHW,Meshflow Acquisition Corp. Warrants,0.0604,0.0,666,Uncategorized
+MCGAW,Yorkville Acquisition Corp. Warrant,0.1099,0.0,2000,Uncategorized
+NOEMW,CO2 Energy Transition Corp. Warrant,0.024,0.0,62798,Uncategorized
 ARCI,Archimedes Tech SPAC Partners III Co. Ordinary Share,10.1,0.0,347,Uncategorized
 ARCIW,Archimedes Tech SPAC Partners III Co. Warrant,0.33,0.0,34360,Uncategorized
 ARTCU,Art Technology Acquisition Corp. Units,10.08,0.0,739,Uncategorized
 ARTCW,Art Technology Acquisition Corp. Warrants,0.2502,0.0,10000,Uncategorized
-JONEU,Jones Ventures INTL Acquisition1 Corp Units,9.92,0.0,4586,Uncategorized
-KFIIR,K&F Growth Acquisition Corp. II Rights,0.0875,0.0,51960,Uncategorized
-KRAQ,KRAKacquisition Corp Class A Ordinary Shares,10.09,0.0,1305748,Uncategorized
-APACR,StoneBridge Acquisition II Corporation Rights,0.1,0.0,1616,Uncategorized
-KCHVU,Kochav Defense Acquisition Corp. Units,10.8,0.0,180,Uncategorized
-SHOT,RMG ML Sports Holdings Class A Ordinary Shares,9.95,0.0,115,Uncategorized
+MCN,XAI Madison Equity Premium Income Fund Common Shares,5.02,0.0,28654,Uncategorized
+NOEM,CO2 Energy Transition Corp. Common Stock,10.5804,0.0,2819,Uncategorized
+GSRF,GSR IV Acquisition Corp. Class A ordinary share,10.36,0.0,2942,Uncategorized
+DMAA,Drugs Made In America Acquisition Corp. Ordinary Shares,10.93,0.0,1268,Uncategorized
+HACQU,HCM IV Acquisition Corp. Unit,10.2,0.0,2667,Uncategorized
+DRDBU,Roman DBDR Acquisition Corp. II Unit,11.2,0.0,101,Uncategorized
+DRDBW,Roman DBDR Acquisition Corp. II Warrants,0.06,0.0,700,Uncategorized
+DMIIU,Drugs Made In America Acquisition II Corp. Unit,10.6,0.0,5502,Uncategorized
+HCIC,Hennessy Capital Investment Corp. VIII Class A Ordinary Shares,10.03,0.0,1721,Uncategorized
+DRDB,Roman DBDR Acquisition Corp. II Ordinary shares,11.25,0.0,1584,Uncategorized
+DTSQ,DT Cloud Star Acquisition Corporation Ordinary Shares,12.5,0.0,454,Uncategorized
 SHOTR,RMG ML Sports Holdings Rights,0.095,0.0,292,Uncategorized
 SHOTU,RMG ML Sports Holdings Unit,9.97,0.0,961,Uncategorized
-FLSC,Frazier Life Sciences Acquisition Corp. II Class A Ordinary Shares,10.24,0.0,8423,Uncategorized
-CCCT,Columbus Circle Capital Corp III Class A Ordinary Shares,9.8701,0.0,3228,Uncategorized
-CCCTU,Columbus Circle Capital Corp III Units,9.96,0.0,358,Uncategorized
-CCCTW,Columbus Circle Capital Corp III Warrants,0.3003,0.0,500,Uncategorized
-CCII,Cohen Circle Acquisition Corp. II Class A Ordinary Shares,10.4,0.0,11699,Uncategorized
-CCIIU,Cohen Circle Acquisition Corp. II Unit,10.43,0.0,769,Uncategorized
-CCIIW,Cohen Circle Acquisition Corp. II Warrant,0.36,0.0,30544,Uncategorized
-MIAC,Meridian3 Industrials Acquisition Corp Class A Ordinary Shares,9.87,0.0,25710,Uncategorized
-MIACU,Meridian3 Industrials Acquisition Corp Units,9.95,0.0,1448,Uncategorized
-MIACW,Meridian3 Industrials Acquisition Corp Warrant,0.22,0.0,27700,Uncategorized
-BLZRU,Trailblazer Acquisition Corp. Unit,10.37,0.0,200,Uncategorized
-XIIIU,Churchill Capital Corp XIII Units,10.26,0.0,101,Uncategorized
-GHXIU,Gores Holdings XI Inc. Units,9.99,0.0,4185,Uncategorized
-GHXIW,Gores Holdings XI Inc. Warrant,0.3548,0.0,3333,Uncategorized
-SABA,Saba Capital Income & Opportunities Fund II Shares of Beneficial Interest,7.37,0.0,104174,Uncategorized
-GHXI,Gores Holdings XI Inc. Class A Ordinary Shares,9.92,0.0,791,Uncategorized
-XCBE,X3 Acquisition Corp. Ltd. Class A Ordinary Shares,10.1,0.0,350448,Uncategorized
-CRANU,Crane Harbor Acquisition Corp. II Units,10.49,0.0,654,Uncategorized
-AACOU,Abony Acquisition Corp. I Units,10.1,0.0,57819,Uncategorized
-AACOW,Abony Acquisition Corp. I Warrants,0.2203,0.0,3920,Uncategorized
-IEAGU,Infinite Eagle Acquisition Corp. Unit,10.3,0.0,614,Uncategorized
-IGACR,Invest Green Acquisition Corporation Rights,0.08,0.0,1602,Uncategorized
+PTORU,Praetorian Acquisition Corp. Units,10.0683,0.0,1230,Uncategorized
+GSRFR,GSR IV Acquisition Corp. Rights,1.15,0.0,139,Uncategorized
+PTACU,Patriot Acquisition Corp. Units,10.11,0.0,604,Uncategorized
+GTENU,Gores Holdings X Inc. Units,10.5995,0.0,2390,Uncategorized
+GTENW,Gores Holdings X Inc. Warrants,0.3663,0.0,5039,Uncategorized
+HVMCW,Highview Merger Corp. Warrants,0.16,0.0,1312,Uncategorized
+HCICR,Hennessy Capital Investment Corp. VIII Share Rights,0.0728,0.0,1014,Uncategorized
+PLMK,Plum Acquisition Corp. IV Class A Ordinary Shares,10.71,0.0,116,Uncategorized
+PLMKU,Plum Acquisition Corp. IV Unit,10.78,0.0,1156,Uncategorized
+PLMKW,Plum Acquisition Corp. IV Warrants,0.202,0.0,47058,Uncategorized
+HVMC,Highview Merger Corp. Class A Ordinary Share,10.37,0.0,100010,Uncategorized
+HCICU,Hennessy Capital Investment Corp. VIII Units,10.06,0.0,390,Uncategorized
+HCMAU,HCM III Acquisition Corp. Units,10.56,0.0,490,Uncategorized
+DBL,DoubleLine Opportunistic Credit Fund Common Shares of Beneficial Interest,13.18,0.0,110537,Uncategorized
+GECCH,Great Elm Capital Corp. 8.125% Notes Due 2029,24.3999,0.0,4162,Uncategorized
 GCGR,General Catalyst Global Resilience Merger Corp. Class A Ordinary Shares,10.05,0.0,728,Uncategorized
 GCGRU,General Catalyst Global Resilience Merger Corp. Units,10.11,0.0,1743,Uncategorized
+FDGX,First Digital Acquisition Corp Ltd. Class A Ordinary Shares,10.36,0.0,15353,Uncategorized
 GCGRW,General Catalyst Global Resilience Merger Corp. Warrants,0.2967,0.0,5340,Uncategorized
-SDHIR,Siddhi Acquisition Corp Right,0.0611,0.0,21360,Uncategorized
-OIM,OneIM Acquisition Corp. Class A Ordinary Shares,10.12,0.0,1409107,Uncategorized
-OIMAW,OneIM Acquisition Corp. Warrant,0.39,0.0,55264,Uncategorized
-ONCH,1RT Acquisition Corp. Class A Ordinary Share,10.45,0.0,62155,Uncategorized
-ONCHU,1RT Acquisition Corp. Units,10.4,0.0,1126,Uncategorized
-FVAV,Fortress Value Acquisition Corp. V Class A Ordinary Shares,10.1,0.0,1119,Uncategorized
+SOCA,Solarius Capital Acquisition Corp. Class A Ordinary Share,10.47,0.0,523,Uncategorized
+SOCAW,Solarius Capital Acquisition Corp. Warrant,0.1,0.0,96209,Uncategorized
+HLXC,Helix Acquisition Corp. III Class A Ordinary Shares,10.2899,0.0,399,Uncategorized
+POLE,Andretti Acquisition Corp. II Class A Ordinary Shares,10.82,0.0,331,Uncategorized
+POLEU,Andretti Acquisition Corp. II Unit,10.84,0.0,531,Uncategorized
+POLEW,Andretti Acquisition Corp. II Warrant,0.15,0.0,10700,Uncategorized
+MTAK,Market Technology Acquisition Corp Class A Ordinary Shares,9.95,0.0,2353,Uncategorized
+MTAKW,Market Technology Acquisition Corp Warrants,0.1602,0.0,1700,Uncategorized
 SCII,SC II Acquisition Corp. Class A ordinary share,10.3,0.0,1500492,Uncategorized
 SCIIR,SC II Acquisition Corp. Rights,0.13,0.0,1432,Uncategorized
+EURK,Eureka Acquisition Corp Class A Ordinary Share,11.58,0.0,2981,Uncategorized
 SCIIU,SC II Acquisition Corp. Units,10.3,0.0,649,Uncategorized
 SCPQ,Social Commerce Partners Corporation Class A Ordinary Shares,10.13,0.0,89109,Uncategorized
 SCPQU,Social Commerce Partners Corporation Unit,10.14,0.0,12441,Uncategorized
 SCPQW,Social Commerce Partners Corporation Warrant,0.1,0.0,72484,Uncategorized
-SCQC,SPACCircle Acquisition Corp. Class A Ordinary Shares,9.89,0.0,3232,Uncategorized
 SCQCR,SPACCircle Acquisition Corp. Rights,0.1496,0.0,150,Uncategorized
 SCQCU,SPACCircle Acquisition Corp. Units,10.09,0.0,610,Uncategorized
+QUMSU,Quantumsphere Acquisition Corp. Units,10.5,0.0,327,Uncategorized
+RACD,Research Alliance Corporation IV Class A Ordinary Shares,10.61,0.0,1588,Uncategorized
+RACV,Research Alliance Corporation V Ordinary Shares,10.4,0.0,15871,Uncategorized
+GIWWR,GigCapital8 Corp. Rights,0.1806,0.0,39138,Uncategorized
+SCQC,SPACCircle Acquisition Corp. Class A Ordinary Shares,9.89,0.0,3232,Uncategorized
+FLSC,Frazier Life Sciences Acquisition Corp. II Class A Ordinary Shares,10.24,0.0,8423,Uncategorized
+FSHPU,Flag Ship Acquisition Corp. Unit,11.45,0.0,1004,Uncategorized
 SCQCW,SPACCircle Acquisition Corp. Warrants,0.03,0.0,9722,Uncategorized
-GECCH,Great Elm Capital Corp. 8.125% Notes Due 2029,24.3999,0.0,4162,Uncategorized
-BRTMU,B&R Technology Merger Corp. Units,9.82,0.0,452,Uncategorized
-NOEMR,CO2 Energy Transition Corp. Right,0.08,0.0,100,Uncategorized
-NOEMU,CO2 Energy Transition Corp. Unit,10.69,0.0,300,Uncategorized
-NOEMW,CO2 Energy Transition Corp. Warrant,0.024,0.0,62798,Uncategorized
-NOEM,CO2 Energy Transition Corp. Common Stock,10.5804,0.0,2819,Uncategorized
+SDHIR,Siddhi Acquisition Corp Right,0.0611,0.0,21360,Uncategorized
+FSHPR,Flag Ship Acquisition Corp. Right,0.07,0.0,200394,Uncategorized
 GSHR,Gesher Acquisition Corp. II Class A Ordinary Shares,10.67,0.0,459955,Uncategorized
-GSRF,GSR IV Acquisition Corp. Class A ordinary share,10.36,0.0,2942,Uncategorized
-GSRFR,GSR IV Acquisition Corp. Rights,1.15,0.0,139,Uncategorized
+GPATW,GP-Act III Acquisition Corp. Warrants,0.0673,0.0,240,Uncategorized
 GSRFU,GSR IV Acquisition Corp. Units,10.5,0.0,11737,Uncategorized
 GTEN,Gores Holdings X Inc. Class A ordinary shares,10.53,0.0,212760,Uncategorized
-GTENU,Gores Holdings X Inc. Units,10.5995,0.0,2390,Uncategorized
-FACT,FACT II Acquisition Corp. Class A Ordinary Shares,10.775,0.0,127,Uncategorized
-PACH,Pioneer Acquisition I Corp Class A Ordinary Shares,10.46,0.0,6722,Uncategorized
-PACHU,Pioneer Acquisition I Corp Units,10.8,0.0,102,Uncategorized
-PACHW,Pioneer Acquisition I Corp Warrants,0.0631,0.0,2405,Uncategorized
-OXLCI,Oxford Lane Capital Corp. 8.75% Notes due 2030,25.0601,0.0,11225,Uncategorized
-XIIIW,Churchill Capital Corp XIII Warrants,0.775,0.0,7451,Uncategorized
-PCAPU,ProCap Acquisition Corp Unit,10.52,0.0,100,Uncategorized
-HACQU,HCM IV Acquisition Corp. Unit,10.2,0.0,2667,Uncategorized
-CAQUU,Cambridge Acquisition Corp. Unit,10.08,0.0,1422,Uncategorized
-CAQUW,Cambridge Acquisition Corp. Warrants,0.22,0.0,300,Uncategorized
-EURK,Eureka Acquisition Corp Class A Ordinary Share,11.58,0.0,2981,Uncategorized
-TCXB,TCGX Acquisition Corp. II Class A Ordinary Shares,10.18,0.0,8950,Uncategorized
-TDAC,Translational Development Acquisition Corp. Ordinary Shares,10.93,0.0,1159,Uncategorized
-TDACU,Translational Development Acquisition Corp. Units,11.13,0.0,110,Uncategorized
-TDACW,Translational Development Acquisition Corp. Warrants,0.3,0.0,2385,Uncategorized
-GPATW,GP-Act III Acquisition Corp. Warrants,0.0673,0.0,240,Uncategorized
-FIGXW,FIGX Capital Acquisition Corp. Warrant,0.0825,0.0,1088,Uncategorized
-FJDI,ARC Group Securities Acquisition I Class A Ordinary Shares,9.94,0.0,419,Uncategorized
-FJDIR,ARC Group Securities Acquisition I Rights,0.12,0.0,23076,Uncategorized
-FJDIU,ARC Group Securities Acquisition I Units,10.03,0.0,407,Uncategorized
-FJDIW,ARC Group Securities Acquisition I Warrants,0.03,0.0,100,Uncategorized
-CHAR,Charlton Aria Acquisition Corporation Class A Ordinary Shares,11.04,0.0,4955,Uncategorized
-CHARU,Charlton Aria Acquisition Corporation Units,11.0,0.0,450,Uncategorized
-SOCA,Solarius Capital Acquisition Corp. Class A Ordinary Share,10.47,0.0,523,Uncategorized
-SOCAW,Solarius Capital Acquisition Corp. Warrant,0.1,0.0,96209,Uncategorized
-NTWO,Newbury Street II Acquisition Corp Class A Ordinary Shares,10.9,0.0,234245,Uncategorized
-NTWOU,Newbury Street II Acquisition Corp Unit,11.24,0.0,709,Uncategorized
-NTWOW,Newbury Street II Acquisition Corp Warrant,0.75,0.0,46494,Uncategorized
-KRAQU,KRAKacquisition Corp Unit,10.25,0.0,513,Uncategorized
-KRAQW,KRAKacquisition Corp Warrants,0.1702,0.0,25732,Uncategorized
-GPATU,GP-Act III Acquisition Corp. Units,11.5,0.0,935,Uncategorized
-GTENW,Gores Holdings X Inc. Warrants,0.3663,0.0,5039,Uncategorized
+ECCU,Eagle Point Credit Company 7.75% Notes due 2030,24.94,0.0,2995,Uncategorized
+EMISR,Emmis Acquisition Corp. Rights,0.07,0.0,4981,Uncategorized
+QUMS,Quantumsphere Acquisition Corp. Ordinary Shares,10.48,0.0,553,Uncategorized
+QUMSR,Quantumsphere Acquisition Corp. Rights,0.1,0.0,49394,Uncategorized
+SHOT,RMG ML Sports Holdings Class A Ordinary Shares,9.95,0.0,115,Uncategorized
+PWRL,Powerlaw Corp. Common Stock,9.43,0.0,131835,Uncategorized
 GPAC,General Purpose Acquisition Corp. Class A Ordinary Shares,10.17,0.0,25261,Uncategorized
 GPACU,General Purpose Acquisition Corp. Units,10.24,0.0,4078,Uncategorized
 GPAT,GP-Act III Acquisition Corp. Class A Ordinary Share,11.01,0.0,1725,Uncategorized
-LEDR,Leader's Advantage Acquisition Corp. Class A Ordinary Shares,9.93,0.0,457,Uncategorized
-LFACU,Leapfrog Acquisition Corporation Units,10.25,0.0,209,Uncategorized
-NSAIU,NorthStrive Acquisition Corp I. Units,10.1,0.0,216,Uncategorized
-FDGX,First Digital Acquisition Corp Ltd. Class A Ordinary Shares,10.36,0.0,15353,Uncategorized
-FDGXW,First Digital Acquisition Corp Ltd. Warrants,0.1,0.0,68453,Uncategorized
-SVCC,Stellar V Capital Corp. Class A Ordinary Shares,10.64,0.0,642,Uncategorized
+GPATU,GP-Act III Acquisition Corp. Units,11.5,0.0,935,Uncategorized
+TCXB,TCGX Acquisition Corp. II Class A Ordinary Shares,10.18,0.0,8950,Uncategorized
+TDAC,Translational Development Acquisition Corp. Ordinary Shares,10.93,0.0,1159,Uncategorized
+TDACU,Translational Development Acquisition Corp. Units,11.13,0.0,110,Uncategorized
+CHARU,Charlton Aria Acquisition Corporation Units,11.0,0.0,450,Uncategorized
+PACHW,Pioneer Acquisition I Corp Warrants,0.0631,0.0,2405,Uncategorized
+PACH,Pioneer Acquisition I Corp Class A Ordinary Shares,10.46,0.0,6722,Uncategorized
+CHPGR,ChampionsGate Acquisition Corporation Rights,0.1001,0.0,120720,Uncategorized
+PACHU,Pioneer Acquisition I Corp Units,10.8,0.0,102,Uncategorized
 FDGXU,First Digital Acquisition Corp Ltd. Units,10.395,0.0,48,Uncategorized
-LATAU,Galata Acquisition Corp. II Units,10.29,0.0,8777,Uncategorized
-BRRK,Bluerock Acquisition Corp. II Class A Ordinary Shares,9.85,0.0,9676,Uncategorized
-BRRKU,Bluerock Acquisition Corp. II Units,9.95,0.0,140,Uncategorized
-BRRKW,Bluerock Acquisition Corp. II Warrants,0.16,0.0,11755,Uncategorized
+FDGXW,First Digital Acquisition Corp Ltd. Warrants,0.1,0.0,68453,Uncategorized
+TDACW,Translational Development Acquisition Corp. Warrants,0.3,0.0,2385,Uncategorized
+IPHX,Inflection Point Acquisition Corp. VIII Class A Ordinary Shares,9.82,0.0,20907,Uncategorized
+IPHXU,Inflection Point Acquisition Corp. VIII Unit,9.89,0.0,1152,Uncategorized
+IPHXW,Inflection Point Acquisition Corp. VIII Warrant,0.285,0.0,28672,Uncategorized
+CHPG,ChampionsGate Acquisition Corporation Class A Ordinary Share,10.59,0.0,2840,Uncategorized
+TLAC,Three Lions Acquisition Corp. Ordinary Shares,9.88,0.0,2974,Uncategorized
+TLACU,Three Lions Acquisition Corp. Units,10.97,0.0,1920,Uncategorized
+CCIIW,Cohen Circle Acquisition Corp. II Warrant,0.36,0.0,30544,Uncategorized
+AACOW,Abony Acquisition Corp. I Warrants,0.2203,0.0,3920,Uncategorized
+JONEU,Jones Ventures INTL Acquisition1 Corp Units,9.92,0.0,4586,Uncategorized
+CHPGU,ChampionsGate Acquisition Corporation Unit,10.66,0.0,173,Uncategorized
+TMTSW,Spartacus Acquisition Corp. II Warrants,0.26,0.0,49842,Uncategorized
+CAQ,Cambridge Acquisition Corp. Class A Ordinary Shares,10.085,0.0,18371,Uncategorized
+CHAR,Charlton Aria Acquisition Corporation Class A Ordinary Shares,11.04,0.0,4955,Uncategorized
+TLACW,Three Lions Acquisition Corp. Warrants,0.1501,0.0,247,Uncategorized
+TLNCW,Talon Capital Corp. Warrants,0.21,0.0,27023,Uncategorized
+TMTS,Spartacus Acquisition Corp. II Class A Ordinary Shares,10.06,0.0,60261,Uncategorized
+OXLCI,Oxford Lane Capital Corp. 8.75% Notes due 2030,25.0601,0.0,11225,Uncategorized
+ITHA,ITHAX Acquisition Corp III Class A Ordinary Shares,10.1601,0.0,1811,Uncategorized
+ITHAU,ITHAX Acquisition Corp III Units,10.18,0.0,100,Uncategorized
+ITHAW,ITHAX Acquisition Corp III Warrants,0.1251,0.0,10656,Uncategorized
+CCCT,Columbus Circle Capital Corp III Class A Ordinary Shares,9.8701,0.0,3228,Uncategorized
+CCCTU,Columbus Circle Capital Corp III Units,9.96,0.0,358,Uncategorized
+CCCTW,Columbus Circle Capital Corp III Warrants,0.3003,0.0,500,Uncategorized
+IDAC,Iron Dome Acquisition I Corp. Class A Ordinary Shares,10.08,0.0,1047,Uncategorized
+IDACU,Iron Dome Acquisition I Corp. Units,10.15,0.0,101,Uncategorized
+IDACW,Iron Dome Acquisition I Corp. Warrant,0.1649,0.0,31398,Uncategorized
+IEAGU,Infinite Eagle Acquisition Corp. Unit,10.3,0.0,614,Uncategorized
+PGAC,Pantages Capital Acquisition Corporation Class A Ordinary Shares,10.94,0.0,920,Uncategorized
+PGACR,Pantages Capital Acquisition Corporation Right,0.1897,0.0,1007,Uncategorized
+PGACU,Pantages Capital Acquisition Corporation Unit,11.0,0.0,220,Uncategorized
+PCAPU,ProCap Acquisition Corp Unit,10.52,0.0,100,Uncategorized
+IGACR,Invest Green Acquisition Corporation Rights,0.08,0.0,1602,Uncategorized
+INACU,Indigo Acquisition Corp. Unit,10.46,0.0,878,Uncategorized
+FVAV,Fortress Value Acquisition Corp. V Class A Ordinary Shares,10.1,0.0,1119,Uncategorized
+SVCC,Stellar V Capital Corp. Class A Ordinary Shares,10.64,0.0,642,Uncategorized
+INACR,Indigo Acquisition Corp. Right,0.0551,0.0,224,Uncategorized
+ILLUW,Illumination Acquisition Corp I Warrant,0.26,0.0,128333,Uncategorized
+CRANU,Crane Harbor Acquisition Corp. II Units,10.49,0.0,654,Uncategorized
+INAC,Indigo Acquisition Corp. Ordinary Shares,10.4901,0.0,63219,Uncategorized
 ABR^D,Arbor Realty Trust 6.375% Series D Cumulative Redeemable Preferred Stock Liquidation Preference $25.00 per Share,5.0,,45809,Uncategorized
 ABR^E,Arbor Realty Trust 6.25% Series E Cumulative Redeemable Preferred Stock,4.89,,63603,Uncategorized
 ABR^F,Arbor Realty Trust 6.25% Series F Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock Liquidation Preference $25.00 per share,6.48,,28521,Uncategorized
@@ -415,7 +409,6 @@ HIG^G,The Hartford Insurance Group Inc. Depositary Shares each representing a 1/
 HPE^C,Hewlett Packard Enterprise Company 7.625% Series C Mandatory Convertible Preferred Stock,109.67,,111598,Uncategorized
 HPP^C,Hudson Pacific Properties Inc. 4.750% Series C Cumulative Redeemable Preferred Stock,12.4,,34407,Uncategorized
 HVT/A,Haverty Furniture Companies Inc.,26.01,,6426,Uncategorized
-IBHF,iShares iBonds 2026 Term High Yield and Income ETF,22.515,,84551,Uncategorized
 IIPR^A,Innovative Industrial Properties Inc. 9.00% Series A Cumulative Redeemable Preferred Stock,22.085,,34398,Uncategorized
 IIPR^B,Innovative Industrial Properties Inc. 9.25% Series B Cumulative Redeemable Preferred Stock,25.71,,1067,Uncategorized
 INN^E,Summit Hotel Properties Inc. 6.250% Series E Cumulative Redeemable Preferred Stock,17.03,,19292,Uncategorized
